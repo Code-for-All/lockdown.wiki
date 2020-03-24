@@ -1,5 +1,10 @@
 Project Structure
 
+Governance
+
+Team Representatives
+- Check 
+
 Global Coordinators
 
 UI/UX Team
