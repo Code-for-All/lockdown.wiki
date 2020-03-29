@@ -5,7 +5,7 @@
 <a href="#work">1. Work philosophy</a><br>
 <a href="#designtools">2. Design tools, team  and communication</a><br>
 <a href="#strategy">3. UX strategy and timeline</a><br>
-<a href="#resources">4. Design resources</a><br>
+<a href="#process">4. Design process</a><br>
 <a href="#theory">5. Design theory</a><br>
 ***
 
@@ -34,7 +34,7 @@ Our design team has currently X members:
 * Pascal Schilp
 * Jodie Loi
 * Joey Sim
-* Petra Jääskeläinen 
+* Petra Jääskeläinen @petrajaaskelainen
 * Rittam Debnath
 * Victoria Yang
 * Sanu Thapa
@@ -50,6 +50,7 @@ Communication channel for the team is Telegram. Please be considerate and avoid 
 
 ### 3. UX Strategy & Timeline
 
+**3.1. Overview**
 The project started with technology or idea-driven approach and rapidly proceeded to prototyping, so the main challenge is currently to incorporate the beginning phase of a UX design process (research and validation) into the process. The past and planned timeline for actions for the project: 
 
 Past 
@@ -66,7 +67,7 @@ Future (taking a step back in the UX process):
 5. **Development:** Bringing the design changes into the working product (passing on to development team)
 6. **Evaluation:** Usability tests and heuristic evaluations for the working product
 
-**Current division of tasks**
+**3.2. Task breakdown**
 
 <table>
 <tr><th><div class="bar">Completed</div></th></tr>
@@ -98,15 +99,19 @@ Future (taking a step back in the UX process):
 - [x] Background research (similar applications, requirements, etc.) 			Sanu, Naomi (?)
 - [x] UX research (prototype and study different design options) 
 
-**3.X. Design specifications**
+***
+
+<a id="process"></a>
+
+### 4. UX/UI Design Process
+
+**4.1. Design brief**
 
 Target users: 1) human rights specialists 2) journalists 3) civilians (in the future also 4) data analysts)
 
-***
+**4.2. User research**
 
-<a id="resources"></a>
-
-### 4. UX/UI Design Resources
+**4.3. Requirements**
 
 <a id="theory"></a>
 
