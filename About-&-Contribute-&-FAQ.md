@@ -6,8 +6,8 @@
 <a href="#introduction">4. Team</a><br>
 <a href="#introduction">5. User guide</a><br>
 ***
-
-### Introduction <a id="introduction"></a>
+<a id="introduction"></a>
+### Introduction
 Project Lockdown is a non-partisan, xxxxxx project. It aims to reflect the different lockdowns that countries are undergoing during the COVID-19 crisis.
 
 Project Structure
