@@ -1,4 +1,4 @@
-![logo](https://github.com/Code-for-All/lockdown/raw/master/src/assets/images/logo.png?raw=true)
+![logo](https://github.com/Code-for-All/lockdown/blob/master/src/assets/images/logo.png?raw=true)
 ***
 
 
@@ -114,4 +114,3 @@ Verify you are in the Credits.
 
 
 Thanks!!!
-
