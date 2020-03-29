@@ -12,6 +12,8 @@ You can use these shortURLs to access project's website and resources and to sha
 * GitHub Repository: https://tiof.click/lockdownrepo
 * UI/UX reference: https://tiof.click/lockdownDev
 
+### Contribute
+
 ### User guide
 How can I use Project Lockdown?
 
