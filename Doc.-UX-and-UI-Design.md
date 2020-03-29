@@ -42,6 +42,7 @@ Our design team has currently X members:
 * Reza Soleimani
 
 **2.3. Communication**
+
 Communication channel for the team is Telegram. Please be considerate and avoid over saturating the team channel with messages: if you have discussion that only concern on of the team members, contact them directly to discuss it. Update the team in a clear and concise way about delivered outcomes or when asking feedback for work. 
 
 ***
