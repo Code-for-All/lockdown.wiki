@@ -1,0 +1,21 @@
+![logo](https://github.com/Code-for-All/lockdown/blob/master/src/assets/images/logo.png?raw=true)
+
+***
+
+### Introduction
+Project Lockdown is a non-partisan, xxxxxx project. It aims to reflect the different lockdowns that countries are undergoing during the COVID-19 crisis.
+
+### Quick links:
+You can use these shortURLs to access project's website and resources and to share them around:
+* Project Lockdown Platform: https://tiof.click/lockdown
+* Data Source: https://tiof.click/lockdowndata
+* GitHub Repository: https://tiof.click/lockdownrepo
+* UI/UX reference: https://tiof.click/lockdownDev
+
+### User guide
+How can I use Project Lockdown?
+
+FAQ
+
+How do you determine countries and/or territories?
+We include countries and territories based on whether they have cases related to this crisis or not. 
