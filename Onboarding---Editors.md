@@ -37,6 +37,19 @@ Data Verification
 - Review flagged Data Entries
 - Review that platform shows information properly (UI/UX confirmation)
 
+Platform/Tools
+- Communications: Telegram
+* * - One on one
+* * - Editors Group
+
+Trello: Tasks management
+
+G Suite: Data Entry
+
+
+
+
+
 
 
 
