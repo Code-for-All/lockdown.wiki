@@ -1,7 +1,13 @@
 ![logo](https://github.com/Code-for-All/lockdown/blob/master/src/assets/images/logo.png?raw=true)
 ***
+<a href="#introduction">1. Introduction</a><br>
+<a href="#introduction">2. Quick links</a><br>
+<a href="#introduction">3. Contribute</a><br>
+<a href="#introduction">4. Team</a><br>
+<a href="#introduction">5. User guide</a><br>
+***
 
-### Introduction
+### Introduction <a id="introduction"></a>
 Project Lockdown is a non-partisan, xxxxxx project. It aims to reflect the different lockdowns that countries are undergoing during the COVID-19 crisis.
 
 Project Structure
