@@ -30,16 +30,16 @@ Figma is used for UI/UX prototyping and UX deliverables, as well as visual desig
 
 **2.2. Team**
 
-Our design team has currently X members: 
-* Pascal Schilp
-* Jodie Loi
-* Joey Sim
-* Petra Jääskeläinen @petrajaaskelainen
-* Rittam Debnath
-* Victoria Yang
-* Sanu Thapa
-* Naomi DSouza
-* Reza Soleimani
+Our design team has currently X members:
+<br><br><sup> * Pascal Schilp</sup>
+<br><sup> * Jodie Loi</sup>
+<br><sup> * Joey Sim</sup>
+<br><sup> * Petra Jääskeläinen @petrajaaskelainen</sup>
+<br><sup> * Rittam Debnath</sup>
+<br><sup> * Victoria Yang</sup>
+<br><sup> * Sanu Thapa</sup>
+<br><sup> * Naomi DSouza</sup>
+<br><sup> * Reza Soleimani</sup>
 
 **2.3. Communication**
 
