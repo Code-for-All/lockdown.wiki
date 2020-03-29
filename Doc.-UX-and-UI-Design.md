@@ -67,26 +67,36 @@ Future (taking a step back in the UX process):
 6. **Evaluation:** Usability tests and heuristic evaluations for the working product
 
 **Current division of tasks**
-What is done 
-* Sketches				Jean
-* UI mockups vs. 1			Jean/Pascal
-* Logo					Jod
-* Heuristic Evaluation			Sanu
 
-What is currently worked on:
-* Personas				Ryu
-* Sitemap (mobile application)		Petra
-* Task flow (mobile application)		Petra
-* User flow (mobile application)		Petra
-* Wireflow (mobile application)		Petra
-* Experience map (mobile application)	Petra
-* Visual identity system			Joey
+<table>
+<tr><th><div class="bar">Completed</div></th></tr>
+</table>
 
-* What is yet to do:
-* User research (interviews to gather user preferences and profiles)		Sanu, Naomi (?)
-* Background research (similar applications, requirements, etc.) 			Sanu, Naomi (?)
-* UX research (prototype and study different design options) 
+- [x] Sketches v.1 (Jean/Pascal)
+- [x] UI mockups v.1 (Jean/Pascal)
+- [x] Logo v.1 (Jod)
 
+<table>
+<tr><th><div class="bar">In progress</div></th></tr>
+</table>
+
+- [] User research v.1 (Sanu)
+- [] Heuristic Evaluation v.1 (Sanu)
+- [] Personas (Rittam)
+- [] Sitemap (mobile application v.1) (Petra)
+- [] Task flow (mobile application v.1) (Jod)
+- [] User flow (mobile application v.1) (Petra)
+- [] Wireflow (mobile application v.1) (Petra)
+- [] Experience map (mobile application v.1) (Petra)
+- [] Visual identity system (Joey)
+
+<table>
+<tr><th><div class="bar">To do</div></th></tr>
+</table>
+
+- [x] User research (interviews to gather user preferences and profiles)		Sanu, Naomi (?)
+- [x] Background research (similar applications, requirements, etc.) 			Sanu, Naomi (?)
+- [x] UX research (prototype and study different design options) 
 
 **3.X. Design specifications**
 
