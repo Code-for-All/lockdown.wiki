@@ -13,6 +13,7 @@ You can use these shortURLs to access project's website and resources and to sha
 * UI/UX reference: https://tiof.click/lockdownDev
 
 ### Contribute
+* Programmers: Technologies used Front-End Back-End. Please comment as much as possible your code. It helps others understand what you wanted to achieve.
 
 ### User guide
 How can I use Project Lockdown?
