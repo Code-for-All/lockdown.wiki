@@ -5,6 +5,18 @@
 ### Introduction
 Project Lockdown is a non-partisan, xxxxxx project. It aims to reflect the different lockdowns that countries are undergoing during the COVID-19 crisis.
 
+Write about:
+Project Structure
+Governance
+Team Representatives
+Check
+Global Coordinators
+UI/UX Team
+Developer Team
+Editor Team
+Project Management Projects are managed through Trello Kanban boards.
+List of technologies used (stack description)
+
 ### Quick links:
 You can use these shortURLs to access project's website and resources and to share them around:
 * Project Lockdown Platform: https://tiof.click/lockdown
@@ -13,6 +25,9 @@ You can use these shortURLs to access project's website and resources and to sha
 * UI/UX reference: https://tiof.click/lockdownDev
 
 ### Contribute
+UI/UX Team
+Developer Team
+Editor Team
 * Programmers: Technologies used Front-End Back-End. Please comment as much as possible your code. It helps others understand what you wanted to achieve.
 
 ### User guide
