@@ -1,9 +1,27 @@
 ![logo](https://github.com/Code-for-All/lockdown/blob/master/src/assets/images/logo.png?raw=true)
-
 ***
 
 ### Introduction
 Project Lockdown is a non-partisan, xxxxxx project. It aims to reflect the different lockdowns that countries are undergoing during the COVID-19 crisis.
+
+Project Structure
+
+Governance
+
+Team Representatives
+
+Check
+Global Coordinators
+
+UI/UX Team
+
+Developer Team
+
+Editor Team
+
+Project Management Projects are managed through Trello Kanban boards.
+
+List of technologies used (stack description)
 
 Write about:
 Project Structure
@@ -29,6 +47,14 @@ UI/UX Team
 Developer Team
 Editor Team
 * Programmers: Technologies used Front-End Back-End. Please comment as much as possible your code. It helps others understand what you wanted to achieve.
+
+### Teams 
+They are here listed in order of "Execution"
+Ieas discussed & approved (Coordination) -> UI/UX established and documented -> Devs code it -> Editors populate the data
+Coordination
+UI/UX
+Devs
+Editors
 
 ### User guide
 How can I use Project Lockdown?
