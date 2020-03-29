@@ -89,8 +89,24 @@ Go to https://TIOF.Click/LockdownData and request Access. Your onboarding superv
 ## Familiarize yourself with the sheet
 Exercise: Find your country tab
 
+## Creaate a Data Entry
+@@@We need to produce some sample data to enter.
 
+## Review some Data Entry
+@@@We needd to produce some sample data with errors for supervision.
+
+## Review a flagged Data Entry
+@@@We need to simulate a flagged Data Entry.
 
 WORD OF CAUTION
 Now that you are and Editor you can BREAK THINGS. Please act responsibly. It's OK to make mistakes, just report them so we can fix them all together.
+
+
+# Q & A
+
+# One last thing:
+Verify you are in the Credits.
+
+
+Thanks!!!
 
