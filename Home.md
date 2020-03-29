@@ -10,6 +10,31 @@
 ### Introduction
 Project Lockdown is a non-partisan, xxxxxx project. It aims to reflect the different lockdowns that countries are undergoing during the COVID-19 crisis.
 
+The project intends to map the different lockdowns we have around the world, measuring a number of relevant metrics. 
+The idea is to give an overview of the situation to people and if possible make it so that it helps journalists and Human Rights defenders in their reporting and overseeing tasks.
+
+# Objectives
+
+# Intended audience (Personas)
+- Users (only visual consumption)
+- Journalists / Media
+- HR Defender / Humanitarian
+- Data Scientist / Dev
+- Researcher (?)
+
+# Usage Cases
+
+
+# Background perspective
+Based on UDHR.
+Each data point is measuring infringements of Universal Rights, International Rights, etc.
+
+# Roadmap
+
+
+# Future features
+
+
 Project Structure
 
 Governance
@@ -20,6 +45,9 @@ Check
 Global Coordinators
 
 UI/UX Team
+- UX Research
+- UX Design
+
 
 Developer Team
 
