@@ -1,3 +1,7 @@
+![logo](https://github.com/Code-for-All/lockdown/raw/master/src/assets/images/logo.png?raw=true)
+***
+
+
 Estimated duration: 1h
 
 Introduction
