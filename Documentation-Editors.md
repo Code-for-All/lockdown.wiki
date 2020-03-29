@@ -1,16 +1,23 @@
 ![logo](https://github.com/Code-for-All/lockdown/blob/master/src/assets/images/logo.png?raw=true)
 ***
+Editor Documentation
 
+<a href="#introduction">1. Introduction</a><br>
+<a href="#gettingstarted">2. Getting started</a><br>
+<a href="#contribute">3. Roles</a><br>
+<a href="#team">4. Vocabulary</a><br>
+<a href="#userguide">5. Editor tasks</a><br>
+<a href="#userguide">6. Platform/tools</a><br>
+***
 
-Estimated duration: 1h
+<a id="introduction"></a>
 
-Introduction
-What is Project Lockdown?
+### Introduction
+* Estimated duration: 1h
+* What is Project Lockdown?
+* Objectives
 
-Objectives
-
-
-Getting started:
+### Getting started:
 - EoI registration
 https://TIOF.Click/LockdownEoI
 Mandatory: Trello
@@ -18,20 +25,20 @@ Mandatory: Trello
 You will then receive a link to the corresponding Telegram Group.
 
 
-# Roles
+### Roles
 There are a number of Teams in Project Lockdown.
 - Coordinators
 - UI/UX
 - Devs
 - Editors
 
-Vocabulary
+### Vocabulary
 - Data Source
 - Data Entry
 - (Trello) Card
 - (Trello) List
 
-Editor's Tasks
+### Editor's Tasks
 Sources:
 - Find sources of information and report them.
 - Clean/comb/sort the Public Submissions.
@@ -45,7 +52,7 @@ Data Verification
 - Review flagged Data Entries
 - Review that platform shows information properly (UI/UX confirmation)
 
-Platform/Tools
+### Platform/Tools
 - Communications: Telegram
 * * - One on one
 * * - Editors Group
