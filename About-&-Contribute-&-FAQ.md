@@ -56,7 +56,7 @@ Developer Team
 Editor Team
 * Programmers: Technologies used Front-End Back-End. Please comment as much as possible your code. It helps others understand what you wanted to achieve.
 
-<a id="teams"></a>
+<a id="team"></a>
 ### Teams 
 They are here listed in order of "Execution"
 Ieas discussed & approved (Coordination) -> UI/UX established and documented -> Devs code it -> Editors populate the data
