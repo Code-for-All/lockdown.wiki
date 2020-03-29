@@ -1,3 +1,4 @@
+Estimated duration: 1h
 
 Introduction
 What is Project Lockdown?
