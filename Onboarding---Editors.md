@@ -10,8 +10,10 @@ Getting started:
 https://TIOF.Click/LockdownEoI
 Mandatory: Trello
 
+You will then receive a link to the corresponding Telegram Group.
 
-Roles
+
+# Roles
 There are a number of Teams in Project Lockdown.
 - Coordinators
 - UI/UX
@@ -22,6 +24,7 @@ Vocabulary
 - Data Source
 - Data Entry
 - (Trello) Card
+- (Trello) List
 
 Editor's Tasks
 Sources:
@@ -46,10 +49,48 @@ Trello: Tasks management
 
 G Suite: Data Entry
 
+# Flows
+##General
+Source -> Data Entry -> Revision -> Publishing
+
+## Entering data
+- Select Source Card
+- Move Card to Work in Progress List
+- Analyze the data
+- Introduce data in Data Source
+- Mark for revision (if necessary)
+
+## Selecting Data O
+Sources of Cards:
+- Trello direct
+- Trello App
+- Public Submissions
+
+3 types of Lists
+- Public Submissions
+- Sources to Investigate
+- Sources available
+
+## Using the Data Source
+### Accessing the Data Source
+- From the G Sheet itself
+- From the map itself (Country Details)
+
+- G Sheet
+- Global Tab
+- Country Tabs
 
 
 
+# Exercises
+## Registering the Editor
+Go to https://TIOF.Click/LockdownData and request Access. Your onboarding supervisor will grant you access.
+
+## Familiarize yourself with the sheet
+Exercise: Find your country tab
 
 
 
+WORD OF CAUTION
+Now that you are and Editor you can BREAK THINGS. Please act responsibly. It's OK to make mistakes, just report them so we can fix them all together.
 
