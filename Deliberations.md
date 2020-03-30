@@ -1,0 +1,22 @@
+
+Data in Project Lockdown revolves around Data Entry sets. 
+Each Data Entry set is composed of a number of Data Points (which in turn are composed by attributes).
+
+Every Data Entry is publicly available for transparency. When a user wishes to raise a concern, it can do so by filing a Deliberation request via GitHub.
+LINK
+
+For Editors, they can create Deliberations directly from the Data Source document.
+Each Data Entry set has an IssueID and a Deliberation link field.
+
+IssueID field: stores the Issue ID of the Deliberation (if existing)
+- If empty = There is still no Issue opened for this Data Entry.
+- If value (numeric) = Issue ID on GitHub.
+
+The Deliberation link: field offers a hyperlink
+- If IssueID is empty = Hyperlink to create a new Issue on GitHub of type Deliberation.
+- If IssueId has a value (numeric) = Hyperlink to visit the Issue on GitHub.
+ 
+Deliberations are created:
+Title: Including the Data Entry UUID for easy search.
+Body: Some simple introduction text.
+
