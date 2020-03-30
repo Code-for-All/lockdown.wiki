@@ -113,10 +113,11 @@ Due to the covid situation countries all around the world are setting restrictio
 Target users: 1) human rights specialists 2) journalists 3) civilians (in the future also 4) data analysts)
 Target actions: 
 
+*4.2. Design process overviewh*
 ![design process](https://miro.medium.com/max/2550/1*D4IK6nL5vsukKPDSKVB7iA.png)
 <sup>Source: https://medium.com/nyc-design/ux-ui-design-process-for-beginner-753952bb2241</sup>
 
-**4.2. User research**
+*4.3. User research*
 
 **4.3. Empathizing*
 
