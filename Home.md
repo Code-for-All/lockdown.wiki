@@ -13,16 +13,28 @@ Project Lockdown is a non-partisan, xxxxxx project. It aims to reflect the diffe
 The project intends to map the different lockdowns we have around the world, measuring a number of relevant metrics. 
 The idea is to give an overview of the situation to people and if possible make it so that it helps journalists and Human Rights defenders in their reporting and overseeing tasks.
 
+Project Lockdown does NOT make predictions. It identifies official pronouncement sources (see Sources Policy - @@@Pending) to establish what do different government bodies establish for their territories. Mappings reflecting the future are an application of such pronouncements only.
+
 # Objectives
 
 # Intended audience (Personas)
 - Users (only visual consumption)
+To have an understanding of how much the world is clamping down.
+People will need to see how mobility is being reduce and how long that will take place. It is not easy to compose a mental map of such things, specially if you don't have access to all the info (which is the usual situation).
+## Usage Cases
+- To observe, in a graphical, easy to understand manner, the evolution of the effects of COVID-19 lockdowns over the world.
+- To observe/decide when will the world open up again. People need to travel for events, for leisure, for work. They need to know how much will this be possible or not from a legal perspective.
+
 - Journalists / Media
+Currently there is no such mapping anywhere. The only mapping bearing some resemblance was this one:
+https://localfocus2.appspot.com/5e7b8d2dd6de8
+It is very basic and provides only limited information.
+We believe that journalists can benefit of not only a global perception of the lockdowns and their evolution but also from the several metrics we are capturing (and of which we will be creating visual reports).
+
 - HR Defender / Humanitarian
 - Data Scientist / Dev
 - Researcher (?)
 
-# Usage Cases
 
 
 # Background perspective
