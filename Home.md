@@ -32,8 +32,15 @@ It is very basic and provides only limited information.
 We believe that journalists can benefit of not only a global perception of the lockdowns and their evolution but also from the several metrics we are capturing (and of which we will be creating visual reports).
 
 - HR Defender / Humanitarian
+HRDs are likely to benefit from the mapping, aside from all of the above, in that they can have a sense of where HR abuses may be happening now or in the future.
+Consider that "the military still out there" when a lockdown has passed is a clear signal that something needs analysis.
+
 - Data Scientist / Dev
+Since Project Lockdown is capturing novel data points not available in other mappings, we likely in a position to be able to help with them.
+One of the items in the roadmap is to create a REST API so that this data can be used in other platforms as part of Open Governance movements.
+
 - Researcher (?)
+It is likely that the information, both from a visual and from an API perspectives will be potentially of use for researchers in the months to come.
 
 
 
