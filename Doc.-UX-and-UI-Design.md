@@ -108,7 +108,10 @@ Future (taking a step back in the UX process):
 
 **4.1. Design brief**
 
+Due to the covid situation countries all around the world are setting restrictions to contain the spread. Each country has decisions to make regarding their approach for addressing the situation. Some of the restrictions influence constitutional citizenship rights (like freedom of movement) and therefore citizen awareness and criticality become increasingly important at times like these. It’s important to support citizenship participation in the discussion regarding the government decision-making and actions through raising the awareness of the current situation on regional and global levels. It is also important to support people developing more concrete understanding of various aspects of the lockdown restrictions (impacts on institutions, commerce, travel) and have ability to compare the governmental actions taken in different countries and in relation to the spread of the infections. There are various different people (human rights specialists, journalists, civilians) interested in understanding how mobility is being reduced by restrictions and how long that will take place and can benefit from visualisation application, as it offers an opportunity to build a better mental map for the situation. 
+
 Target users: 1) human rights specialists 2) journalists 3) civilians (in the future also 4) data analysts)
+Target actions: 
 
 **4.2. User research**
 
