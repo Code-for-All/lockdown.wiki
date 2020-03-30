@@ -113,7 +113,7 @@ Due to the covid situation countries all around the world are setting restrictio
 Target users: 1) human rights specialists 2) journalists 3) civilians (in the future also 4) data analysts)
 Target actions: 
 
-![design process](https://miro.medium.com/max/1400/1*glFXO8pwx6t5Ys95vrWjaQ.jpeg)
+![design process](https://miro.medium.com/max/2550/1*D4IK6nL5vsukKPDSKVB7iA.png)
 
 **4.2. User research**
 
