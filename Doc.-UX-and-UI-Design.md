@@ -115,6 +115,10 @@ Target actions:
 
 **4.2. User research**
 
+**Personas** 
+
+personas are done because it helps in design to understand the motivations and needs of the people when they are specified in more detailed manner when designing the interaction and tasks. It basically helps to design in a way that makes them achieve what they want in the most effective or enjoyable way. And they are better quality when they are based on background research, because then it is possible to hear the insights from real users, but sometimes also they are made on the fly without research.
+
 **4.3. Requirements**
 
 <a id="theory"></a>
