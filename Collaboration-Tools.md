@@ -5,7 +5,9 @@
 
 ## Figma
 
+
 ## Telegram
+
 
 ## Slack
 Project Lockdown is hosted in XXXXX Slack, #Lockdown channel.
@@ -14,6 +16,7 @@ Please use threads as much as possible when discussing ideas or concepts. Keep t
 Organizing the conversations is important for everyone to be able to follow them.
 
 ## GitHub
+https://github.com
 
 ## Git Kraken
-
+https://www.gitkraken.com/
