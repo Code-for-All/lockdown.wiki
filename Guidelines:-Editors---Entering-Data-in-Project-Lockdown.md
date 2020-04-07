@@ -75,20 +75,28 @@ Automatically generated, it uniquely identifies each Data Entry set in the datab
 Automatically generated, it indicates the date and time that a Data Entry set was created, measured respective to UTC+0 (GMT+0).  
 **Rule of thumb:** You do not have to worry about this field.
 
-##### Deliberation
+##### (3) Deliberation
 This section is used to link a Data Entry set with the platform where Deliberations may be had if there some information is flagged. You can safely ignore this part for the time being.  
 **Rule of thumb:** You do not have to worry about these fields at the moment.
 
-##### Editor
+##### (4) Status
+This field indicates the status of this Data Entry set. It determines whether the information is ready to go live or not.  
+Possible values:  
+- Standby: The Data Entry set is yet not ready and must be be reviewed.  
+- Ready: The Data Entry set is considered ready and will be shown in the website.  
+- Demo: For internal use.  
+- Flagged: The Data Entry set has some information that has been contested or otherwise considered inaccurate. The information will still go live although it will undergo a revision. For more information on your how Project Lockdown deals with flagged information, please visit our [Transparency and Accountability Policy](Transparency and Accountability Policy)
+
+##### (5) Editor
 This field allows you to identify who is the Editor for this Data Entry set.  
 **How to use:** Just select your name out of list.  
 _What if my name is not on the list?_ Please notify one of the Coordinators.
 
-##### Reviewed by
+##### (5) Reviewed by
 This field allows you to identify who is the Editor/Coordinator who reviewed this Data Entry set.  
 **Rule of thumb:** You do not have to worry about this field.
 
-##### Type
+##### (6) Type
 This field indicates the TYPE of Source to be encoded by this Data Entry set.  
 **How to use:** Select the type of Source.  
 **Rule of thumb:** Please always try to find the actual official pronouncement. Government >>>> Media > Other sources.
@@ -107,18 +115,18 @@ Each Data Point is composed by 4 fields:
 _Example:_ Official Gazette 23-2020 or Real Decreto 45-7/2020
 
 #### (10.2) Source URL
-**Ask yourself:** How could I verify the data that is reflected in this Data Entry set?	
-**How to Answer:** Enter the URL to the Source. It doesn't matter if its a website or a PDF document, for instance.
+**Ask yourself:** How could I verify the data that is reflected in this Data Entry set?  
+**How to Answer:** Enter the URL to the Source. It doesn't matter if its a website or a PDF document, for instance.  
 _Example:_ https://www.pmo.gov.my/2020/03/perutusan-khas-yab-perdana-menteri-mengenai-covid-19-16-mac-2020/
 
-(10.3) Title of the Status
-Ask yourself: Does the Source announce a change on the official Status of the Territory? That being the case, how is the government calling that new Status?
-How to Answer: This field applies ONLY if the Source announces a change in the legal Status of the Territory. Try to find the name of the new Status in the dropdown and select it. If it doesn't exist there, select "Others(Yes) and indicate the new Status name on the Details field.
-Examples:
+#### (10.3) Title of the Status
+**Ask yourself:** Does the Source announce a change on the official Status of the Territory? That being the case, how is the government calling that new Status?  
+**How to Answer:** This field applies ONLY if the Source announces a change in the legal Status of the Territory. Try to find the name of the new Status in the dropdown and select it. If it doesn't exist there, select "Others(Yes) and indicate the new Status name on the Details field.  
+_Examples:_  
 a) The new Status is "State of Alarm": That Status exists so just select 
 b) The new Status is "State of Fantasy": That Status doesn't exist so select "Others (Yes)" and indicate "State of Fantasy in Details.
 
-(10.4) Date of issuance
+#### (10.4) Date of issuance
 Ask yourself: When did this Source be made public? From when and until when will it apply?
 How to Answer:
 Answer: Indicate the Date of Issuance
