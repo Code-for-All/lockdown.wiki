@@ -8,10 +8,11 @@ This guide is aimed at Editors to help them in their task of analyzing sources a
 A document from which the information needed by Project Lockdown can be obtained.
 For more information on how Project Lockdown selects Sources, please check our [[Sources Policy|Sources Policy]].
 
-Data Point:
+### Data Point
 
-Territory:
+### Territory
 In short, if a piece of Earth has an ISO Alpha 3 code, it will be included in Project Lockdown.
+For more information on how Project Lockdown selects Territories, please check our [[Territories Policy|Territories Policy]].
 
 
 Data Entry Sets
