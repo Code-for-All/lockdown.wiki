@@ -99,7 +99,8 @@ This field allows you to identify who is the Editor/Coordinator who reviewed thi
 ##### (6) Type
 This field indicates the TYPE of Source to be encoded by this Data Entry set.  
 **How to use:** Select the type of Source.  
-**Rule of thumb:** Please always try to find the actual official pronouncement. Government >>>> Media > Other sources.
+**Rule of thumb:** Please always try to find the actual official pronouncement.  
+Government >>>> Media > Other sources.
 
 #### Data Point answers
 Each Data Point is composed by 4 fields:  
@@ -127,19 +128,19 @@ a) The new Status is "State of Alarm": That Status exists so just select
 b) The new Status is "State of Fantasy": That Status doesn't exist so select "Others (Yes)" and indicate "State of Fantasy in Details.
 
 #### (10.4) Date of issuance
-Ask yourself: When did this Source be made public? From when and until when will it apply?
-How to Answer:
-Answer: Indicate the Date of Issuance
-Start Date: Indicate when the Source starts to apply.
-End Date: Indicate when the Source ends to apply.
-Details: Indicate any details you deem relevant.
-Examples: A pronouncement X was issued on the 1st of March. It indicates it will enter in effect on the 3rd of March for a period of 6 months.
-Answer: 1 March
-Start Date: 3 March
-End Date: 3 September
-Details: No extra information seems relevant so this field remains empty.
+**Ask yourself:** When did this Source be made public? From when and until when will it apply?  
+**How to Answer:**  
+- Answer: Indicate the Date of Issuance
+- Start Date: Indicate when the Source starts to apply.
+- End Date: Indicate when the Source ends to apply.
+- Details: Indicate any details you deem relevant.
+_Example:_ A pronouncement X was issued on the 1st of March. It indicates it will enter in effect on the 3rd of March for a period of 6 months.
+- Answer: 1 March
+- Start Date: 3 March
+- End Date: 3 September
+- Details: No extra information seems relevant so this field remains empty.
 
-(20.1) What is the maximum assembly allowed (PAX)?
+#### (20.1) What is the maximum assembly allowed (PAX)?
 Ask yourself: How many people can get together, in an open space, freely, in compliance to the basic Human Right of Freedom of Association?
 How to Answer: Enter the number dictated by the Source. Should there be any special circumstances, please indicate them on Details.
 Answer: The number of PAX 
@@ -152,7 +153,7 @@ Start Date: 14 March
 End Date: 1 April
 Details: Exception: For larger families under same roof this limitation does not apply.
 
-(20.2) Are citizens allowed to leave their homes?
+#### (20.2) Are citizens allowed to leave their homes?
 Ask yourself: Can regular people go out of their homes? Is their Freedom of Movement being respected?
 (This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, esential personel, law enforcement, etc.)
 How to Answer:
@@ -170,7 +171,7 @@ Start Date: 1 March
 End Date: 15 March
 Details: Exception: Walking dogs is allowed.
 
-(20.3) Is going on the street allowed?
+#### (20.3) Is going on the street allowed?
 Ask yourself: Can regular people do outdoor activities? Is their Freedom of Movement being respected?
 (This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, esential personel, law enforcement, etc.)
 How to Answer:
@@ -188,7 +189,7 @@ Start Date: 1 March
 End Date: 15 March
 Details: Exception: Walking dogs is allowed.
 
-(20.4) Is attending religious sites allowed?
+#### (20.4) Is attending religious sites allowed?
 Ask yourself: Can people go to religious sites? Is their Freedom of Believe being observed (UDHR, Article 18)?
 How to Answer:
 Select one of these options:
@@ -206,7 +207,7 @@ End Date: 15 April
 Details: None.
 
 
-(20.5) Is going to work allowed?
+#### (20.5) Is going to work allowed?
 Ask yourself: Can people go to their working place? Is their Right to Work being observed (UDHR, Article 23)?
 How to Answer:
 Select one of these options:
@@ -223,7 +224,7 @@ Start Date: 1 April
 End Date: 15 April
 Details: None
 
-(20.6) Is the military NOT deployed?
+#### (20.6) Is the military NOT deployed?
 Ask yourself: Has there been NO INCREASE in response from the army during this pandemic? Do you observe the SAME forces being deployed as before the crisis?
 How to Answer:
 Select one of these options:
@@ -240,7 +241,7 @@ Start Date: 1 April
 End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
 Details: None.
 
-(20.7) Is going to academia allowed?
+#### (20.7) Is going to academia allowed?
 Ask yourself: Can students, of any category, go to their learning centre? 
 How to Answer:
 Select one of these options:
@@ -258,7 +259,7 @@ End Date: (NOTE, there is NO end date in the mandate so this field is left empty
 Details: None.
 
 
-(20.8) Is going to shops allowed?
+#### (20.8) Is going to shops allowed?
 Ask yourself: Can people go to shop without restrictions?
 How to Answer:
 Select one of these options:
@@ -275,7 +276,7 @@ Start Date: 25 March
 End Date: 30 April
 Details: None.
 
-(20.9) Is Electricity functioning nominally?
+#### (20.9) Is Electricity functioning nominally?
 Ask yourself: Has the Government established reassurances on supplying electricity to their citizens?
 How to Answer:
 Select one of these options:
@@ -292,8 +293,7 @@ Start Date: 18 March
 End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
 Details: None.
 
-
-(20.10) Is Electricity functioning nominally?
+#### (20.10) Is Electricity functioning nominally?
 Ask yourself: Has the Government established reassurances on water supply to their citizens?
 How to Answer:
 Select one of these options:
@@ -310,8 +310,7 @@ Start Date: 15 March
 End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
 Details: None.
 
-
-(20.11) Is Internet functioning nominally?
+#### (20.11) Is Internet functioning nominally?
 Ask yourself: Has the Government established reassurances to provide communication services to their citizens?
 How to Answer:
 Select one of these options:
@@ -327,8 +326,4 @@ Answer: No.
 Start Date: 20 March
 End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
 Details: Voice calls are available, only Data is not.
-
-
-
-
 
