@@ -143,7 +143,7 @@ _Example:_ A pronouncement X was issued on the 1st of March. It indicates it wil
 
 #### (20.1) What is the maximum assembly allowed (PAX)?
 **Ask yourself:** How many people can get together, in an open space, freely, in compliance to the basic Human Right of Freedom of Assembly and Association (UDHR, Article 20)?  
-**How to Answer: ** Enter the number dictated by the Source. Should there be any special circumstances, please indicate them on Details.  
+**How to Answer:** Enter the number dictated by the Source. Should there be any special circumstances, please indicate them on Details.  
 - Answer: The number of PAX 
 - Start Date: Indicate when the restriction starts to apply.
 - End Date: Indicate when the restriction ends to apply.
