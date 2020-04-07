@@ -209,50 +209,58 @@ Examples: Singapore mandates that from 1 April March to 15 April all offices are
 Answer: No
 Start Date: 1 April
 End Date: 15 April
-Details: None.
+Details: None
 
-
-
-
-(20.6) Is going to work allowed?
-Ask yourself: Can people go to their working place? Is their Right to Work being observed (UDHR, Article 23)?
+(20.6) Is the military NOT deployed?
+Ask yourself: Has there been NO INCREASE in response from the army during this pandemic? Do you observe the SAME forces being deployed as before the crisis?
 How to Answer:
 Select one of these options:
-- Yes: ABSOLUTE YES - People can go to their work place as usual, even if encouraged to work remotely.
-- No: ABSOLUTE NO - People are not allowed to go to their work place under no circumstance EXCEPT if they are a member of a force helping with the pandemic, such as medical frontliners, law enforcement, etc.
+- Yes: ABSOLUTE YES - There is no increase in numbers or otherwise in the streets.
+- No: ABSOLUTE NO - New reinforcements have been deployed in the streets.
 - Partially: Anything in between Yes and No.
 - Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
 Start Date: Indicate when the mandate starts to apply.
 End Date: Indicate when the mandate ends to apply.
 Details: Indicate any details you deem relevant.
-Examples: Singapore mandates that from 1 April March to 15 April all offices are to be closed and all non-essential services must work remotely.
+Examples: Malaysia has requested the military to join forces with Law Enforcement forces to ensure the roadblocks are properly manned in order to observe the lockdown from 20 March onwards.
 Answer: No
 Start Date: 1 April
-End Date: 15 April
+End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
+Details: None.
+
+(20.7) Is going to academia allowed?
+Ask yourself: Can students, of any category, go to their learning centre? 
+How to Answer:
+Select one of these options:
+- Yes: ABSOLUTE YES - It is possible for everyone to attend their learning institutions.
+- No: ABSOLUTE NO - It is forbidden to attend class and learning institutions are closed.
+- Partially: Anything in between Yes and No.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
+Start Date: Indicate when the mandate starts to apply.
+End Date: Indicate when the mandate ends to apply.
+Details: Indicate any details you deem relevant.
+Examples: Peru establishes that Primary and Secondary schools are to remain open whereas universities are to remain closed, from 1 April until further notice.
+Answer: Partially
+Start Date: 1 April
+End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
 Details: None.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+(20.8) Is going to shops allowed?
+Ask yourself: Can people go to shop without restrictions?
+How to Answer:
+Select one of these options:
+- Yes: ABSOLUTE YES - It is possible for everyone to go outdoors to shop anything they want.
+- No: ABSOLUTE NO - It is forbidden perform any kind of shopping outdoors.
+- Partially: Anything in between Yes and No.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
+Start Date: Indicate when the mandate starts to apply.
+End Date: Indicate when the mandate ends to apply.
+Details: Indicate any details you deem relevant.
+Examples: The US indicates that from 25 March to 30 April all shopping must be done online, no exceptions.
+Answer: No
+Start Date: 25 March
+End Date: 30 April
+Details: None.
 
 
