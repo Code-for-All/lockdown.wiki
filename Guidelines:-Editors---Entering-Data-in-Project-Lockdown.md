@@ -100,7 +100,7 @@ Details: Any extra information you feel is relevant to keep track of.
 
 
 Data Entry Source questions:
-(10.1) Name of the pronouncement or media release
+[(10.1)](#10.1) Name of the pronouncement or media release
 Ask yourself: What is the name of the Source I am entering?
 How to Answer: Enter the official name of the Source document. Use the official denomination on the language it was issued, whenever possible.
 Examples: Official Gazette 23-2020 or Real Decreto 45-7/2020
