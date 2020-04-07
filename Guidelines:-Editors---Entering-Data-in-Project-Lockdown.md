@@ -167,11 +167,11 @@ _Example:_ Australia mandates that people may not gather in groups larger than 1
 - End Date: Indicate when the mandate ends to apply.
 - Details: Indicate any details you deem relevant.
 
-`_Example:_ Spain indicates that from 1 March to 15 March it is not allowed to leave home except in case of emergency, shopping and to walk dogs.`
-`- Answer: No`
-`- Start Date: 1 March`
-`- End Date: 15 March`
-`- Details: Exception: Walking dogs is allowed.`
+`_Example:_ Spain indicates that from 1 March to 15 March it is not allowed to leave home except in case of emergency, shopping and to walk dogs.
+- Answer: No
+- Start Date: 1 March
+- End Date: 15 March
+- Details: Exception: Walking dogs is allowed.`
 
 #### (20.3) Is going on the street allowed?
 **Ask yourself:** Can regular people do outdoor activities? Is their Freedom of Movement (UDHR, Article 13) being respected? (This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, essential personnel, law enforcement, etc.)
