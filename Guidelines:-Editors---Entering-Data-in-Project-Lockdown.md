@@ -8,37 +8,32 @@ This guide is aimed at Editors to help them in their task of analyzing sources a
 A document from which the information needed by Project Lockdown can be obtained.
 For more information on how Project Lockdown selects Sources, please check our [[Sources Policy|Sources Policy]].
 
+### Territory
+A Territory is a piece of land on Earth that Project Lockdown is monitoring.
+For more information on how Project Lockdown selects Territories, please check our [[Territories Policy|Territories Policy]].
+
 ### Data Point
 A Data Point is a piece of information extracted from a Source that is being measured by Project Lockdown.
 
 ### Data Entry set
 A Data Entry set is an organized collection of Data Points that is used to analyze the contents of a Source.
 **A Data Entry set can ONLY codify ONE Source. **
-Why?
-It is important that we keep track of the granular occurrence of pronouncements. This will allow us to evaluate how a territory evolved and how this may have affected their recovery.
-Rule of thumb: One Source, One Data Entry set.
-<span style="color:blue">some *blue* text</span>.
+**Why?**
+It is important that to keep track of the granular occurrence of pronouncements. This will allow to evaluate how mandates from a Territory evolved and how this may have affected their recovery.
+**Rule of thumb:** One Source, One Data Entry set.
 
-### Territory
-A Territory is a piece of land on Earth that Project Lockdown is monitoring.
-For more information on how Project Lockdown selects Territories, please check our [[Territories Policy|Territories Policy]].
-
-
-
-
-
-The Editor's data entry interface:
+## The Editor's data entry interface
 
 The current platform to enter data for Project Lockdown is a Google Sheet.
-You can find the latest revision of it always here: https://TIOF.Click/LockdownData
+You can find the latest revision of it always here: [https://TIOF.Click/LockdownData](https://TIOF.Click/LockdownData)
 
-How to use it:
+### How to use it the data entry interface
 
-Global sheet:
+#### The Global sheet
 In this sheet you'll find a list of all the Territories that Project Lockdown is monitoring.
 You'll see that on the left of each Territory name there is a hyperlink. Click on it to jump to that Territory's sheet.
 
-Rule of thumb: To introduce data about a Territory, find it on the Global sheet and click on the "Go to this tab!" link on the left.
+**Rule of thumb:** To introduce data about a Territory, find it on the Global sheet and click on the "Go to this tab!" link on the left.
 
 ISO3 sheet (Territory sheet):
 Each Territory has a sheet that is named after its ISO 3 Alpha code. We call these ISO3 sheets.
