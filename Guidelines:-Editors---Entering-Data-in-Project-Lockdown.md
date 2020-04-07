@@ -67,11 +67,11 @@ Data Entry sets are composed by:
 This section indicates information relative to the Data Entry set itself.
 It is composed by the following fields:
 
-##### EntryUID
-Automatically generated, it uniquely identifies each Data Entry set in the database.
+##### (1) EntryUID
+Automatically generated, it uniquely identifies each Data Entry set in the database. 
 **Rule of thumb:** You do not have to worry about this field.
 
-**Timestamp:** Automatically generated, it indicates the date and time that a Data Entry set was created, measured respective to UTC+0 (GMT+0).
+##### (2) Timestamp: Automatically generated, it indicates the date and time that a Data Entry set was created, measured respective to UTC+0 (GMT+0).
 **Rule of thumb:** You do not have to worry about this field.
 
 **Deliberation:** This section is used to link a Data Entry set with the platform where Deliberations may be had if there some information is flagged. You can safely ignore this part for the time being.
