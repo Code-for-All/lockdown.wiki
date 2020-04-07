@@ -264,3 +264,21 @@ End Date: 30 April
 Details: None.
 
 
+(20.9) Is Electricity functioning nominally?
+Ask yourself: Can people go to shop without restrictions?
+How to Answer:
+Select one of these options:
+- Yes: ABSOLUTE YES - It is possible for everyone to go outdoors to shop anything they want.
+- No: ABSOLUTE NO - It is forbidden perform any kind of shopping outdoors.
+- Partially: Anything in between Yes and No.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
+Start Date: Indicate when the mandate starts to apply.
+End Date: Indicate when the mandate ends to apply.
+Details: Indicate any details you deem relevant.
+Examples: The US indicates that from 25 March to 30 April all shopping must be done online, no exceptions.
+Answer: No
+Start Date: 25 March
+End Date: 30 April
+Details: None.
+
+
