@@ -75,6 +75,128 @@ Rule of thumb: You do not have to worry about this field.
 Deliberation: This section is used to link a Data Entry set with the platform where Deliberations may be had if there some information is flagged. You can safely ignore this part for the time being.
 Rule of thumb: You do not have to worry about these fields at the moment.
 
+Editor: This field allows you to identify who is the Editor for this Data Entry set.
+How to use: Just select your name out of list.
+What if my name is not on the list? Please notify one of the Coordinators.
+
+Reviewed by: This field allows you to identify who is the Editor/Coordinator who reviewed this Data Entry set.
+Rule of thumb: You do not have to worry about this field.
+
+Type: This field indicates the TYPE of Source to be encoded by this Data Entry set.
+How to use: Select the type of Source.
+Rule of thumb: Please always try to find the actual official pronouncement. Government >>>> Media > Other sources.
+
+
+
+Data Point answers
+Each Data Point is composed by 4 fields:
+Answer: The actual answer to the question posed for the Data Point.
+Start Date: When does the Answer start applying in time.
+End Date: When does the Answer stop applying in time.
+Details: Any extra information you feel is relevant to keep track of.
+
+
+Data Entry Source questions:
+(10.1) Name of the pronouncement or media release
+Ask yourself: What is the name of the Source I am entering?
+How to Answer: Enter the official name of the Source document. Use the official denomination on the language it was issued, whenever possible.
+Examples: Official Gazette 23-2020 or Real Decreto 45-7/2020
+
+(10.2) Source URL
+Ask yourself: How could I verify the data that is reflected in this Data Entry set?	
+How to Answer: Enter the URL to the Source. It doesn't matter if its a website or a PDF document, for instance.
+Examples: https://www.pmo.gov.my/2020/03/perutusan-khas-yab-perdana-menteri-mengenai-covid-19-16-mac-2020/
+
+(10.3) Title of the Status
+Ask yourself: Does the Source announce a change on the official Status of the Territory? That being the case, how is the government calling that new Status?
+How to Answer: This field applies ONLY if the Source announces a change in the legal Status of the Territory. Try to find the name of the new Status in the dropdown and select it. If it doesn't exist there, select "Others(Yes) and indicate the new Status name on the Details field.
+Examples:
+a) The new Status is "State of Alarm": That Status exists so just select 
+b) The new Status is "State of Fantasy": That Status doesn't exist so select "Others (Yes)" and indicate "State of Fantasy in Details.
+
+(10.4) Date of issuance
+Ask yourself: When did this Source be made public? From when and until when will it apply?
+How to Answer:
+Answer: Indicate the Date of Issuance
+Start Date: Indicate when the Source starts to apply.
+End Date: Indicate when the Source ends to apply.
+Details: Indicate any details you deem relevant.
+Examples: A pronouncement X was issued on the 1st of March. It indicates it will enter in effect on the 3rd of March for a period of 6 months.
+Answer: 1 March
+Start Date: 3 March
+End Date: 3 September
+Details: No extra information seems relevant so this field remains empty.
+
+(20.1) What is the maximum assembly allowed (PAX)?
+Ask yourself: How many people can get together, in an open space, freely, in compliance to the basic Human Right of Freedom of Association?
+How to Answer: Enter the number dictated by the Source. Should there be any special circumstances, please indicate them on Details.
+Answer: The number of PAX 
+Start Date: Indicate when the restriction starts to apply.
+End Date: Indicate when the restriction ends to apply.
+Details: Indicate any details you deem relevant.
+Examples: Australia mandates that people may not gather in groups larger than 10 from 14th March to 1st April. Exceptions are made for large families who may be sharing a same roof during the lockdown.
+Answer: 50
+Start Date: 14 March
+End Date: 1 April
+Details: Exception: For larger families under same roof this limitation does not apply.
+
+(20.2) Are citizens allowed to leave their homes?
+Ask yourself: Can regular people go out of their homes? Is their Freedom of Movement being respected?
+(This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, esential personel, law enforcement, etc.)
+How to Answer:
+Select one of these options:
+- Yes: ABSOLUTE YES - Under no circumstances people will get into legal trouble if they go out of their homes.
+- No: ABSOLUTE NO - If people go out as regularly and are caught outside of their homes they do face legal consequences EXCEPT if they do so for a justifiable emergency.
+- Partially: Anything in between Yes and No.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
+Start Date: Indicate when the mandate starts to apply.
+End Date: Indicate when the mandate ends to apply.
+Details: Indicate any details you deem relevant.
+Examples: Spain indicates that from 1 March to 15 March it is not allowed to leave home except in case of emergency, shopping and to walk dogs.
+Answer: No
+Start Date: 1 March
+End Date: 15 March
+Details: Exception: Walking dogs is allowed.
+
+(20.3) Is going on the street allowed?
+Ask yourself: Can regular people do outdoor activities? Is their Freedom of Movement being respected?
+(This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, esential personel, law enforcement, etc.)
+How to Answer:
+Select one of these options:
+- Yes: ABSOLUTE YES - Under no circumstances people will get into legal trouble if they go out for outdoor activities.
+- No: ABSOLUTE NO - If people our caught outdoors they do face legal consequences EXCEPT if they do so for a justifiable emergency.
+- Partially: Anything in between Yes and No.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
+Start Date: Indicate when the mandate starts to apply.
+End Date: Indicate when the mandate ends to apply.
+Details: Indicate any details you deem relevant.
+Examples: Spain indicates that from 1 March to 15 March it is not allowed to leave home except in case of emergency, shopping and to walk dogs.
+Answer: Partially
+Start Date: 1 March
+End Date: 15 March
+Details: Exception: Walking dogs is allowed.
+
+
+(20.4) Is attenting religiouns sites allowed?
+Ask yourself: Can regular people do outdoor activities? Is their Freedom of Movement being respected?
+(This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, esential personel, law enforcement, etc.)
+How to Answer:
+Select one of these options:
+- Yes: ABSOLUTE YES - Under no circumstances people will get into legal trouble if they go out for outdoor activities.
+- No: ABSOLUTE NO - If people our caught outdoors they do face legal consequences EXCEPT if they do so for a justifiable emergency.
+- Partially: Anything in between Yes and No.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
+Start Date: Indicate when the mandate starts to apply.
+End Date: Indicate when the mandate ends to apply.
+Details: Indicate any details you deem relevant.
+Examples: Spain indicates that from 1 March to 15 March it is not allowed to leave home except in case of emergency, shopping and to walk dogs.
+Answer: Partially
+Start Date: 1 March
+End Date: 15 March
+Details: Exception: Walking dogs is allowed.
+
+
+
 
 
 
