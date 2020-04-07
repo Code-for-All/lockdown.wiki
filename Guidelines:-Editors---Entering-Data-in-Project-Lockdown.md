@@ -163,6 +163,7 @@ Answer: Select one of these options:
 - No: ABSOLUTE NO - If people go out as regularly and are caught outside of their homes they do face legal consequences EXCEPT if they do so for a justifiable emergency.
 - Partially: Anything in between Yes and No.
 - Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.  
+
 Start Date: Indicate when the mandate starts to apply.  
 End Date: Indicate when the mandate ends to apply.  
 Details: Indicate any details you deem relevant.  
