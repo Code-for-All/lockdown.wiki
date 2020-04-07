@@ -148,188 +148,191 @@ _Example:_ A pronouncement X was issued on the 1st of March. It indicates it wil
 - Start Date: Indicate when the restriction starts to apply.
 - End Date: Indicate when the restriction ends to apply.
 - Details: Indicate any details you deem relevant.  
-_Example: _Australia mandates that people may not gather in groups larger than 10 from 14th March to 1st April. Exceptions are made for large families who may be sharing a same roof during the lockdown.
+
+_Example:_ Australia mandates that people may not gather in groups larger than 10 from 14th March to 1st April. Exceptions are made for large families who may be sharing a same roof during the lockdown.
 - Answer: 50
 - Start Date: 14 March
 - End Date: 1 April
 - Details: Exception: For larger families under same roof this limitation does not apply.
 
 #### (20.2) Are citizens allowed to leave their homes?
-**Ask yourself:** Can regular people go out of their homes? Is their Freedom of Movement (UDHR, Article 13) being respected? (This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, esential personel, law enforcement, etc.)  
-**How to Answer:**
-Select one of these options:  
-<div class="text-green">
-  This text is purple, <a href="#" class="text-inherit">including the link</a>
-</div>
-<div class="text-red mb-2">
-  .text-red on white
-</div>
+**Ask yourself:** Can regular people go out of their homes? Is their Freedom of Movement (UDHR, Article 13) being respected? (This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, essential personnel, law enforcement, etc.)  
+**How to Answer:**  
+Answer: Select one of these options:  
 - Yes: ABSOLUTE YES - Under no circumstances people will get into legal trouble if they go out of their homes.
 - No: ABSOLUTE NO - If people go out as regularly and are caught outside of their homes they do face legal consequences EXCEPT if they do so for a justifiable emergency.
 - Partially: Anything in between Yes and No.
-- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
-Start Date: Indicate when the mandate starts to apply.
-End Date: Indicate when the mandate ends to apply.
-Details: Indicate any details you deem relevant.
-Examples: Spain indicates that from 1 March to 15 March it is not allowed to leave home except in case of emergency, shopping and to walk dogs.
-Answer: No
-Start Date: 1 March
-End Date: 15 March
-Details: Exception: Walking dogs is allowed.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.  
+Start Date: Indicate when the mandate starts to apply.  
+End Date: Indicate when the mandate ends to apply.  
+Details: Indicate any details you deem relevant.  
+
+_Example:_ Spain indicates that from 1 March to 15 March it is not allowed to leave home except in case of emergency, shopping and to walk dogs.
+- Answer: No
+- Start Date: 1 March
+- End Date: 15 March
+- Details: Exception: Walking dogs is allowed.
 
 #### (20.3) Is going on the street allowed?
-Ask yourself: Can regular people do outdoor activities? Is their Freedom of Movement being respected?
-(This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, esential personel, law enforcement, etc.)
-How to Answer:
-Select one of these options:
+**Ask yourself:** Can regular people do outdoor activities? Is their Freedom of Movement (UDHR, Article 13) being respected? (This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, essential personnel, law enforcement, etc.)
+**How to Answer:**  
+Answer: Select one of these options:  
 - Yes: ABSOLUTE YES - Under no circumstances people will get into legal trouble if they go out for outdoor activities.
 - No: ABSOLUTE NO - If people our caught outdoors they do face legal consequences EXCEPT if they do so for a justifiable emergency.
 - Partially: Anything in between Yes and No.
-- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
-Start Date: Indicate when the mandate starts to apply.
-End Date: Indicate when the mandate ends to apply.
-Details: Indicate any details you deem relevant.
-Examples: Spain indicates that from 1 March to 15 March it is not allowed to leave home except in case of emergency, shopping and to walk dogs.
-Answer: Partially
-Start Date: 1 March
-End Date: 15 March
-Details: Exception: Walking dogs is allowed.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.  
+Start Date: Indicate when the mandate starts to apply.  
+End Date: Indicate when the mandate ends to apply.  
+Details: Indicate any details you deem relevant.  
+
+_Example:_ Spain indicates that from 1 March to 15 March it is not allowed to leave home except in case of emergency, shopping and to walk dogs.
+- Answer: Partially
+- Start Date: 1 March
+- End Date: 15 March
+- Details: Exception: Walking dogs is allowed.
 
 #### (20.4) Is attending religious sites allowed?
-Ask yourself: Can people go to religious sites? Is their Freedom of Believe being observed (UDHR, Article 18)?
-How to Answer:
-Select one of these options:
+**Ask yourself:** Can people go to religious sites? Is their Freedom of Believe being observed (UDHR, Article 18)?
+**How to Answer:**  
+Answer: Select one of these options:  
 - Yes: ABSOLUTE YES - Religious sites are open to the public and people can freely attend any time.
 - No: ABSOLUTE NO - Religious sites are closed and people can't go to them.
 - Partially: Anything in between Yes and No.
-- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
-Start Date: Indicate when the mandate starts to apply.
-End Date: Indicate when the mandate ends to apply.
-Details: Indicate any details you deem relevant.
-Examples: Malaysia mandates that from 13 March to 15 April religious sites of all creeds to be closed.
-Answer: No
-Start Date: 13 March
-End Date: 15 April
-Details: None.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.  
+Start Date: Indicate when the mandate starts to apply.  
+End Date: Indicate when the mandate ends to apply.  
+Details: Indicate any details you deem relevant.  
+
+_Example:_ Malaysia mandates that from 13 March to 15 April religious sites of all creeds to be closed.
+- Answer: No
+- Start Date: 13 March
+- End Date: 15 April
+- Details: None.
 
 
 #### (20.5) Is going to work allowed?
-Ask yourself: Can people go to their working place? Is their Right to Work being observed (UDHR, Article 23)?
-How to Answer:
-Select one of these options:
+**Ask yourself:** Can people go to their working place? Is their Right to Work being observed (UDHR, Article 23)?
+**How to Answer:**  
+Answer: Select one of these options:  
 - Yes: ABSOLUTE YES - People can go to their work place as usual, even if encouraged to work remotely.
 - No: ABSOLUTE NO - People are not allowed to go to their work place under no circumstance EXCEPT if they are a member of a force helping with the pandemic, such as medical frontliners, law enforcement, etc.
 - Partially: Anything in between Yes and No.
-- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
-Start Date: Indicate when the mandate starts to apply.
-End Date: Indicate when the mandate ends to apply.
-Details: Indicate any details you deem relevant.
-Examples: Singapore mandates that from 1 April March to 15 April all offices are to be closed and all non-essential services must work remotely.
-Answer: No
-Start Date: 1 April
-End Date: 15 April
-Details: None
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.  
+Start Date: Indicate when the mandate starts to apply.  
+End Date: Indicate when the mandate ends to apply.  
+Details: Indicate any details you deem relevant.  
+
+_Example:_ Singapore mandates that from 1 April March to 15 April all offices are to be closed and all non-essential services must work remotely.
+- Answer: No
+- Start Date: 1 April
+- End Date: 15 April
+- Details: None
 
 #### (20.6) Is the military NOT deployed?
-Ask yourself: Has there been NO INCREASE in response from the army during this pandemic? Do you observe the SAME forces being deployed as before the crisis?
-How to Answer:
-Select one of these options:
+**Ask yourself:** Has there been NO INCREASE in response from the army during this pandemic? Do you observe the SAME forces being deployed as before the crisis?
+**How to Answer:**  
+Answer: Select one of these options:  
 - Yes: ABSOLUTE YES - There is no increase in numbers or otherwise in the streets.
 - No: ABSOLUTE NO - New reinforcements have been deployed in the streets.
 - Partially: Anything in between Yes and No.
-- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
-Start Date: Indicate when the mandate starts to apply.
-End Date: Indicate when the mandate ends to apply.
-Details: Indicate any details you deem relevant.
-Examples: Malaysia has requested the military to join forces with Law Enforcement forces to ensure the roadblocks are properly manned in order to observe the lockdown from 20 March onwards.
-Answer: No
-Start Date: 1 April
-End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
-Details: None.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.  
+Start Date: Indicate when the mandate starts to apply.  
+End Date: Indicate when the mandate ends to apply.  
+Details: Indicate any details you deem relevant.  
+
+_Example:_ Malaysia has requested the military to join forces with Law Enforcement forces to ensure the roadblocks are properly manned in order to observe the lockdown from 20 March onwards.
+- Answer: No
+- Start Date: 1 April
+- End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
+- Details: None.
 
 #### (20.7) Is going to academia allowed?
-Ask yourself: Can students, of any category, go to their learning centre? 
-How to Answer:
-Select one of these options:
+**Ask yourself: **Can students, of any category, go to their learning centre? 
+**How to Answer:**  
+Answer: Select one of these options:  
 - Yes: ABSOLUTE YES - It is possible for everyone to attend their learning institutions.
 - No: ABSOLUTE NO - It is forbidden to attend class and learning institutions are closed.
 - Partially: Anything in between Yes and No.
-- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
-Start Date: Indicate when the mandate starts to apply.
-End Date: Indicate when the mandate ends to apply.
-Details: Indicate any details you deem relevant.
-Examples: Peru establishes that Primary and Secondary schools are to remain open whereas universities are to remain closed, from 1 April until further notice.
-Answer: Partially
-Start Date: 1 April
-End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
-Details: None.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.  
+Start Date: Indicate when the mandate starts to apply.  
+End Date: Indicate when the mandate ends to apply.  
+Details: Indicate any details you deem relevant.  
 
+_Example:_ Peru establishes that Primary and Secondary schools are to remain open whereas universities are to remain closed, from 1 April until further notice.
+- Answer: Partially
+- Start Date: 1 April
+- End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
+- Details: None.
 
 #### (20.8) Is going to shops allowed?
-Ask yourself: Can people go to shop without restrictions?
-How to Answer:
-Select one of these options:
+**Ask yourself:** Can people go to shop without restrictions?
+**How to Answer:**  
+Answer: Select one of these options:  
 - Yes: ABSOLUTE YES - It is possible for everyone to go outdoors to shop anything they want.
 - No: ABSOLUTE NO - It is forbidden perform any kind of shopping outdoors.
 - Partially: Anything in between Yes and No.
-- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
-Start Date: Indicate when the mandate starts to apply.
-End Date: Indicate when the mandate ends to apply.
-Details: Indicate any details you deem relevant.
-Examples: The US indicates that from 25 March to 30 April all shopping must be done online, no exceptions.
-Answer: No
-Start Date: 25 March
-End Date: 30 April
-Details: None.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.  
+Start Date: Indicate when the mandate starts to apply.  
+End Date: Indicate when the mandate ends to apply.  
+Details: Indicate any details you deem relevant.  
+
+_Example:_ The US indicates that from 25 March to 30 April all shopping must be done online, no exceptions.
+- Answer: No
+- Start Date: 25 March
+- End Date: 30 April
+- Details: None.
 
 #### (20.9) Is Electricity functioning nominally?
-Ask yourself: Has the Government established reassurances on supplying electricity to their citizens?
-How to Answer:
-Select one of these options:
+**Ask yourself:** Has the Government established reassurances on supplying electricity to their citizens?
+**How to Answer:**  
+Answer: Select one of these options:  
 - Yes: ABSOLUTE YES - There is an explicit mandate for electricity to be maintained during the crisis.
 - No: ABSOLUTE NO - There is an explicit indication that electricity will not be ensured during the crisis.
 - Partially: Anything in between Yes and No.
-- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
-Start Date: Indicate when the mandate starts to apply.
-End Date: Indicate when the mandate ends to apply.
-Details: Indicate any details you deem relevant.
-Examples: Spain indicates that the supply of Electricity, gaz and other energy sources will be ensured at all given times across the crisis. This mandate is issued on the same pronouncement that declares the State of Alarm in the territory.
-Answer: Yes
-Start Date: 18 March
-End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
-Details: None.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.  
+Start Date: Indicate when the mandate starts to apply.  
+End Date: Indicate when the mandate ends to apply.  
+Details: Indicate any details you deem relevant.  
+
+_Example:_ Spain indicates that the supply of Electricity, gaz and other energy sources will be ensured at all given times across the crisis. This mandate is issued on the same pronouncement that declares the State of Alarm in the territory.
+- Answer: Yes
+- Start Date: 18 March
+- End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
+- Details: None.
 
 #### (20.10) Is Electricity functioning nominally?
-Ask yourself: Has the Government established reassurances on water supply to their citizens?
-How to Answer:
-Select one of these options:
+**Ask yourself:** Has the Government established reassurances on water supply to their citizens?
+**How to Answer:**  
+Answer: Select one of these options:  
 - Yes: ABSOLUTE YES - There is an explicit mandate for water supply to be maintained during the crisis.
 - No: ABSOLUTE NO - There is an explicit indication that water supply will not be ensured during the crisis.
 - Partially: Anything in between Yes and No.
-- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
-Start Date: Indicate when the mandate starts to apply.
-End Date: Indicate when the mandate ends to apply.
-Details: Indicate any details you deem relevant.
-Examples: France does not mention any specifics on the subject when declaring their State of Emergency.
-Answer: Partially.
-Start Date: 15 March
-End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
-Details: None.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.  
+Start Date: Indicate when the mandate starts to apply.  
+End Date: Indicate when the mandate ends to apply.  
+Details: Indicate any details you deem relevant.  
+
+_Example:_ France does not mention any specifics on the subject when declaring their State of Emergency.
+- Answer: Partially.
+- Start Date: 15 March
+- End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
+- Details: None.
 
 #### (20.11) Is Internet functioning nominally?
-Ask yourself: Has the Government established reassurances to provide communication services to their citizens?
-How to Answer:
-Select one of these options:
+**Ask yourself:** Has the Government established reassurances to provide communication services to their citizens?
+**How to Answer:**  
+Answer: Select one of these options:  
 - Yes: ABSOLUTE YES - There is an explicit mandate for communication services to be maintained during the crisis.
 - No: ABSOLUTE NO - There is an explicit indication that communication services will not be ensured during the crisis.
 - Partially: Anything in between Yes and No.
-- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
-Start Date: Indicate when the mandate starts to apply.
-End Date: Indicate when the mandate ends to apply.
-Details: Indicate any details you deem relevant.
-Examples: Rwanda announces that they will focus their manpower to ensure electricity and thus communication services will be shut down until further notice. Voice calls will still function.
-Answer: No.
-Start Date: 20 March
-End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
-Details: Voice calls are available, only Data is not.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.  
+Start Date: Indicate when the mandate starts to apply.  
+End Date: Indicate when the mandate ends to apply.  
+Details: Indicate any details you deem relevant.  
+
+_Example:_ Rwanda announces that they will focus their manpower to ensure electricity and thus communication services will be shut down until further notice. Voice calls will still function.
+- Answer: No.
+- Start Date: 20 March
+- End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
+- Details: Voice calls are available, only Data is not.
 
