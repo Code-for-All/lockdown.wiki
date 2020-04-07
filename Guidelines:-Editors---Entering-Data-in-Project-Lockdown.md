@@ -68,44 +68,48 @@ This section indicates information relative to the Data Entry set itself.
 It is composed by the following fields:
 
 ##### (1) EntryUID
-Automatically generated, it uniquely identifies each Data Entry set in the database. 
+Automatically generated, it uniquely identifies each Data Entry set in the database.  
 **Rule of thumb:** You do not have to worry about this field.
 
-##### (2) Timestamp: Automatically generated, it indicates the date and time that a Data Entry set was created, measured respective to UTC+0 (GMT+0).
+##### (2) Timestamp
+Automatically generated, it indicates the date and time that a Data Entry set was created, measured respective to UTC+0 (GMT+0).  
 **Rule of thumb:** You do not have to worry about this field.
 
-**Deliberation:** This section is used to link a Data Entry set with the platform where Deliberations may be had if there some information is flagged. You can safely ignore this part for the time being.
+##### Deliberation
+This section is used to link a Data Entry set with the platform where Deliberations may be had if there some information is flagged. You can safely ignore this part for the time being.  
 **Rule of thumb:** You do not have to worry about these fields at the moment.
 
-**Editor:** This field allows you to identify who is the Editor for this Data Entry set.
-**How to use:** Just select your name out of list.
+##### Editor
+This field allows you to identify who is the Editor for this Data Entry set.  
+**How to use:** Just select your name out of list.  
 _What if my name is not on the list?_ Please notify one of the Coordinators.
 
-**Reviewed by:** This field allows you to identify who is the Editor/Coordinator who reviewed this Data Entry set.
+##### Reviewed by
+This field allows you to identify who is the Editor/Coordinator who reviewed this Data Entry set.  
 **Rule of thumb:** You do not have to worry about this field.
 
-**Type:** This field indicates the TYPE of Source to be encoded by this Data Entry set.
-How to use: Select the type of Source.
+##### Type
+This field indicates the TYPE of Source to be encoded by this Data Entry set.  
+**How to use:** Select the type of Source.  
 **Rule of thumb:** Please always try to find the actual official pronouncement. Government >>>> Media > Other sources.
 
-###### Data Point answers
-Each Data Point is composed by 4 fields:
-**Answer:** The actual answer to the question posed for the Data Point.
-**Start Date:** When does the Answer start applying in time.
-**End Date:** When does the Answer stop applying in time.
-**Details:** Any extra information you feel is relevant to keep track of.
+#### Data Point answers
+Each Data Point is composed by 4 fields:  
+**Answer:** The actual answer to the question posed for the Data Point.  
+**Start Date:** When does the Answer start applying in time.  
+**End Date:** When does the Answer stop applying in time.  
+**Details:** Any extra information you feel is relevant to keep track of.  
 
+#### Data Entry Source questions
+##### (10.1) Name of the pronouncement or media release
+**Ask yourself:** What is the name of the Source I am entering?  
+**How to Answer:** Enter the official name of the Source document. Use the official denomination on the language it was issued, whenever possible.  
+_Example:_ Official Gazette 23-2020 or Real Decreto 45-7/2020
 
-###### Data Entry Source questions
-<a id="10.1">(10.1) Name of the pronouncement or media release</a>
-**Ask yourself:** What is the name of the Source I am entering?
-**How to Answer:** Enter the official name of the Source document. Use the official denomination on the language it was issued, whenever possible.
-**Examples: **Official Gazette 23-2020 or Real Decreto 45-7/2020
-
-(10.2) Source URL
-Ask yourself: How could I verify the data that is reflected in this Data Entry set?	
-How to Answer: Enter the URL to the Source. It doesn't matter if its a website or a PDF document, for instance.
-Examples: https://www.pmo.gov.my/2020/03/perutusan-khas-yab-perdana-menteri-mengenai-covid-19-16-mac-2020/
+#### (10.2) Source URL
+**Ask yourself:** How could I verify the data that is reflected in this Data Entry set?	
+**How to Answer:** Enter the URL to the Source. It doesn't matter if its a website or a PDF document, for instance.
+_Example:_ https://www.pmo.gov.my/2020/03/perutusan-khas-yab-perdana-menteri-mengenai-covid-19-16-mac-2020/
 
 (10.3) Title of the Status
 Ask yourself: Does the Source announce a change on the official Status of the Territory? That being the case, how is the government calling that new Status?
