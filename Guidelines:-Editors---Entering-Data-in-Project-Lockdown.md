@@ -300,7 +300,7 @@ _Example:_ Spain indicates that the supply of Electricity, gaz and other energy 
 - End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
 - Details: None.
 
-#### (20.10) Is Electricity functioning nominally?
+#### (20.10) Is Water functioning nominally?
 **Ask yourself:** Has the Government established reassurances on water supply to their citizens?  
 **How to Answer:**  
 - Answer: Select one of these options:  
