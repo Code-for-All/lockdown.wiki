@@ -55,19 +55,20 @@ Questions are organized in 3 sections
 - In & Out
 Each and one of them evaluate a number of Data Points.
 
-##### Data Entry sets
-These are the core of the information Editors introduce for Project Lockdown.
+### Managing Data Entry sets
+Data Entry sets are the core of the information that Editors introduce for Project Lockdown.
 Each Data Entry set encodes one, _and only one_, Source.
 
 Data Entry sets are composed by:
 - Metadata
 - Data Point answers
 
-###### Metadata
+#### Metadata
 This section indicates information relative to the Data Entry set itself.
 It is composed by the following fields:
 
-**EntryUID:** Automatically generated, it uniquely identifies each Data Entry set in the database. 
+##### EntryUID
+Automatically generated, it uniquely identifies each Data Entry set in the database.
 **Rule of thumb:** You do not have to worry about this field.
 
 **Timestamp:** Automatically generated, it indicates the date and time that a Data Entry set was created, measured respective to UTC+0 (GMT+0).
