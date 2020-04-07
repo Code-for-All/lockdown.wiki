@@ -9,20 +9,21 @@ A document from which the information needed by Project Lockdown can be obtained
 For more information on how Project Lockdown selects Sources, please check our [[Sources Policy|Sources Policy]].
 
 ### Data Point
+A Data Point is a piece of information extracted from a Source that is being measured by Project Lockdown.
+
+### Data Entry set
+A Data Entry set is an organized collection of Data Points that is used to analyze the contents of a Source.
+**A Data Entry set can ONLY codify ONE Source. **
+Why?
+It is important that we keep track of the granular occurrence of pronouncements. This will allow us to evaluate how a territory evolved and how this may have affected their recovery.
+Rule of thumb: One Source, One Data Entry set.
+<span style="color:blue">some *blue* text</span>.
 
 ### Territory
-In short, if a piece of Earth has an ISO Alpha 3 code, it will be included in Project Lockdown.
+A Territory is a piece of land on Earth that Project Lockdown is monitoring.
 For more information on how Project Lockdown selects Territories, please check our [[Territories Policy|Territories Policy]].
 
 
-Data Entry Sets
-A Data Entry set represents the codification of a single Source into the different Data Points that Project Lockdown is measuring.
-A Data Entry set can ONLY codify ONE Source. Even if an Editor is aware of the whole 
-
-Why?
-It is important that we keep track of the granular occurrence of pronouncements. This will allow us to evaluate how a territory evolved and how this may have affected their recovery.
-
-Rule of thumb: One Source, One Data Entry set.
 
 
 
