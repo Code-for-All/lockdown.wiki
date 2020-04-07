@@ -167,14 +167,14 @@ _Example:_ Australia mandates that people may not gather in groups larger than 1
 - End Date: Indicate when the mandate ends to apply.
 - Details: Indicate any details you deem relevant.
 
-`_Example:_ Spain indicates that from 1 March to 15 March it is not allowed to leave home except in case of emergency, shopping and to walk dogs.
+_Example:_ Spain indicates that from 1 March to 15 March it is not allowed to leave home except in case of emergency, shopping and to walk dogs.
 - Answer: No
 - Start Date: 1 March
 - End Date: 15 March
-- Details: Exception: Walking dogs is allowed.`
+- Details: Exception: Walking dogs is allowed.
 
-#### (20.3) Is going on the street allowed?
-**Ask yourself:** Can regular people do outdoor activities? Is their Freedom of Movement (UDHR, Article 13) being respected? (This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, essential personnel, law enforcement, etc.)
+#### (20.3) Is going on the street allowed?  
+**Ask yourself:** Can regular people do outdoor activities? Is their Freedom of Movement (UDHR, Article 13) being respected? (This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, essential personnel, law enforcement, etc.)  
 **How to Answer:**  
 - Answer: Select one of these options:  
   - Yes: ABSOLUTE YES - Under no circumstances people will get into legal trouble if they go out for outdoor activities.
@@ -192,7 +192,7 @@ _Example:_ Spain indicates that from 1 March to 15 March it is not allowed to le
 - Details: Exception: Walking dogs is allowed.
 
 #### (20.4) Is attending religious sites allowed?
-**Ask yourself:** Can people go to religious sites? Is their Freedom of Believe being observed (UDHR, Article 18)?
+**Ask yourself:** Can people go to religious sites? Is their Freedom of Believe being observed (UDHR, Article 18)?  
 **How to Answer:**  
 - Answer: Select one of these options:  
   - Yes: ABSOLUTE YES - Religious sites are open to the public and people can freely attend any time.
@@ -210,8 +210,8 @@ _Example:_ Malaysia mandates that from 13 March to 15 April religious sites of a
 - Details: None.
 
 
-#### (20.5) Is going to work allowed?
-**Ask yourself:** Can people go to their working place? Is their Right to Work being observed (UDHR, Article 23)?
+#### (20.5) Is going to work allowed?  
+**Ask yourself:** Can people go to their working place? Is their Right to Work being observed (UDHR, Article 23)?  
 **How to Answer:**  
 - Answer: Select one of these options:  
   - Yes: ABSOLUTE YES - People can go to their work place as usual, even if encouraged to work remotely.
@@ -229,7 +229,7 @@ _Example:_ Singapore mandates that from 1 April March to 15 April all offices ar
 - Details: None
 
 #### (20.6) Is the military NOT deployed?
-**Ask yourself:** Has there been NO INCREASE in response from the army during this pandemic? Do you observe the SAME forces being deployed as before the crisis?
+**Ask yourself:** Has there been NO INCREASE in response from the army during this pandemic? Do you observe the SAME forces being deployed as before the crisis?  
 **How to Answer:**  
 - Answer: Select one of these options:  
   - Yes: ABSOLUTE YES - There is no increase in numbers or otherwise in the streets.
@@ -247,7 +247,7 @@ _Example:_ Malaysia has requested the military to join forces with Law Enforceme
 - Details: None.
 
 #### (20.7) Is going to academia allowed?
-**Ask yourself: **Can students, of any category, go to their learning centre? 
+**Ask yourself: **Can students, of any category, go to their learning centre?  
 **How to Answer:**  
 - Answer: Select one of these options:  
   - Yes: ABSOLUTE YES - It is possible for everyone to attend their learning institutions.
@@ -265,7 +265,7 @@ _Example:_ Peru establishes that Primary and Secondary schools are to remain ope
 - Details: None.
 
 #### (20.8) Is going to shops allowed?
-**Ask yourself:** Can people go to shop without restrictions?
+**Ask yourself:** Can people go to shop without restrictions?  
 **How to Answer:**  
 - Answer: Select one of these options:  
   - Yes: ABSOLUTE YES - It is possible for everyone to go outdoors to shop anything they want.
@@ -283,7 +283,7 @@ _Example:_ The US indicates that from 25 March to 30 April all shopping must be 
 - Details: None.
 
 #### (20.9) Is Electricity functioning nominally?
-**Ask yourself:** Has the Government established reassurances on supplying electricity to their citizens?
+**Ask yourself:** Has the Government established reassurances on supplying electricity to their citizens?  
 **How to Answer:**  
 - Answer: Select one of these options:  
   - Yes: ABSOLUTE YES - There is an explicit mandate for electricity to be maintained during the crisis.
@@ -301,7 +301,7 @@ _Example:_ Spain indicates that the supply of Electricity, gaz and other energy 
 - Details: None.
 
 #### (20.10) Is Electricity functioning nominally?
-**Ask yourself:** Has the Government established reassurances on water supply to their citizens?
+**Ask yourself:** Has the Government established reassurances on water supply to their citizens?  
 **How to Answer:**  
 - Answer: Select one of these options:  
   - Yes: ABSOLUTE YES - There is an explicit mandate for water supply to be maintained during the crisis.
@@ -319,7 +319,7 @@ _Example:_ France does not mention any specifics on the subject when declaring t
 - Details: None.
 
 #### (20.11) Is Internet functioning nominally?
-**Ask yourself:** Has the Government established reassurances to provide communication services to their citizens?
+**Ask yourself:** Has the Government established reassurances to provide communication services to their citizens?  
 **How to Answer:**  
 - Answer: Select one of these options:  
   - Yes: ABSOLUTE YES - There is an explicit mandate for communication services to be maintained during the crisis.
