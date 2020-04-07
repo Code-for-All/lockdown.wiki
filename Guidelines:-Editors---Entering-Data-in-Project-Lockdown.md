@@ -35,15 +35,15 @@ You'll see that on the left of each Territory name there is a hyperlink. Click o
 
 **Rule of thumb:** To introduce data about a Territory, find it on the Global sheet and click on the "Go to this tab!" link on the left.
 
-ISO3 sheet (Territory sheet):
-Each Territory has a sheet that is named after its ISO 3 Alpha code. We call these ISO3 sheets.
+#### ISO3 sheet (Territory sheet)
+Each Territory has a sheet that is named after its ISO 3 Alpha code. We call these _ISO3 sheets_.
 In these sheets Editors introduce the data extracted from Sources.
 
-The sheet is composed by 2 areas:
-Left: Actions (Top) + Questions (Bottom)
-Right: Data Entry sets
+Each ISO3 sheet is composed by 2 areas:
+- Left: Actions (Top) + Questions (Bottom)
+- Right: Data Entry sets
 
-Actions:
+##### Actions
 You have 2 buttons there that allow you to:
 - Go back to Global sheet
 - Create a new Data Entry set
@@ -100,7 +100,8 @@ Details: Any extra information you feel is relevant to keep track of.
 
 
 Data Entry Source questions:
-[(10.1)](#10.1) Name of the pronouncement or media release
+<a id="10.1">(10.1) Name of the pronouncement or media release</a>
+
 Ask yourself: What is the name of the Source I am entering?
 How to Answer: Enter the official name of the Source document. Use the official denomination on the language it was issued, whenever possible.
 Examples: Official Gazette 23-2020 or Real Decreto 45-7/2020
