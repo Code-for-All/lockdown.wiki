@@ -1,6 +1,12 @@
+# Editor's Guidelines
 
-Definitions
-Source:
+## Abstract
+This guide is aimed at Editors to help them in their task of analyzing sources and entering the necessary information for Project Lockdown.
+
+## Definitions
+### Source
+A document from which the information needed by Project Lockdown can be obtained.
+For more information on how Project Lockdown selects Sources, please check our [[Sources Policy|Sources Policy]].
 
 Data Point:
 
