@@ -133,12 +133,13 @@ b) The new Status is "State of Fantasy": That Status doesn't exist so select "Ot
 - Answer: Indicate the Date of Issuance
 - Start Date: Indicate when the Source starts to apply.
 - End Date: Indicate when the Source ends to apply.
-- Details: Indicate any details you deem relevant.
+- Details: Indicate any details you deem relevant.  
+
 _Example:_ A pronouncement X was issued on the 1st of March. It indicates it will enter in effect on the 3rd of March for a period of 6 months.
-- Answer: 1 March
-- Start Date: 3 March
-- End Date: 3 September
-- Details: No extra information seems relevant so this field remains empty.
+* Answer: 1 March
+* Start Date: 3 March
+* End Date: 3 September
+* Details: No extra information seems relevant so this field remains empty.
 
 #### (20.1) What is the maximum assembly allowed (PAX)?
 Ask yourself: How many people can get together, in an open space, freely, in compliance to the basic Human Right of Freedom of Association?
