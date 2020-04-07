@@ -176,25 +176,60 @@ Start Date: 1 March
 End Date: 15 March
 Details: Exception: Walking dogs is allowed.
 
-
-(20.4) Is attenting religiouns sites allowed?
-Ask yourself: Can regular people do outdoor activities? Is their Freedom of Movement being respected?
-(This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, esential personel, law enforcement, etc.)
+(20.4) Is attending religious sites allowed?
+Ask yourself: Can people go to religious sites? Is their Freedom of Believe being observed (UDHR, Article 18)?
 How to Answer:
 Select one of these options:
-- Yes: ABSOLUTE YES - Under no circumstances people will get into legal trouble if they go out for outdoor activities.
-- No: ABSOLUTE NO - If people our caught outdoors they do face legal consequences EXCEPT if they do so for a justifiable emergency.
+- Yes: ABSOLUTE YES - Religious sites are open to the public and people can freely attend any time.
+- No: ABSOLUTE NO - Religious sites are closed and people can't go to them.
 - Partially: Anything in between Yes and No.
 - Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
 Start Date: Indicate when the mandate starts to apply.
 End Date: Indicate when the mandate ends to apply.
 Details: Indicate any details you deem relevant.
-Examples: Spain indicates that from 1 March to 15 March it is not allowed to leave home except in case of emergency, shopping and to walk dogs.
-Answer: Partially
-Start Date: 1 March
-End Date: 15 March
-Details: Exception: Walking dogs is allowed.
+Examples: Malaysia mandates that from 13 March to 15 April religious sites of all creeds to be closed.
+Answer: No
+Start Date: 13 March
+End Date: 15 April
+Details: None.
 
+
+(20.5) Is going to work allowed?
+Ask yourself: Can people go to their working place? Is their Right to Work being observed (UDHR, Article 23)?
+How to Answer:
+Select one of these options:
+- Yes: ABSOLUTE YES - People can go to their work place as usual, even if encouraged to work remotely.
+- No: ABSOLUTE NO - People are not allowed to go to their work place under no circumstance EXCEPT if they are a member of a force helping with the pandemic, such as medical frontliners, law enforcement, etc.
+- Partially: Anything in between Yes and No.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
+Start Date: Indicate when the mandate starts to apply.
+End Date: Indicate when the mandate ends to apply.
+Details: Indicate any details you deem relevant.
+Examples: Singapore mandates that from 1 April March to 15 April all offices are to be closed and all non-essential services must work remotely.
+Answer: No
+Start Date: 1 April
+End Date: 15 April
+Details: None.
+
+
+
+
+(20.6) Is going to work allowed?
+Ask yourself: Can people go to their working place? Is their Right to Work being observed (UDHR, Article 23)?
+How to Answer:
+Select one of these options:
+- Yes: ABSOLUTE YES - People can go to their work place as usual, even if encouraged to work remotely.
+- No: ABSOLUTE NO - People are not allowed to go to their work place under no circumstance EXCEPT if they are a member of a force helping with the pandemic, such as medical frontliners, law enforcement, etc.
+- Partially: Anything in between Yes and No.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
+Start Date: Indicate when the mandate starts to apply.
+End Date: Indicate when the mandate ends to apply.
+Details: Indicate any details you deem relevant.
+Examples: Singapore mandates that from 1 April March to 15 April all offices are to be closed and all non-essential services must work remotely.
+Answer: No
+Start Date: 1 April
+End Date: 15 April
+Details: None.
 
 
 
