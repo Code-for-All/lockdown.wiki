@@ -263,22 +263,58 @@ Start Date: 25 March
 End Date: 30 April
 Details: None.
 
-
 (20.9) Is Electricity functioning nominally?
-Ask yourself: Can people go to shop without restrictions?
+Ask yourself: Has the Government established reassurances on supplying electricity to their citizens?
 How to Answer:
 Select one of these options:
-- Yes: ABSOLUTE YES - It is possible for everyone to go outdoors to shop anything they want.
-- No: ABSOLUTE NO - It is forbidden perform any kind of shopping outdoors.
+- Yes: ABSOLUTE YES - There is an explicit mandate for electricity to be maintained during the crisis.
+- No: ABSOLUTE NO - There is an explicit indication that electricity will not be ensured during the crisis.
 - Partially: Anything in between Yes and No.
 - Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
 Start Date: Indicate when the mandate starts to apply.
 End Date: Indicate when the mandate ends to apply.
 Details: Indicate any details you deem relevant.
-Examples: The US indicates that from 25 March to 30 April all shopping must be done online, no exceptions.
-Answer: No
-Start Date: 25 March
-End Date: 30 April
+Examples: Spain indicates that the supply of Electricity, gaz and other energy sources will be ensured at all given times across the crisis. This mandate is issued on the same pronouncement that declares the State of Alarm in the territory.
+Answer: Yes
+Start Date: 18 March
+End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
 Details: None.
+
+
+(20.10) Is Electricity functioning nominally?
+Ask yourself: Has the Government established reassurances on water supply to their citizens?
+How to Answer:
+Select one of these options:
+- Yes: ABSOLUTE YES - There is an explicit mandate for water supply to be maintained during the crisis.
+- No: ABSOLUTE NO - There is an explicit indication that water supply will not be ensured during the crisis.
+- Partially: Anything in between Yes and No.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
+Start Date: Indicate when the mandate starts to apply.
+End Date: Indicate when the mandate ends to apply.
+Details: Indicate any details you deem relevant.
+Examples: France does not mention any specifics on the subject when declaring their State of Emergency.
+Answer: Partially.
+Start Date: 15 March
+End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
+Details: None.
+
+
+(20.11) Is Internet functioning nominally?
+Ask yourself: Has the Government established reassurances to provide communication services to their citizens?
+How to Answer:
+Select one of these options:
+- Yes: ABSOLUTE YES - There is an explicit mandate for communication services to be maintained during the crisis.
+- No: ABSOLUTE NO - There is an explicit indication that communication services will not be ensured during the crisis.
+- Partially: Anything in between Yes and No.
+- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.
+Start Date: Indicate when the mandate starts to apply.
+End Date: Indicate when the mandate ends to apply.
+Details: Indicate any details you deem relevant.
+Examples: Rwanda announces that they will focus their manpower to ensure electricity and thus communication services will be shut down until further notice. Voice calls will still function.
+Answer: No.
+Start Date: 20 March
+End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
+Details: Voice calls are available, only Data is not.
+
 
 
