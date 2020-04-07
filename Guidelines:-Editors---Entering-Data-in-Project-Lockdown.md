@@ -45,42 +45,40 @@ Each ISO3 sheet is composed by 2 areas:
 
 ##### Actions
 You have 2 buttons there that allow you to:
-- Go back to Global sheet
+- Go back to the Global sheet
 - Create a new Data Entry set
 
-Questions:
+##### Questions
 Questions are organized in 3 sections
 - Data Entry Source
 - Measures
 - In & Out
 Each and one of them evaluate a number of Data Points.
 
-
-Data Entry sets:
+##### Data Entry sets
 These are the core of the information Editors introduce for Project Lockdown.
-Each Data Entry set encodes one, and only one, Source.
+Each Data Entry set encodes one, _and only one_, Source.
 
 Data Entry sets are composed by:
 - Metadata
 - Data Point answers
 
-
-Medatada
+###### Metadata
 This section indicates information relative to the Data Entry set itself.
 It is composed by the following fields:
 
-EntryUID: Automatically generated, it uniquely identifies each Data Entry set in the database. 
-Rule of thumb: You do not have to worry about this field.
+####### EntryUID: Automatically generated, it uniquely identifies each Data Entry set in the database. 
+**Rule of thumb:** You do not have to worry about this field.
 
-Timestamp: Automatically generated, it indicates the date and time that a Data Entry set was created, measured respective to UTC+0 (GMT+0).
-Rule of thumb: You do not have to worry about this field.
+**Timestamp:** Automatically generated, it indicates the date and time that a Data Entry set was created, measured respective to UTC+0 (GMT+0).
+**Rule of thumb:** You do not have to worry about this field.
 
-Deliberation: This section is used to link a Data Entry set with the platform where Deliberations may be had if there some information is flagged. You can safely ignore this part for the time being.
-Rule of thumb: You do not have to worry about these fields at the moment.
+**Deliberation:** This section is used to link a Data Entry set with the platform where Deliberations may be had if there some information is flagged. You can safely ignore this part for the time being.
+**Rule of thumb:** You do not have to worry about these fields at the moment.
 
-Editor: This field allows you to identify who is the Editor for this Data Entry set.
-How to use: Just select your name out of list.
-What if my name is not on the list? Please notify one of the Coordinators.
+**Editor:** This field allows you to identify who is the Editor for this Data Entry set.
+**How to use:** Just select your name out of list.
+_What if my name is not on the list?_ Please notify one of the Coordinators.
 
 Reviewed by: This field allows you to identify who is the Editor/Coordinator who reviewed this Data Entry set.
 Rule of thumb: You do not have to worry about this field.
