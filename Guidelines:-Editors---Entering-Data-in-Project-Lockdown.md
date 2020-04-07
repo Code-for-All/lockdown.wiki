@@ -158,15 +158,15 @@ _Example:_ Australia mandates that people may not gather in groups larger than 1
 #### (20.2) Are citizens allowed to leave their homes?
 **Ask yourself:** Can regular people go out of their homes? Is their Freedom of Movement (UDHR, Article 13) being respected? (This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, essential personnel, law enforcement, etc.)  
 **How to Answer:**  
-Answer: Select one of these options:  
-- Yes: ABSOLUTE YES - Under no circumstances people will get into legal trouble if they go out of their homes.
-- No: ABSOLUTE NO - If people go out as regularly and are caught outside of their homes they do face legal consequences EXCEPT if they do so for a justifiable emergency.
-- Partially: Anything in between Yes and No.
-- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.  
+- Answer: Select one of these options:  
+-- Yes: ABSOLUTE YES - Under no circumstances people will get into legal trouble if they go out of their homes.
+-- No: ABSOLUTE NO - If people go out as regularly and are caught outside of their homes they do face legal consequences EXCEPT if they do so for a justifiable emergency.
+-- Partially: Anything in between Yes and No.
+-- Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.  
 
-Start Date: Indicate when the mandate starts to apply.  
-End Date: Indicate when the mandate ends to apply.  
-Details: Indicate any details you deem relevant.  
+- Start Date: Indicate when the mandate starts to apply.  
+- End Date: Indicate when the mandate ends to apply.  
+- Details: Indicate any details you deem relevant.  
 
 _Example:_ Spain indicates that from 1 March to 15 March it is not allowed to leave home except in case of emergency, shopping and to walk dogs.
 - Answer: No
