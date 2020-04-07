@@ -142,23 +142,28 @@ _Example:_ A pronouncement X was issued on the 1st of March. It indicates it wil
 * Details: No extra information seems relevant so this field remains empty.
 
 #### (20.1) What is the maximum assembly allowed (PAX)?
-Ask yourself: How many people can get together, in an open space, freely, in compliance to the basic Human Right of Freedom of Association?
-How to Answer: Enter the number dictated by the Source. Should there be any special circumstances, please indicate them on Details.
-Answer: The number of PAX 
-Start Date: Indicate when the restriction starts to apply.
-End Date: Indicate when the restriction ends to apply.
-Details: Indicate any details you deem relevant.
-Examples: Australia mandates that people may not gather in groups larger than 10 from 14th March to 1st April. Exceptions are made for large families who may be sharing a same roof during the lockdown.
-Answer: 50
-Start Date: 14 March
-End Date: 1 April
-Details: Exception: For larger families under same roof this limitation does not apply.
+**Ask yourself:** How many people can get together, in an open space, freely, in compliance to the basic Human Right of Freedom of Assembly and Association (UDHR, Article 20)?  
+**How to Answer: **Enter the number dictated by the Source. Should there be any special circumstances, please indicate them on Details.  
+- Answer: The number of PAX 
+- Start Date: Indicate when the restriction starts to apply.
+- End Date: Indicate when the restriction ends to apply.
+- Details: Indicate any details you deem relevant.  
+_Example: _Australia mandates that people may not gather in groups larger than 10 from 14th March to 1st April. Exceptions are made for large families who may be sharing a same roof during the lockdown.
+- Answer: 50
+- Start Date: 14 March
+- End Date: 1 April
+- Details: Exception: For larger families under same roof this limitation does not apply.
 
 #### (20.2) Are citizens allowed to leave their homes?
-Ask yourself: Can regular people go out of their homes? Is their Freedom of Movement being respected?
-(This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, esential personel, law enforcement, etc.)
-How to Answer:
-Select one of these options:
+**Ask yourself:** Can regular people go out of their homes? Is their Freedom of Movement (UDHR, Article 13) being respected? (This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, esential personel, law enforcement, etc.)  
+**How to Answer:**
+Select one of these options:  
+<div class="text-green">
+  This text is purple, <a href="#" class="text-inherit">including the link</a>
+</div>
+<div class="text-red mb-2">
+  .text-red on white
+</div>
 - Yes: ABSOLUTE YES - Under no circumstances people will get into legal trouble if they go out of their homes.
 - No: ABSOLUTE NO - If people go out as regularly and are caught outside of their homes they do face legal consequences EXCEPT if they do so for a justifiable emergency.
 - Partially: Anything in between Yes and No.
