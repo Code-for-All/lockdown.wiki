@@ -247,7 +247,7 @@ _Example:_ Malaysia has requested the military to join forces with Law Enforceme
 - Details: None.
 
 #### (20.7) Is going to academia allowed?
-**Ask yourself: **Can students, of any category, go to their learning centre?  
+**Ask yourself:** Can students, of any category, go to their learning centre?  
 **How to Answer:**  
 - Answer: Select one of these options:  
   - Yes: ABSOLUTE YES - It is possible for everyone to attend their learning institutions.
