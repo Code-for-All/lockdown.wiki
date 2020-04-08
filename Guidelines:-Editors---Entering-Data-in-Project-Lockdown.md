@@ -17,9 +17,8 @@ A Data Point is a piece of information extracted from a Source that is being mea
 
 ### Data Entry set
 A Data Entry set is an organized collection of Data Points that is used to analyze the contents of a Source.
-**A Data Entry set can ONLY codify ONE Source. **
-**Why?**
-It is important that to keep track of the granular occurrence of pronouncements. This will allow to evaluate how mandates from a Territory evolved and how this may have affected their recovery.
+**A Data Entry set can ONLY codify ONE Source. **  
+**Why?** It is important that to keep track of the granular occurrence of pronouncements. This will allow to evaluate how mandates from a Territory evolved and how this may have affected their recovery.  
 **Rule of thumb:** One Source, One Data Entry set.
 
 ## The Editor's data entry interface
@@ -179,7 +178,7 @@ _Example:_ Spain indicates that from 1 March to 15 March it is not allowed to le
 - Answer: Select one of these options:  
   - Yes: ABSOLUTE YES - Under no circumstances people will get into legal trouble if they go out for outdoor activities.
   - No: ABSOLUTE NO - If people our caught outdoors they do face legal consequences EXCEPT if they do so for a justifiable emergency.
-  - Partially: Anything in between Yes and No.
+  - Partially: Anything in between Yes and No. **INCLUDING CURFEWS.**
   - Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.  
 - Start Date: Indicate when the mandate starts to apply.  
 - End Date: Indicate when the mandate ends to apply.  
