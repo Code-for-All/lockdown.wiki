@@ -1,7 +1,13 @@
-How it works
+# How it works
+
+[DOCUMENT IN PROGRESS - THANK YOU FOR YOUR PATIENCE]
 
 
 
+
+# Background perspective
+Based on UDHR.
+Each data point is measuring infringements of Universal Rights, International Rights, etc.
 
 
 
