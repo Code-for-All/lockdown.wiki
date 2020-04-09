@@ -1,5 +1,9 @@
 ![logo](https://github.com/Code-for-All/lockdown/blob/master/src/assets/images/logo.png?raw=true)
 ***
+
+[DOCUMENT IN PROGRESS - THANK YOU FOR YOUR PATIENCE]
+
+
 Editor Documentation
 
 <a href="#introduction">1. Introduction</a><br>
