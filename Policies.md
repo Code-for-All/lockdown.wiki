@@ -1,5 +1,11 @@
+# Policies
+
+[DOCUMENT IN PROGRESS - THANK YOU FOR YOUR PATIENCE]
+
 # Transparency Policy
 
+## Flagging information
+Insert Information Flow Graph
 
 # Sources Policy
 Project Lockdown aspires at ensuring transparency and accountability in the information it reflects. As a result, it exclusively identifies and collects information from the following Sources:
