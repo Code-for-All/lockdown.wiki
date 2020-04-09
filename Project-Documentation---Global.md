@@ -75,3 +75,12 @@ https://github.com
 
 ## Git Kraken
 https://www.gitkraken.com/
+
+
+<a id="Quicklinks"></a>
+### Quick links:
+You can use these shortURLs to access project's website and resources and to share them around:
+* Project Lockdown Platform: https://tiof.click/lockdown
+* Data Source: https://tiof.click/lockdowndata
+* GitHub Repository: https://tiof.click/lockdownrepo
+* UI/UX reference: https://tiof.click/lockdownDev
