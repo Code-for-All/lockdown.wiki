@@ -4,7 +4,7 @@
 * [How to use][HowToUse]
 # Policies
 * [Policies][Policies]
-# Project Documentation
+# Project Docs
 * [Project documentation][ProjDocs]
 * [Project Roadmap][Roadmap]
 * [About][About]
