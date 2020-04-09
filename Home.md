@@ -24,6 +24,14 @@ The objective is to give an overview of the situation to citizens and assist jou
 
 Project Lockdown does **NOT** make predictions. It identifies official pronouncement sources (see [[Sources Policy|https://github.com/Code-for-All/lockdown/wiki/Policies#sources-policy]]) to establish what are the [Non-Pharmaceutical Interventions](https://www.cdc.gov/nonpharmaceutical-interventions/index.html) undertaken worldwide by government bodies for their territories. Any mapping reflecting the future is an interpretation of such pronouncements only.
 
+# Background perspective
+Based on UDHR.
+Each data point is measuring infringements of Universal Rights, International Rights, etc.
+
+
+
+
+
 # Intended audience
 Project Lockdown hopes to provide relevant information to a number of audiences and help them better understand the evolution of the COVID-19 crisis as it impacts territories worldwide.
 
