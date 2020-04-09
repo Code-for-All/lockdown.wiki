@@ -13,6 +13,7 @@
 * [Data & Privacy][Data & Privacy]
 
 # Project Docs
+* [For Everyone][ForEveryone]
 * [For Editors][ForEditors]
 * [For UI/UX][ForUIUX]
 * [For Devs][ForDevs]
@@ -30,6 +31,7 @@
 [Sources]: https://github.com/Code-for-All/lockdown/wiki/Policies#sources-policy
 [Data & Privacy]: https://github.com/Code-for-All/lockdown/wiki/Policies#data--privacy-policy
 
+[ForEveryone]: https://github.com/Code-for-All/lockdown/wiki/Project-Documentation---Global
 [ForEditors]: https://github.com/Code-for-All/lockdown/wiki/Project-Documentation-for-Editors
 [ForUIUX]: https://github.com/Code-for-All/lockdown/wiki/Project-Documentation-for-UI-UX
 [ForDevs]: https://github.com/Code-for-All/lockdown/wiki/Project-Documentation-for-Devs
