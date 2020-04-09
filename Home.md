@@ -12,7 +12,7 @@ Project Lockdown is a non-partisan, civic tech project. It aims to reflect the d
 
 The objective is to give an overview of the situation to citizens and assist journalists and Human Rights defenders in their reporting and overseeing tasks.
 
-Project Lockdown does **NOT** make predictions. It identifies official pronouncement sources (see [Sources Policy](Sources Policy)) to establish what are the measures undertaken by do different government bodies for their territories. Any mapping reflecting the future is an interpretation of such pronouncements only.
+Project Lockdown does **NOT** make predictions. It identifies official pronouncement sources (see [[Sources Policy|https://github.com/Code-for-All/lockdown/wiki/Policies#sources-policy]]) to establish what are the measures undertaken by do different government bodies for their territories. Any mapping reflecting the future is an interpretation of such pronouncements only.
 
 # Intended audience
 Project Lockdown hopes to provide relevant information to a number of audiences and help them better understand the evolution of the COVID-19 crisis as it impacts territories worldwide.
