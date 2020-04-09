@@ -2,17 +2,38 @@
 * [Home][home]
 * [How it works][HowItWorks]
 * [How to use][HowToUse]
-# Policies
-* [Policies][Policies]
-# Project Docs
-* [Project documentation][ProjDocs]
-* [Project Roadmap][Roadmap]
+* [How to participate][HowParticipate]
+* [FAQ][FAQ]
 * [About][About]
+
+# Policies
+* [Transparency][Transparency]
+* [Territories][Territories]
+* [Sources][Sources]
+* [Data & Privacy][Data & Privacy]
+
+# Project Docs
+* [For Editors][ForEditors]
+* [For UI/UX][ForUIUX]
+* [For Devs][ForDevs]
+* [Project Roadmap][Roadmap]
 
 [home]: https://github.com/Code-for-All/lockdown/wiki
 [HowItWorks]: https://github.com/Code-for-All/lockdown/wiki/How-it-works
 [HowToUse]: https://github.com/Code-for-All/lockdown/wiki/How-to-use
-[Policies]: https://github.com/Code-for-All/lockdown/wiki/Policies
-[ProjDocs]: https://github.com/Code-for-All/lockdown/wiki/Project-Documentation
-[Roadmap]: https://github.com/Code-for-All/lockdown/wiki/Project-Roadmap
+[HowParticipate]: https://github.com/Code-for-All/lockdown/wiki/How-to-participate
+[FAQ]: https://github.com/Code-for-All/lockdown/wiki/FAQ
 [About]: https://github.com/Code-for-All/lockdown/wiki/About
+
+https://github.com/Code-for-All/lockdown/wiki/Policies
+[Transparency]: https://github.com/Code-for-All/lockdown/wiki/Policies#transparency-policy
+[Territories]: https://github.com/Code-for-All/lockdown/wiki/Policies#territories-policy
+[Sources]: https://github.com/Code-for-All/lockdown/wiki/Policies#sources-policy
+[Data & Privacy]: https://github.com/Code-for-All/lockdown/wiki/Policies#data--privacy-policy
+
+[ForEditors]: https://github.com/Code-for-All/lockdown/wiki/Project-Documentation-for-Editors
+[ForUIUX]: https://github.com/Code-for-All/lockdown/wiki/Project-Documentation-for-UI-UX
+[ForDevs]: https://github.com/Code-for-All/lockdown/wiki/Project-Documentation-for-Devs
+[Roadmap]: https://github.com/Code-for-All/lockdown/wiki/Project-Roadmap
+
+
