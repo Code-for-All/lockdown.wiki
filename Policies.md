@@ -23,6 +23,6 @@ In the interest of information, the list of territories contemplated is solely b
 In short, if a piece of Earth has an [ISO Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) code it will be included in Project Lockdown.
 
 
-#Data & Privacy Policy
+# Data & Privacy Policy
 Project Lockdown does not collect any data from its users.  
 All information from any project member shown anywhere in the application is under their prior consent.
