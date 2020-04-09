@@ -1,4 +1,4 @@
-![logo](https://github.com/Code-for-All/lockdown/blob/master/src/assets/images/logo.png?raw=true)
+![logo](https://user-images.githubusercontent.com/9198668/78933114-51fa3500-7adb-11ea-9c2f-d55f12e090f4.png)
 ***
 <a href="#introduction">1. Introduction</a><br>
 <a href="#quicklinks">2. Quick links</a><br>
