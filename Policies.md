@@ -34,3 +34,5 @@ In short, if a piece of Earth has an [ISO Alpha 3](https://en.wikipedia.org/wiki
 # Data & Privacy Policy
 Project Lockdown does not collect any data from its users.  
 All information from any project member shown anywhere in the application is under their prior consent.
+
+Mention protection of team members who desire to remain anonymous.
