@@ -20,3 +20,10 @@
 
 
 <img width="500" alt="Untitled" src="https://user-images.githubusercontent.com/9198668/78827011-041af980-7a15-11ea-9d8c-93550699b911.png">
+
+
+# Technologies used Front-End Back-End
+
+# Best practices
+Please comment as much as possible your code. It helps others understand what you wanted to achieve.
+
