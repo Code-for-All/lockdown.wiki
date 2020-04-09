@@ -1,5 +1,7 @@
-# My menu
+# Menu
 * [Home][home]
+* [How it works][HowItWorks]
+* [How to use][HowToUse]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
