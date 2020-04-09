@@ -5,5 +5,7 @@
 
 # Future features
 
+## Suggest a Feature
+
 ## Voting for Features
 
