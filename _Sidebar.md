@@ -1,9 +1,10 @@
 # Menu
 * [Home][home]
-** [Home][home]
 * [How it works][HowItWorks]
 * [How to use][HowToUse]
+# Policies
 * [Policies][Policies]
+# Project Documentation
 * [Project documentation][ProjDocs]
 * [Project Roadmap][Roadmap]
 * [About][About]
