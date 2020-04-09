@@ -42,3 +42,28 @@ One of the items in the roadmap is to create a REST API so that this data can be
 ## Researchers
 It is likely that the information, both from a visual and from an API perspectives will be potentially of use for researchers in the months to come.
 
+
+
+# How does Project Lockdown work?
+
+
+# How to participate in Project Lockdown?
+
+## As part of the Teams
+
+### Editors Team
+
+### UI/UX Team
+
+### Devs Team
+
+### Coordination Team
+
+
+
+## As an external collaborator
+
+### Anonymous submission form
+ 
+
+
