@@ -43,6 +43,13 @@ One of the items in the roadmap is to create a REST API so that this data can be
 It is likely that the information, both from a visual and from an API perspectives will be potentially of use for researchers in the months to come.
 
 
+# How do we define a Lockdown?
+Unfortunately there is no scale, to our knowledge, to measure lockdowns.
+We therefore evaluate the situation from the perspective of the respect of the Human Right Article XXX
+For more information on how we quantify Lockdowns, see XXXX (Editor's Guideline)
+
+
+
 
 # How does Project Lockdown work?
 
