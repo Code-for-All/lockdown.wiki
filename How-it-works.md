@@ -10,6 +10,18 @@ Based on UDHR.
 Each data point is measuring infringements of Universal Rights, International Rights, etc.
 
 
+# Collection of Sources
+Territory Policy
+Sources Policy
+
+## Where do we get our sources?
+- Editors
+- Anonymous submissions
+
+
+# Data codification methodology
+
+# Deliberations
 
 
 Data in Project Lockdown revolves around Data Entry sets. 
