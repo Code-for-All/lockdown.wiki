@@ -17,6 +17,7 @@
 * [For Editors][ForEditors]
 * [For UI/UX][ForUIUX]
 * [For Devs][ForDevs]
+* [For Coordinators][ForCoordinators]
 * [Project Roadmap][Roadmap]
 
 [home]: https://github.com/Code-for-All/lockdown/wiki
@@ -35,6 +36,7 @@
 [ForEditors]: https://github.com/Code-for-All/lockdown/wiki/Project-Documentation-for-Editors
 [ForUIUX]: https://github.com/Code-for-All/lockdown/wiki/Project-Documentation-for-UI-UX
 [ForDevs]: https://github.com/Code-for-All/lockdown/wiki/Project-Documentation-for-Devs
+[ForCoordinators]: https://github.com/Code-for-All/lockdown/wiki/Project-Documentation-for-Coordinators
 [Roadmap]: https://github.com/Code-for-All/lockdown/wiki/Project-Roadmap
 
 
