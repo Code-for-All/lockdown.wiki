@@ -3,6 +3,9 @@
 [DOCUMENT IN PROGRESS - THANK YOU FOR YOUR PATIENCE]
 
 
+# Known limitations
+We need to keep the information at Territory wide.
+Future feature on Roadmap. Visit Roadmap.
 
 
 # Background perspective
