@@ -177,8 +177,10 @@ _Example:_ Spain indicates that from 1 March to 15 March it is not allowed to le
 **How to Answer:**  
 - Answer: Select one of these options:  
   - Yes: ABSOLUTE YES - Under no circumstances people will get into legal trouble if they go out for outdoor activities.
-  - No: ABSOLUTE NO - If people our caught outdoors they do face legal consequences EXCEPT if they do so for a justifiable emergency.
-  - Partially: Anything in between Yes and No. **INCLUDING CURFEWS.**
+  - No: ABSOLUTE NO - If people our caught outdoors they do face legal consequences EXCEPT if they do so for a justifiable emergency. This includes the following case scenarios:
+    - Requiring a **PRIOR** authorization before leaving the house
+  - Partially: Anything in between Yes and No. This includes the following case scenarios:
+    - Curfews
   - Unclear: The text mentions this provision yet in very uncertain terms that don't allow to determine what's the actual policy.  
 - Start Date: Indicate when the mandate starts to apply.  
 - End Date: Indicate when the mandate ends to apply.  
