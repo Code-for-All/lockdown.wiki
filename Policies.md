@@ -1,3 +1,5 @@
+#Transparency Policy
+
 
 # Sources Policy
 Project Lockdown aspires at ensuring transparency and accountability in the information it reflects. As a result, it exclusively identifies and collects information from the following Sources:
