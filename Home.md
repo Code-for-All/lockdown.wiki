@@ -47,6 +47,13 @@ Project Lockdown hopes to provide relevant information to a number of audiences 
 
 # What's next?
 
+
+| <img src="https://user-images.githubusercontent.com/9198668/78951579-3572f280-7b05-11ea-9ea5-58e3679a8979.png" alt="Citizens" title="Citizens" width="150" height="150" /> | <img src="https://user-images.githubusercontent.com/9198668/78951575-33a92f00-7b05-11ea-8f4f-2856c59829de.png" alt="Citizens" title="Citizens" width="150" height="150" />| <img src="https://user-images.githubusercontent.com/9198668/78951577-34da5c00-7b05-11ea-86e7-a86d2afa882b.png" alt="Citizens" title="Citizens" width="150" height="150" />|
+|----------------------------------------------------------------	|-----------------------------------------------------------------------	|---------------------------------------------------------------------------------	|
+| How does it work?                                              	| How to use?                                                           	| How to participate?                                                             	|
+| Learn how does Project Lockdown obtain and processes its data. 	| Lear how to use Project Lockdown's interface and make the most of it. 	| Do you like this initiative? Join the team that make Project Lockdown possible. 	|
+
+
 <a href="#top">Back to top</a>
 
 # How does Project Lockdown work?
