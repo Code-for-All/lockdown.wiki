@@ -55,27 +55,3 @@ Project Lockdown hopes to provide relevant information to a number of audiences 
 
 
 <a href="#top">Back to top</a>
-
-# How does Project Lockdown work?
-
-
-# How to participate in Project Lockdown?
-
-## As part of the Teams
-
-### Editors Team
-
-### UI/UX Team
-
-### Devs Team
-
-### Coordination Team
-
-
-
-## As an external collaborator
-
-### Anonymous submission form
- 
-
-
