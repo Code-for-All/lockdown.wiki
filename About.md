@@ -33,6 +33,9 @@ We onboard every single Editor ourselves and have trained them personally.
 
 # Start.me
 
+# Slack
+
+# Figma
 
 # External Data Sources
 Population
