@@ -1,4 +1,4 @@
-# Menu
+# Main
 * [Home][home]
 * [How it works][HowItWorks]
 * [How to use][HowToUse]
