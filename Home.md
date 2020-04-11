@@ -7,7 +7,7 @@
 1. [Introduction](#Introduction)
 2. [Background perspective](#Background-perspective)
 3. [Intended audience](#Intended-audience)
-4. [What's next?](#Whats-next)
+4. [What next?](#What-next)
 
 ***
 
