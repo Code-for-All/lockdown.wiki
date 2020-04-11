@@ -12,7 +12,7 @@
 ***
 
 # Introduction
-<p align="justify">Project Lockdown is a non-partisan, civic tech project. It aims to reflect the different lockdowns that countries are undergoing during the COVID-19 crisis by mapping them and measuring a number of relevant metrics.
+Project Lockdown is a non-partisan, civic tech project. It aims to reflect the different lockdowns that countries are undergoing during the COVID-19 crisis by mapping them and measuring a number of relevant metrics.
 
 The objective is to give an overview of the situation to citizens and assist journalists and Human Rights defenders in their reporting and overseeing tasks.
 
@@ -21,24 +21,15 @@ Project Lockdown does **NOT** make predictions. It identifies official pronounce
 <a href="#top">Back to top</a>
 
 # Background perspective
-<p align="justify">Project Lockdown measures [NPIs](https://www.cdc.gov/nonpharmaceutical-interventions/index.html) from the perspective of their observance of internationally recognized Human Rights such as the [Universal Declaration of Human Rights (UDHR)](https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights).
+Project Lockdown measures [NPIs](https://www.cdc.gov/nonpharmaceutical-interventions/index.html) from the perspective of their observance of internationally recognized Human Rights such as the [Universal Declaration of Human Rights (UDHR)](https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights).
 Each NPI Data Point is considered and codified based on whether a certain Right is being observed at a certain time or not. In this way, the ensemble of recorded Data Points illustrates the effects of the COVID-19 crisis in people's Rights.
  
-For more information see Project Lockdown's [[Research Policy|https://github.com/Code-for-All/lockdown/wiki/Policies#research-policy]]  
+For more information see Project Lockdown's [[research methodology|https://github.com/Code-for-All/lockdown/wiki/How-it-works#methodology]]  
 
 <a href="#top">Back to top</a>
 
-## How do we define a Lockdown?
-<p align="justify">Unfortunately there is no scale, to our knowledge, to measure lockdowns.
-We therefore evaluate the situation from the perspective of the respect of the Human Right Article XXX
-For more information on how we quantify Lockdowns, see XXXX (Editor's Guideline)
-
-
-
-
 # Intended audience
-Project Lockdown hopes to provide relevant information to a number of audiences and help them better understand the evolution of the COVID-19 crisis as it impacts territories worldwide.
-
+Project Lockdown hopes to provide relevant information to a number of audiences and help them better understand the evolution of the COVID-19 crisis as it impacts people's Rights in territories worldwide.
 
 |<img src="https://user-images.githubusercontent.com/9198668/78951877-33f5fa00-7b06-11ea-8c10-2896a5d0d745.png" alt="Citizens" title="Citizens" width="100" height="100" />	| <img src="https://user-images.githubusercontent.com/9198668/78951873-322c3680-7b06-11ea-868b-0ad8412dba35.png" alt="Journalists" title="Journalists" width="100" height="100" />	 	| <img src="https://user-images.githubusercontent.com/9198668/78951875-335d6380-7b06-11ea-92bc-16f7ba55add2.png" alt="Human Rights Defenders" title="Human Rights Defenders" width="100" height="100" />	 	|<img src="https://user-images.githubusercontent.com/9198668/78951878-348e9080-7b06-11ea-9f5e-298f73d92bda.png" alt="Data Scientists" title="Data Scientists" width="100" height="100" />	  	|
 |---------	|------------	|-----	|--------	|
@@ -48,9 +39,7 @@ Project Lockdown hopes to provide relevant information to a number of audiences 
 
 <a href="#top">Back to top</a>
 
-
 # What next?
-
 
 | <img src="https://user-images.githubusercontent.com/9198668/78951579-3572f280-7b05-11ea-9ea5-58e3679a8979.png" alt="How does it work?" title="How does it work?" width="100" height="100" /> | <img src="https://user-images.githubusercontent.com/9198668/78951575-33a92f00-7b05-11ea-8f4f-2856c59829de.png" alt="How to use?" title="How to use?" width="100" height="100" />| <img src="https://user-images.githubusercontent.com/9198668/78951577-34da5c00-7b05-11ea-86e7-a86d2afa882b.png" alt="How to participate?" title="How to participate?" width="100" height="100" />|
 |----------------------------------------------------------------	|-----------------------------------------------------------------------	|---------------------------------------------------------------------------------	|
