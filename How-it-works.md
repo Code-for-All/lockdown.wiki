@@ -5,6 +5,14 @@
 
 # Methodology
 
+## How do we define a Lockdown?
+Unfortunately there is no scale, to our knowledge, to measure lockdowns.  
+We therefore evaluate the situation from the perspective of the respect of the Human Right Article XXX
+For more information on how we quantify Lockdowns, see XXXX (Editor's Guideline)
+
+
+
+
 # Known limitations
 We need to keep the information at Territory wide.
 Future feature on Roadmap. Visit Roadmap.
