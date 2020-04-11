@@ -14,6 +14,54 @@
 [DOCUMENT IN PROGRESS - THANK YOU FOR YOUR PATIENCE]
 
 
+
+
+Background perspective
+
+
+NPIs
+	Which NPIs are collected?
+
+	Selection Criteria
+
+	How do we define a Lockdown?
+
+
+The platform
+	Editors' Interface
+	
+
+Known limitations
+	Territories
+	Territory-wide information
+		(see roadmap)
+
+Methodology
+	Collecting Sources (Where do we get our sources?)
+		Public Submissions
+	
+	Data Point codification
+
+
+Disputes and Deliberations
+	How to file a Dispute?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Methodology
 
 ## How do we define a Lockdown?
