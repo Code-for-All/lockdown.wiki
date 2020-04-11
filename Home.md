@@ -12,11 +12,11 @@
 ***
 
 # Introduction
-Project Lockdown is a non-partisan, civic tech project. It aims to reflect the different lockdowns that countries are undergoing during the COVID-19 crisis by mapping them and measuring a number of relevant metrics.
+<div style="text-align: center;">Project Lockdown is a non-partisan, civic tech project. It aims to reflect the different lockdowns that countries are undergoing during the COVID-19 crisis by mapping them and measuring a number of relevant metrics.
 
 The objective is to give an overview of the situation to citizens and assist journalists and Human Rights defenders in their reporting and overseeing tasks.
 
-Project Lockdown does **NOT** make predictions. It identifies official pronouncement sources (see [[Sources Policy|https://github.com/Code-for-All/lockdown/wiki/Policies#sources-policy]]) to establish what are the [Non-Pharmaceutical Interventions](https://www.cdc.gov/nonpharmaceutical-interventions/index.html) undertaken worldwide by government bodies for their territories. Any mapping reflecting the future is an interpretation of such pronouncements only.
+Project Lockdown does **NOT** make predictions. It identifies official pronouncement sources (see [[Sources Policy|https://github.com/Code-for-All/lockdown/wiki/Policies#sources-policy]]) to establish what are the [Non-Pharmaceutical Interventions](https://www.cdc.gov/nonpharmaceutical-interventions/index.html) undertaken worldwide by government bodies for their territories. Any mapping reflecting the future is an interpretation of such pronouncements only.</div>
 <a href="#top">Back to top</a>
 
 # Background perspective
