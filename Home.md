@@ -12,20 +12,24 @@
 ***
 
 # Introduction
-<p style="text-align: center;">Project Lockdown is a non-partisan, civic tech project. It aims to reflect the different lockdowns that countries are undergoing during the COVID-19 crisis by mapping them and measuring a number of relevant metrics.
+<p align="justify">Project Lockdown is a non-partisan, civic tech project. It aims to reflect the different lockdowns that countries are undergoing during the COVID-19 crisis by mapping them and measuring a number of relevant metrics.
 
 The objective is to give an overview of the situation to citizens and assist journalists and Human Rights defenders in their reporting and overseeing tasks.
 
-Project Lockdown does **NOT** make predictions. It identifies official pronouncement sources (see [[Sources Policy|https://github.com/Code-for-All/lockdown/wiki/Policies#sources-policy]]) to establish what are the [Non-Pharmaceutical Interventions](https://www.cdc.gov/nonpharmaceutical-interventions/index.html) undertaken worldwide by government bodies for their territories. Any mapping reflecting the future is an interpretation of such pronouncements only.</p>
+Project Lockdown does **NOT** make predictions. It identifies official pronouncement sources (see [[Sources Policy|https://github.com/Code-for-All/lockdown/wiki/Policies#sources-policy]]) to establish what are the [Non-Pharmaceutical Interventions (NPIs)](https://www.cdc.gov/nonpharmaceutical-interventions/index.html) undertaken worldwide by government bodies for their territories. Any mapping reflecting the future is an interpretation of such pronouncements only.  
+
 <a href="#top">Back to top</a>
 
 # Background perspective
-Based on UDHR.
-Each data point is measuring infringements of Universal Rights, International Rights, etc.
+<p align="justify">Project Lockdown measures [NPIs](https://www.cdc.gov/nonpharmaceutical-interventions/index.html) from the perspective of their observance of internationally recognized Human Rights such as the [Universal Declaration of Human Rights (UDHR)](https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights).
+Each NPI Data Point is considered and codified based on whether a certain Right is being observed at a certain time or not. In this way, the ensemble of recorded Data Points illustrates the effects of the COVID-19 crisis in people's Rights.
+ 
+For more information see Project Lockdown's [[Research Policy|https://github.com/Code-for-All/lockdown/wiki/Policies#research-policy]]  
+
 <a href="#top">Back to top</a>
 
 ## How do we define a Lockdown?
-Unfortunately there is no scale, to our knowledge, to measure lockdowns.
+<p align="justify">Unfortunately there is no scale, to our knowledge, to measure lockdowns.
 We therefore evaluate the situation from the perspective of the respect of the Human Right Article XXX
 For more information on how we quantify Lockdowns, see XXXX (Editor's Guideline)
 
