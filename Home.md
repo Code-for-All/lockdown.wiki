@@ -22,7 +22,7 @@ Project Lockdown does **NOT** make predictions. It identifies official pronounce
 
 # Background perspective
 Project Lockdown measures [NPIs](https://www.cdc.gov/nonpharmaceutical-interventions/index.html) from the perspective of their observance of internationally recognized Human Rights such as the [Universal Declaration of Human Rights (UDHR)](https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights).
-Each NPI Data Point is considered and codified based on whether a certain Right is being observed at a certain time or not. In this way, the ensemble of recorded Data Points illustrates the effects of the COVID-19 crisis in people's Rights.
+Each NPI Data Point is considered and codified based on whether a certain Right is being observed at a certain point in time or not. In this way, the ensemble of recorded Data Points illustrates the effects of the COVID-19 crisis in people's Rights.
  
 For more information see Project Lockdown's [[research methodology|https://github.com/Code-for-All/lockdown/wiki/How-it-works#methodology]]  
 
