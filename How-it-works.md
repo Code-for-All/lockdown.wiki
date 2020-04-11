@@ -14,7 +14,7 @@
 [DOCUMENT IN PROGRESS - THANK YOU FOR YOUR PATIENCE]
 
 
-
+INSERT DIAGRAM
 
 Background perspective
 
@@ -42,9 +42,14 @@ Methodology
 	
 	Data Point codification
 
+Transpareny & Accountability
+Everyone has access to the Data Points
+
+
 
 Disputes and Deliberations
 	How to file a Dispute?
+        Deliberation platform
 
 
 
