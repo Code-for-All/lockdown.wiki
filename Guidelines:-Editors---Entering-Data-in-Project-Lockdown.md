@@ -338,3 +338,12 @@ _Example:_ Rwanda announces that they will focus their manpower to ensure electr
 - End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
 - Details: Voice calls are available, only Data is not.
 
+
+
+
+
+
+For Foreigners: THEY REFER TO ANY OF THEM NOT HAVING A LEGAL RESIDENCE IN THE TERRITORY
+
+
+
