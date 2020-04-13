@@ -345,5 +345,5 @@ _Example:_ Rwanda announces that they will focus their manpower to ensure electr
 
 For Foreigners: THEY REFER TO ANY OF THEM NOT HAVING A LEGAL RESIDENCE IN THE TERRITORY
 
-
+These distinctions do not apply for special cases such as DIPLOMATS.
 
