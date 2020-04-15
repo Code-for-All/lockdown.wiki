@@ -27,3 +27,8 @@
 # Best practices
 Please comment as much as possible your code. It helps others understand what you wanted to achieve.
 
+# Conventions
+
+## Repo naming
+https://www.conventionalcommits.org
+
