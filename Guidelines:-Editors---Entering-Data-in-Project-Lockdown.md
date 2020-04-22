@@ -194,7 +194,7 @@ _Example:_ Spain indicates that from 1 March to 15 March it is not allowed to le
 - Details: Exception: Walking dogs is allowed.
 
 #### (20.4) Is attending religious sites allowed?
-**Ask yourself:** Can people go to religious sites? Is their Freedom of Believe being observed (UDHR, Article 18)?  
+**Ask yourself:** Can people go to religious sites? Is their Freedom of Belief being observed (UDHR, Article 18)?  
 **How to Answer:**  
 - Answer: Select one of these options:  
   - Yes: ABSOLUTE YES - Religious sites are open to the public and people can freely attend any time.
