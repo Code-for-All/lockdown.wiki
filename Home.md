@@ -14,7 +14,7 @@
 # Introduction
 Project Lockdown is a non-partisan, civic tech project that started with the objective of reflecting the different policies that governments are undertaking during the COVID-19 crisis by mapping them and measuring a number of relevant metrics.
 
-As the project grows, it transforming into a more general Rights Observatory platform where policies are analyzed from the perspective of their potential impact in Human and Digital Rights. The objective is to give an overview of thematic policies worldwide to inform citizens and assist journalists and Human Rights defenders in their reporting and overseeing tasks.
+As the project grows, it is transforming into a broader Rights Observatory platform where policies are analyzed from the perspective of their potential impact in Human and Digital Rights. The objective is to give an overview of thematic policies worldwide to inform citizens and assist journalists and Human Rights defenders in their reporting and overseeing tasks.
 
 Project Lockdown does **NOT** make predictions. It identifies official pronouncement sources (see [[Sources Policy|https://github.com/Code-for-All/lockdown/wiki/Policies#sources-policy]]) to establish what are the [Non-Pharmaceutical Interventions (NPIs)](https://www.cdc.gov/nonpharmaceutical-interventions/index.html) undertaken worldwide by government bodies for their territories. Any mapping reflecting the future is an interpretation of such pronouncements only.
 
