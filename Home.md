@@ -21,8 +21,8 @@ Project Lockdown does **NOT** make predictions. It identifies official pronounce
 <a href="#top">Back to top</a>
 
 # Background perspective
-In its current iteration, Project Lockdown measures [NPIs](https://www.cdc.gov/nonpharmaceutical-interventions/index.html) from the perspective of their observance of internationally recognized Human Rights such as the [Universal Declaration of Human Rights (UDHR)](https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights).
-Each NPI Data Point is considered and codified based on whether a certain Right is being observed at a certain point in time or not. In this way, the ensemble of recorded data points illustrates the effects of the COVID-19 crisis in people's Rights.
+In its current iteration, Project Lockdown measures COVID-19 related [NPIs](https://www.cdc.gov/nonpharmaceutical-interventions/index.html) from the perspective of their observance of internationally recognized Human Rights treaties such as the [Universal Declaration of Human Rights (UDHR)](https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights).
+Each NPI data point is considered and codified based on whether a certain Right is being observed at a certain point in time or not. In this way, the ensemble of recorded data points illustrates the effects of the COVID-19 crisis in people's Rights.
 
 Future datasets that are under development include Contact Tracing Apps, Immigration or Nationa Digital Identity initiatives.
 
@@ -31,7 +31,7 @@ For more information see Project Lockdown's [[research methodology|https://githu
 <a href="#top">Back to top</a>
 
 # Intended audience
-Project Lockdown hopes to provide relevant information to a number of audiences and help them better understand the evolution of the COVID-19 crisis as it impacts people's Rights in territories worldwide. Future dataset layers will provide other insights across different policy areas.
+Project Lockdown hopes to provide relevant information to a number of audiences and help them better understand the evolution of the COVID-19 crisis as it impacts people's Rights in territories worldwide. _Future dataset layers will provide other insights across different policy areas._
 
 |<img src="https://user-images.githubusercontent.com/9198668/78951877-33f5fa00-7b06-11ea-8c10-2896a5d0d745.png" alt="Citizens" title="Citizens" width="100" height="100" />	| <img src="https://user-images.githubusercontent.com/9198668/78951873-322c3680-7b06-11ea-868b-0ad8412dba35.png" alt="Journalists" title="Journalists" width="100" height="100" />	 	| <img src="https://user-images.githubusercontent.com/9198668/78951875-335d6380-7b06-11ea-92bc-16f7ba55add2.png" alt="Human Rights Defenders" title="Human Rights Defenders" width="100" height="100" />	 	|<img src="https://user-images.githubusercontent.com/9198668/78951878-348e9080-7b06-11ea-9f5e-298f73d92bda.png" alt="Data Scientists" title="Data Scientists" width="100" height="100" />	  	|
 |---------	|------------	|-----	|--------	|
