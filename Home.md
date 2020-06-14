@@ -33,7 +33,7 @@ For more information see Project Lockdown's [[research methodology|https://githu
 # Intended audience
 Project Lockdown hopes to provide relevant information to a number of audiences and help them better understand the evolution of the COVID-19 crisis as it impacts people's Rights in territories worldwide.
 
-_Future dataset layers will provide other insights across different policy areas._
+_Note: Future dataset layers will provide other insights across different policy areas._
 
 |<img src="https://user-images.githubusercontent.com/9198668/78951877-33f5fa00-7b06-11ea-8c10-2896a5d0d745.png" alt="Citizens" title="Citizens" width="100" height="100" />	| <img src="https://user-images.githubusercontent.com/9198668/78951873-322c3680-7b06-11ea-868b-0ad8412dba35.png" alt="Journalists" title="Journalists" width="100" height="100" />	 	| <img src="https://user-images.githubusercontent.com/9198668/78951875-335d6380-7b06-11ea-92bc-16f7ba55add2.png" alt="Human Rights Defenders" title="Human Rights Defenders" width="100" height="100" />	 	|<img src="https://user-images.githubusercontent.com/9198668/78951878-348e9080-7b06-11ea-9f5e-298f73d92bda.png" alt="Data Scientists" title="Data Scientists" width="100" height="100" />	  	|
 |---------	|------------	|-----	|--------	|
