@@ -11,10 +11,6 @@
 
 ***
 
-# Policies
-
-[DOCUMENT IN PROGRESS - THANK YOU FOR YOUR PATIENCE]
-
 # Transparency
 
 ## Flagging information
