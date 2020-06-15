@@ -1,14 +1,38 @@
+<a id="top"></a>
+![logo](https://user-images.githubusercontent.com/9198668/78933114-51fa3500-7adb-11ea-9c2f-d55f12e090f4.png)
+***
+
+
+# Table of Contents
+1. [Transparency](#Transparency)
+2. [Territories](#Territories)
+3. [Sources](#Sources)
+4. [Data & Privacy](#Data-&-Privacy)
+
+***
+
 # Policies
 
 [DOCUMENT IN PROGRESS - THANK YOU FOR YOUR PATIENCE]
 
-# Transparency Policy
+# Transparency
 
 ## Flagging information
 Insert Information Flow Graph  
 Deliberations
 
-# Sources Policy
+# Territories
+Deciding with zones of the planet to consider is a sensitive matter. Oftentimes, even the use of the term _country_ can generate conflict. Many territories live under very different political realities and levels of acceptance by governments and international bodies.  
+
+Project Lockdown is an independent, nonpartisan, civic tech initiative. It does not intend to make political statements and only hopes to shed light over the consequences of worldwide lockdowns during the COVID-19 crisis.  
+In the interest of information, the list of territories contemplated is solely based on:
+- Whether the territory has an assigned [ISO Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) Code
+- Whether they have reported COVID-19 cases related to this crisis identifiable by their [ISO Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) code
+
+In short, if a piece of Earth has an [ISO Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) code it will be included in Project Lockdown.
+
+
+# Sources
 Project Lockdown aspires at ensuring transparency and accountability in the information it reflects. As a result, it exclusively identifies and collects information from the following Sources:
 
 - Official Pronouncements  
@@ -21,18 +45,7 @@ As a result, Project Lockdown is currently determining its policy to include med
 - Others  
 [To be determined]
 
-# Territories Policy
-Deciding with zones of the planet to consider is a sensitive matter. Oftentimes, even the use of the term _country_ can generate conflict. Many territories live under very different political realities and levels of acceptance by governments and international bodies.  
-
-Project Lockdown is an independent, nonpartisan, civic tech initiative. It does not intend to make political statements and only hopes to shed light over the consequences of worldwide lockdowns during the COVID-19 crisis.  
-In the interest of information, the list of territories contemplated is solely based on:
-- Whether the territory has an assigned [ISO Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) Code
-- Whether they have reported COVID-19 cases related to this crisis identifiable by their [ISO Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) code
-
-In short, if a piece of Earth has an [ISO Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) code it will be included in Project Lockdown.
-
-
-# Data & Privacy Policy
+# Data & Privacy
 Project Lockdown does not collect any data from its users.  
 All information from any project member shown anywhere in the application is under their prior consent.
 
