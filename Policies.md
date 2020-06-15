@@ -56,4 +56,6 @@ All information from any project member shown anywhere in the application is und
 
 Mention protection of team members who desire to remain anonymous.
 Please note that some of our Editors prefer to remain anonymous. There are many reasons why they may wish to do so and we respect their decision. Consider that in some instances some people may see their personal safety, and those around them, in jeopardy. 
-We onboard every single Editor ourselves and have trained them personally. 
+We onboard every single Editor ourselves and have trained them personally.
+
+<a href="#top">Back to top</a>
