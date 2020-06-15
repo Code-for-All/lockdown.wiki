@@ -14,6 +14,8 @@
 [DOCUMENT IN PROGRESS - THANK YOU FOR YOUR PATIENCE]
 
 
+<a href="#top">Back to top</a>
+
 
 
 <img width="1135" alt="Group 191(1)" src="https://user-images.githubusercontent.com/9198668/84612682-f2157580-aef3-11ea-83b3-b02686f95c5c.png">
