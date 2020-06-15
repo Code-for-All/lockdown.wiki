@@ -23,14 +23,20 @@ How to participate
 [DOCUMENT IN PROGRESS - THANK YOU FOR YOUR PATIENCE]
 
 
+
+
+
 If you are an individual
 
 If you are an organization
 
 
 
+REPORT MISSING SOURCES
 
 
+
+REPORT A PROBLEM
 
 
 
