@@ -18,6 +18,15 @@
 
 # Future features
 
+More information in the DB - Help us!
+More localization
+Boundaries
+Reports feature
+More Dataset Layers
+Contextual Help
+More export formats for API
+
+
 ## Suggest a Feature
 
 ## Voting for Features
