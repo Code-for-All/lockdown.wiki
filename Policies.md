@@ -7,7 +7,7 @@
 1. [Transparency](#Transparency)
 2. [Territories](#Territories)
 3. [Sources](#Sources)
-4. [Data & Privacy](#Data-&-Privacy)
+4. [Data & Privacy](#Data--Privacy)
 
 ***
 
