@@ -21,6 +21,8 @@
 Insert Information Flow Graph  
 Deliberations
 
+<a href="#top">Back to top</a>
+
 # Territories
 Deciding with zones of the planet to consider is a sensitive matter. Oftentimes, even the use of the term _country_ can generate conflict. Many territories live under very different political realities and levels of acceptance by governments and international bodies.  
 
@@ -31,6 +33,7 @@ In the interest of information, the list of territories contemplated is solely b
 
 In short, if a piece of Earth has an [ISO Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) code it will be included in Project Lockdown.
 
+<a href="#top">Back to top</a>
 
 # Sources
 Project Lockdown aspires at ensuring transparency and accountability in the information it reflects. As a result, it exclusively identifies and collects information from the following Sources:
@@ -44,6 +47,8 @@ As a result, Project Lockdown is currently determining its policy to include med
 
 - Others  
 [To be determined]
+
+<a href="#top">Back to top</a>
 
 # Data & Privacy
 Project Lockdown does not collect any data from its users.  
