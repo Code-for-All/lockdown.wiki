@@ -4,30 +4,40 @@
 
 
 # Table of Contents
-1. [Transparency](#Transparency)
+1. [Transparency & Accountability](#Transparency--Accountability)
 2. [Territories](#Territories)
 3. [Sources](#Sources)
 4. [Data & Privacy](#Data--Privacy)
 
 ***
 
-# Transparency
+# Transparency & Accountability
+Project Lockdown operates under the principles of Transparency and Accountability.
+All efforts are made to ensure:
+- Citing all the sources used to codify all data points
+- Access to all the database both in raw ([Data Entry Interface](https://TIOF.Click/PLDDEI)) and processed formats ([Mapping Platform](https://ProjectLockdown.world) + API)
+- Provide a method to allow external users to flag potentially incorrect data
+- Provide a deliberation platform to resolve flagged information
 
+<!--
 ## Flagging information
 Insert Information Flow Graph  
 Deliberations
+-->
+
 
 <a href="#top">Back to top</a>
 
 # Territories
 Deciding with zones of the planet to consider is a sensitive matter. Oftentimes, even the use of the term _country_ can generate conflict. Many territories live under very different political realities and levels of acceptance by governments and international bodies.  
 
-Project Lockdown is an independent, nonpartisan, civic tech initiative. It does not intend to make political statements and only hopes to shed light over the consequences of worldwide lockdowns during the COVID-19 crisis.  
+Project Lockdown is an independent, nonpartisan, civic tech initiative. It does not intend to make political statements and only hopes to shed light over the consequences of worldwide policies that may affect Human and Digital Rights.  
 In the interest of information, the list of territories contemplated is solely based on:
-- Whether the territory has an assigned [ISO Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) Code
-- Whether they have reported COVID-19 cases related to this crisis identifiable by their [ISO Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) code
+- Whether the territory has an assigned [ISO Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) code
+- Whether the territory has an assigned [UN LOCODE](https://en.wikipedia.org/wiki/UN/LOCODE) identifier
+- Whether information used in a specific Dataset Layer is been extracted from a 3rd party API (such as Reported COVID-19 cases) that filters territories by their [ISO Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) code or equivalent
 
-In short, if a piece of Earth has an [ISO Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) code it will be included in Project Lockdown.
+In short, if a piece of Earth has an [ISO Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) code or an [UN LOCODE](https://en.wikipedia.org/wiki/UN/LOCODE) identifier, it will be included in Project Lockdown.
 
 <a href="#top">Back to top</a>
 
@@ -50,8 +60,9 @@ As a result, Project Lockdown is currently determining its policy to include med
 Project Lockdown does not collect any data from its users.  
 All information from any project member shown anywhere in the application is under their prior consent.
 
-Mention protection of team members who desire to remain anonymous.
-Please note that some of our Editors prefer to remain anonymous. There are many reasons why they may wish to do so and we respect their decision. Consider that in some instances some people may see their personal safety, and those around them, in jeopardy. 
-We onboard every single Editor ourselves and have trained them personally.
+Please note that in some instances people may see their personal safety (and of those around them) in jeopardy by participating in initiatives such as Project Lockdown. As a result, some of our team members prefer to remain anonymous. There are of course many reasons why they may wish to do so and we respect their decision.
+
+## Cookies Policy
+Active efforts are made to eliminate completely the use of [cookies](https://en.wikipedia.org/wiki/HTTP_cookie) and favor the more privacy-oriented [HTML Web Storage](https://www.w3schools.com/html/html5_webstorage.asp).
 
 <a href="#top">Back to top</a>
