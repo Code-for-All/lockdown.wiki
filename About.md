@@ -35,22 +35,38 @@ Please note that some of our Editors prefer to remain anonymous. There are many 
 
 Project Lockdown as created a network of partner organizations that actively collaborate in a diverse range of areas.
 
-## The IO Foundation [Website:](www.TheIOFoundation.org)
-The IO Foundation (TIOF) is a global non-profit organization advocating for Data-Centric Digital Rights. Born from a fundamental concern about the state of Digital Rights in the world, its mission is to promote, protect and provide solutions for Digital Rights, thus aiming to bridge technological and humanitarian perspectives. 
+## <img src="https://user-images.githubusercontent.com/9198668/84808812-d0bfa100-b03b-11ea-92c8-ec8f4b8e2113.png" alt="The IO Foundation" title="The IO Foundation" width="50px" height="50px" align="middle" /> The IO Foundation
+
+[The IO Foundation (TIOF)](www.TheIOFoundation.org)is a global non-profit organization advocating for Data-Centric Digital Rights. Born from a fundamental concern about the state of Digital Rights in the world, its mission is to promote, protect and provide solutions for Digital Rights, thus aiming to bridge technological and humanitarian perspectives. 
 As data becomes an increasingly powerful economic, political, and social force, programmers are becoming the next generation of human rights defenders. There remains, however, a limited international understanding of the impact of technology on human rights.
 Following its vision of a world where Human Rights and Digital Rights are one and the same, TIOF aims to raise awareness of the importance of Digital Rights in collaboration with other organizations, both from civil society and bodies of governance.
 
 
-## Code for All [Website:](https://codeforall.org/)
-ode for All is an international network of civic tech organizations that drive change through digital technology, citizen participation, collaborative decision-making and good governance to deliver solutions for social challenges while improving the relationship between governments and citizens.
+
+## <img src="https://user-images.githubusercontent.com/9198668/84809565-c520aa00-b03c-11ea-8a04-90a9e23a372a.png" alt="Code for All" title="Code for All" width="50px" height="50px" align="middle" /> Code for All
+
+[Code for All](https://CodeForAll.org/) is an international network of civic tech organizations that drive change through digital technology, citizen participation, collaborative decision-making and good governance to deliver solutions for social challenges while improving the relationship between governments and citizens.
 
 The network enables individual organizations to scale by leveraging international resources, sharing expertise and promoting shared funding to tackle social issues collectively. Our diversity allows for more and different approaches and solutions, while motivating alternative and modern methods for government.
 
-## Code fo NL [Website:](https://www.codefor.nl/)
-Code for NL is a member of the Code for All network and a key stakeholder in the initial development of Project Lockdown.
 
-## Netmission [Website:](https://netmission.asia/)
-Supported by DotAsia Organisation, NetMission.Asia is an initiative designed to empower young minds and to constructively contribute to the local, regional and global Internet governance discourse through organizing the Hong Kong Youth Internet Governance Forum (HKyIGF), international conferences and community projects. NetMission.Asia has been actively participating in various Internet conferences both regionally and globally, including ICANN meetings, IGF, APrIGF, Asia Pacific Internet Governance Academy (APIGA) and the Asia Pacific Next Generation Camp (APNG Camp) among others.
+
+## <img src="https://user-images.githubusercontent.com/9198668/84809569-c5b94080-b03c-11ea-9b25-0642e69fe2d0.png" alt="Code for NL" title="Code for NL" width="50px" height="50px" align="middle" />Code for NL
+
+[Code for NL](https://www.CodeFor.nl/) is a member of the Code for All network and a key stakeholder in the initial development of Project Lockdown.
+
+
+
+## <img src="https://user-images.githubusercontent.com/9198668/84809563-c4881380-b03c-11ea-871b-6755d2a3306b.png" alt="Netmission" title="Netmission" width="50px" height="50px" align="middle" /> Netmission
+
+Supported by [DotAsia Organisation](https://dot.asia/), [NetMission.Asia](https://NetMission.asia/) is an initiative designed to empower young minds and to constructively contribute to the local, regional and global Internet governance discourse through organizing the Hong Kong Youth Internet Governance Forum (HKyIGF), international conferences and community projects. NetMission.Asia has been actively participating in various Internet conferences both regionally and globally, including ICANN meetings, IGF, APrIGF, Asia Pacific Internet Governance Academy (APIGA) and the Asia Pacific Next Generation Camp (APNG Camp) among others.
+
+
+
+## <img src="https://user-images.githubusercontent.com/9198668/84809555-c356e680-b03c-11ea-95f0-504fff91999b.png" alt="Open Development Mekong" title="Open Development Mekong" width="50px" height="50px" align="middle" /> Open Development Mekong
+
+[Open Development Initiative (ODI)](https://OpenDevelopmentMekong.net/en/), a project of [East-West Management Institute (EWMI)](http://ewmi.org/), stimulates public demand, builds coalitions, and offers a constantly evolving platform to support the transparent sharing and analysis of data to improve and inform constructive dialogue and decision making for sustainable and equitable development. 
+
 
 
 <a href="#top">Back to top</a>
