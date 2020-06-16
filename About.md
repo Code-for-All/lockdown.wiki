@@ -4,10 +4,13 @@
 
 
 # Table of Contents
-1. [Introduction](#Introduction)
-2. [Background perspective](#Background-perspective)
-3. [Intended audience](#Intended-audience)
-4. [What next?](#What-next)
+1. [History](#History)
+2. [Partner Network](#Partner-Network)
+3. [Engaged Individuals](#Engaged-Individuals)
+4. [Awards?](#Awards)
+5. [External Data Sources?](#External-Data-Sources)
+6. [Acknowledgments?](#Acknowledgments)
+7. [Attributions?](#Attributions)
 
 ***
 
@@ -17,8 +20,14 @@
 
 
 
-# About
-[DOCUMENT IN PROGRESS - THANK YOU FOR YOUR PATIENCE]
+# History
+
+
+<a href="#top">Back to top</a>
+
+
+# Partner Network
+
 
 Project Lockdown is made possible by the collaboration of a number of organizations and individuals
 
@@ -36,7 +45,11 @@ https://netmission.asia/
 
 ## 
 
-# Individuals
+
+<a href="#top">Back to top</a>
+
+
+# Engaged Individuals
 See Credits
 
 ## Editors
@@ -44,7 +57,39 @@ Please note that some of our Editors prefer to remain anonymous. There are many 
 We onboard every single Editor ourselves and have trained them personally. 
 
 
-# Supporting organizations
+<a href="#top">Back to top</a>
+
+
+# External Data Sources
+Population
+COVID-19 Data: API.CoronaTracker.com
+
+
+<a href="#top">Back to top</a>
+
+
+# Awards
+
+
+
+<a href="#top">Back to top</a>
+
+
+
+# Attributions
+<div>Icons made by <a href="https://www.flaticon.com/authors/eucalyp" title="Eucalyp">Eucalyp</a> from <a href="https://www.flaticon.com/"     title="Flaticon">www.flaticon.com</a></div>
+<div>Icons made by <a href="https://www.flaticon.com/authors/pixel-perfect" title="Pixel perfect">Pixel perfect</a> from <a href="https://www.flaticon.com/"     title="Flaticon">www.flaticon.com</a></div>
+
+
+<a href="#top">Back to top</a>
+
+# Acknowledgments
+Start.me
+Figma
+Netlify
+Kualo
+Microsoft
+Slack
 
 # Netlify
 
@@ -56,10 +101,7 @@ We onboard every single Editor ourselves and have trained them personally.
 
 # Figma
 
-# External Data Sources
-Population
-COVID-19 Data: API.CoronaTracker.com
 
-# Attributions
-<div>Icons made by <a href="https://www.flaticon.com/authors/eucalyp" title="Eucalyp">Eucalyp</a> from <a href="https://www.flaticon.com/"     title="Flaticon">www.flaticon.com</a></div>
-<div>Icons made by <a href="https://www.flaticon.com/authors/pixel-perfect" title="Pixel perfect">Pixel perfect</a> from <a href="https://www.flaticon.com/"     title="Flaticon">www.flaticon.com</a></div>
+
+<a href="#top">Back to top</a>
+
