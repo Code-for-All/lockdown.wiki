@@ -22,6 +22,7 @@ What started as an idea has transformed into a very active initiative bringing t
 
 # Engaged Individuals
 
+Project Lockdown is made possible by the collaboration of a number of organizations and individuals
 
 Using a number of volunteering and recruiting platforms, over a 100 individuals have 
 
@@ -32,11 +33,9 @@ Please note that some of our Editors prefer to remain anonymous. There are many 
 
 # Partner Network
 
-
-Project Lockdown is made possible by the collaboration of a number of organizations and individuals
+Project Lockdown as created a network of partner organizations that actively collaborate in a diverse range of areas.
 
 ## The IO Foundation [Website:](www.TheIOFoundation.org)
-
 The IO Foundation (TIOF) is a global non-profit organization advocating for Data-Centric Digital Rights. Born from a fundamental concern about the state of Digital Rights in the world, its mission is to promote, protect and provide solutions for Digital Rights, thus aiming to bridge technological and humanitarian perspectives. 
 As data becomes an increasingly powerful economic, political, and social force, programmers are becoming the next generation of human rights defenders. There remains, however, a limited international understanding of the impact of technology on human rights.
 Following its vision of a world where Human Rights and Digital Rights are one and the same, TIOF aims to raise awareness of the importance of Digital Rights in collaboration with other organizations, both from civil society and bodies of governance.
