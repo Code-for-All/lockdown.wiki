@@ -4,8 +4,8 @@
 
 
 # Table of Contents
-1. [Introduction](#Introduction)
-2. [Background perspective](#Background-perspective)
+1. [BETA](#Introduction)
+2. [v1.0](#Background-perspective)
 3. [Intended audience](#Intended-audience)
 4. [What next?](#What-next)
 
