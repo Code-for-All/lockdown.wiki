@@ -24,7 +24,8 @@ What started as an idea has transformed into a very active initiative bringing t
 
 Project Lockdown is made possible by the collaboration of a number of organizations and individuals
 
-Using a number of volunteering and recruiting platforms, over a 100 individuals have 
+Using a number of volunteering and recruiting platforms, over a 100 individuals have participated in some degree to make the initiative possible, out of which over 50 of them are currently active.
+A Credits page is under development.
 
 Please note that some of our Editors prefer to remain anonymous. There are many reasons why they may wish to do so and we respect their decision. Consider that in some instances some people may see their personal safety, and those around them, in jeopardy. 
 
