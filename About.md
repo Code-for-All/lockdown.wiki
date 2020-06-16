@@ -7,10 +7,10 @@
 1. [History](#History)
 2. [Partner Network](#Partner-Network)
 3. [Engaged Individuals](#Engaged-Individuals)
-4. [Awards?](#Awards)
-5. [External Data Sources?](#External-Data-Sources)
-6. [Acknowledgments?](#Acknowledgments)
-7. [Attributions?](#Attributions)
+4. [Awards](#Awards)
+5. [External Data Sources](#External-Data-Sources)
+6. [Acknowledgments](#Acknowledgments)
+7. [Attributions](#Attributions)
 
 ***
 
