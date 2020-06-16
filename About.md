@@ -110,6 +110,13 @@ Slack
 |----------------------------------------------------------------	|-----------------------------------------------------------------------	|---------------------------------------------------------------------------------	|
 | [How does it work?](https://github.com/Code-for-All/lockdown/wiki/How-it-works)| [How to use?](https://github.com/Code-for-All/lockdown/wiki/How-it-works) | [How to participate?](https://TIOF.Click/PLDJoin)|
 | Learn how does Project Lockdown obtains, processes and represents its data 	|Learn how to use Project Lockdown's interface and make the most of it.	| Do you like this initiative? Join the team that makes Project Lockdown possible. 	|
+| <img src="https://user-images.githubusercontent.com/9198668/84778198-364c6700-b015-11ea-9037-603cfd2540da.jpg" alt="Mapbox" title="Mapbox" width="100" height="100" /> | <img src="https://user-images.githubusercontent.com/9198668/84778207-38aec100-b015-11ea-9860-433f3cdca1d0.png" alt="Netlify" title="Netlify" width="100" height="100" />| <img src="https://user-images.githubusercontent.com/9198668/84778203-38162a80-b015-11ea-90fd-94073f45d3a0.png" alt="Figma" title="Figma" width="100" height="100" />|
+|----------------------------------------------------------------	|-----------------------------------------------------------------------	|---------------------------------------------------------------------------------	|
+| [How does it work?](https://github.com/Code-for-All/lockdown/wiki/How-it-works)| [How to use?](https://github.com/Code-for-All/lockdown/wiki/How-it-works) | [How to participate?](https://TIOF.Click/PLDJoin)|
+| Learn how does Project Lockdown obtains, processes and represents its data 	|Learn how to use Project Lockdown's interface and make the most of it.	| Do you like this initiative? Join the team that makes Project Lockdown possible. 	|
+
+
+
 
 
 
