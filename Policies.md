@@ -42,17 +42,17 @@ In short, if a piece of Earth has an [ISO Alpha 3](https://en.wikipedia.org/wiki
 <a href="#top">Back to top</a>
 
 # Sources
-Project Lockdown aspires at ensuring transparency and accountability in the information it reflects. As a result, it exclusively identifies and collects information from the following Sources:
+Project Lockdown aspires at ensuring transparency and accountability in the information it reflects. As a result, it exclusively identifies and collects information from the following sources:
 
 - Official Pronouncements  
-Any official publication, statement, press release or documents of similar nature issued by an officially recognizable and identifiable branch of a territory's body of governance. These documents identified by their URL, which needs to be hosted by an official website or official social media account from said body of governance.
+Any official publication, statement, press release or documents of similar nature issued by an officially recognizable and identifiable branch of a territory's body of governance. These documents, identified by their URL, need to be hosted by an official website or official social media account from said body of governance.
 
-- Media [Work In Progress]  
+- Media [Work In Progress] 
 At times, governments may implement resolutions that are not reflected properly in official pronouncements. In such cases, it is materially impossible to obtain a government source while just as it is impossible to deny the observable reality. Reporting is then left to the media, which can take a number of different approaches as to how to represent said reality.
 As a result, Project Lockdown is currently determining its policy to include media outlets to serve as a verifiable, trustworthy and accountable source.
 
 - Others  
-[To be determined]
+[Work In Progress]
 
 <a href="#top">Back to top</a>
 
