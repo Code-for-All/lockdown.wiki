@@ -35,7 +35,7 @@ Please note that some of our Editors prefer to remain anonymous. There are many 
 
 Project Lockdown as created a network of partner organizations that actively collaborate in a diverse range of areas.
 
-## <img src="https://user-images.githubusercontent.com/9198668/84808812-d0bfa100-b03b-11ea-92c8-ec8f4b8e2113.png" alt="The IO Foundation" title="The IO Foundation" width="50px" height="50px" align="middle" /> The IO Foundation
+## <img src="https://user-images.githubusercontent.com/9198668/84808812-d0bfa100-b03b-11ea-92c8-ec8f4b8e2113.png" alt="The IO Foundation" title="The IO Foundation" width="50px" height="50px" align="center" /> The IO Foundation
 
 [The IO Foundation (TIOF)](www.TheIOFoundation.org)is a global non-profit organization advocating for Data-Centric Digital Rights. Born from a fundamental concern about the state of Digital Rights in the world, its mission is to promote, protect and provide solutions for Digital Rights, thus aiming to bridge technological and humanitarian perspectives. 
 As data becomes an increasingly powerful economic, political, and social force, programmers are becoming the next generation of human rights defenders. There remains, however, a limited international understanding of the impact of technology on human rights.
@@ -43,7 +43,7 @@ Following its vision of a world where Human Rights and Digital Rights are one an
 
 
 
-## <img src="https://user-images.githubusercontent.com/9198668/84809565-c520aa00-b03c-11ea-8a04-90a9e23a372a.png" alt="Code for All" title="Code for All" width="50px" height="50px" align="middle" /> Code for All
+## <img src="https://user-images.githubusercontent.com/9198668/84809565-c520aa00-b03c-11ea-8a04-90a9e23a372a.png" alt="Code for All" title="Code for All" width="50px" height="50px" align="center" /> Code for All
 
 [Code for All](https://CodeForAll.org/) is an international network of civic tech organizations that drive change through digital technology, citizen participation, collaborative decision-making and good governance to deliver solutions for social challenges while improving the relationship between governments and citizens.
 
@@ -51,19 +51,19 @@ The network enables individual organizations to scale by leveraging internationa
 
 
 
-## <img src="https://user-images.githubusercontent.com/9198668/84809569-c5b94080-b03c-11ea-9b25-0642e69fe2d0.png" alt="Code for NL" title="Code for NL" width="50px" height="50px" align="middle" />Code for NL
+## <img src="https://user-images.githubusercontent.com/9198668/84810657-3c0a7280-b03e-11ea-8053-5db4db7360dd.png" alt="Code for NL" title="Code for NL" width="50px" height="50px" align="center" />Code for NL
 
 [Code for NL](https://www.CodeFor.nl/) is a member of the Code for All network and a key stakeholder in the initial development of Project Lockdown.
 
 
 
-## <img src="https://user-images.githubusercontent.com/9198668/84809563-c4881380-b03c-11ea-871b-6755d2a3306b.png" alt="Netmission" title="Netmission" width="50px" height="50px" align="middle" /> Netmission
+## <img src="https://user-images.githubusercontent.com/9198668/84809563-c4881380-b03c-11ea-871b-6755d2a3306b.png" alt="Netmission" title="Netmission" width="50px" height="50px" align="center" /> Netmission
 
 Supported by [DotAsia Organisation](https://dot.asia/), [NetMission.Asia](https://NetMission.asia/) is an initiative designed to empower young minds and to constructively contribute to the local, regional and global Internet governance discourse through organizing the Hong Kong Youth Internet Governance Forum (HKyIGF), international conferences and community projects. NetMission.Asia has been actively participating in various Internet conferences both regionally and globally, including ICANN meetings, IGF, APrIGF, Asia Pacific Internet Governance Academy (APIGA) and the Asia Pacific Next Generation Camp (APNG Camp) among others.
 
 
 
-## <img src="https://user-images.githubusercontent.com/9198668/84809555-c356e680-b03c-11ea-95f0-504fff91999b.png" alt="Open Development Mekong" title="Open Development Mekong" width="50px" height="50px" align="middle" /> Open Development Mekong
+## <img src="https://user-images.githubusercontent.com/9198668/84809555-c356e680-b03c-11ea-95f0-504fff91999b.png" alt="Open Development Mekong" title="Open Development Mekong" width="50px" height="50px" align="center" /> Open Development Mekong
 
 [Open Development Initiative (ODI)](https://OpenDevelopmentMekong.net/en/), a project of [East-West Management Institute (EWMI)](http://ewmi.org/), stimulates public demand, builds coalitions, and offers a constantly evolving platform to support the transparent sharing and analysis of data to improve and inform constructive dialogue and decision making for sustainable and equitable development. 
 
@@ -73,16 +73,23 @@ Supported by [DotAsia Organisation](https://dot.asia/), [NetMission.Asia](https:
 
 
 # External Data Sources
+
+[Work In Progress]
+
+<!--
 Population
 COVID-19 Data: API.CoronaTracker.com
+-->
+
 
 
 <a href="#top">Back to top</a>
 
 
 # Awards
+Project Lockdown participated in the [EU vs Virus Hackathon](https://eunitedvsvirus.devpost.com/) organized by the [European Commission](https://ec.europa.eu/info/index_en/) on April 24-26 2020 where raised as a [Challenge Winner](https://eunitedvsvirus.devpost.com/submissions/search?utf8=%E2%9C%93&terms=%22project+lockdown%22&sort=recent).
 
-
+After successfully participating in the [EU vs Virus Matchathon](https://www.euvsvirus.org/), where it fared on the Top 10 projects per successful pledges, the imitative is now a member of the [COVID-19 Challenge Platform](https://covid-eic.easme-web.eu/) created by the European Innovation Council to further support the winner projects.
 
 <a href="#top">Back to top</a>
 
@@ -93,7 +100,7 @@ COVID-19 Data: API.CoronaTracker.com
 The IO Foundation would like to thank the following organizations for their support in the development of Project Lockdown.
 
 | <img src="https://user-images.githubusercontent.com/9198668/84778198-364c6700-b015-11ea-9037-603cfd2540da.jpg" alt="Mapbox" title="Mapbox" width="100" height="100" /> | <img src="https://user-images.githubusercontent.com/9198668/84778207-38aec100-b015-11ea-9860-433f3cdca1d0.png" alt="Netlify" title="Netlify" width="100" height="100" />| <img src="https://user-images.githubusercontent.com/9198668/84778203-38162a80-b015-11ea-90fd-94073f45d3a0.png" alt="Figma" title="Figma" width="100" height="100" /> | <img src="https://user-images.githubusercontent.com/9198668/84778201-377d9400-b015-11ea-8e36-e8ae70569969.jpg" alt="Kualo" title="Kualo" width="100" height="100" /> | <img src="https://user-images.githubusercontent.com/9198668/84778205-38aec100-b015-11ea-9afd-fab967f735f7.png" alt="Start.me" title="Start.me" width="100" height="100" />| <img src="https://user-images.githubusercontent.com/9198668/84779171-a4455e00-b016-11ea-8bcc-404d1aac4bfa.png" alt="Zapier" title="Zapier" width="100" height="100" />|
-|----------------------------------------------------------------	|-----------------------------------------------------------------------	|---------------------------------------------------------------------------------	|----------------------------------------------------------------	|-----------------------------------------------------------------------	|---------------------------------------------------------------------------------	|
+|:----------------------------------------------------------------:|:----------------------------------------------------------------:|:----------------------------------------------------------------:|:----------------------------------------------------------------:|:----------------------------------------------------------------:|:----------------------------------------------------------------:|
 | [Mapbox](https://www.mapbox.com/)| [Netlify](https://www.netlify.com/) | [Figma](https://www.figma.com/)|[Kualo](https://www.kualo.com/) | [Start.me](https://Start.me) | [Zapier](https://zapier.com/)|
 
 
@@ -103,13 +110,14 @@ The IO Foundation would like to thank the following organizations for their supp
 
 # Attributions
 
-The follownng resources have been used across Project Lockdown.
+The following resources have been used across Project Lockdown.
 
 <div>Icons made by <a href="https://www.flaticon.com/authors/eucalyp" title="Eucalyp">Eucalyp</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>.</div>
 
 <div>Icons made by <a href="https://www.flaticon.com/authors/pixel-perfect" title="Pixel perfect">Pixel perfect</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>.</div>
 
 <div>Images by <a href="https://unsplash.com/" title="Unsplash">Unsplash</a>.</div>
+
 
 
 <a href="#top">Back to top</a>
