@@ -22,7 +22,9 @@
 The interface
 
 Landing page
-	Map
+![](https://projectlockdown.world/#1.06/25/40.7)	Map
+The map is color-coded to indicate the degree of lockdown for each area of the globe.
+At the top of the world map, we show the number of countries in lockdown, the number of people affected, the number of reported cases, and the number of reported deaths. These numbers are updated each time a user accesses our world map. The data is provided (via API) by John Hopkins University. 
 		Usering the map
 		Color Coding
 		
