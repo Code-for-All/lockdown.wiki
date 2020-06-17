@@ -49,10 +49,6 @@ The Daily Life tab - information on individual NPIs (measures put into place by 
 The Mobility tab - information on NPIs related to travel/movement of citizens around the globe.
 Our Reports tab  - currently inactive.
 
-
-
-If you see an NPI that is grey for a territory in which you are living, for which you are researching, or on which you are reporting, and you know, for a fact, that NPI is still in place, you can submit an update to us by going to the webpage menu (white tab). Click Sources, and then click on create an issue here link.
-
 LANGUAGE SELECTOR
 
 English (EN) is the default language for the map. A globe icon on the right side of the map will allow you to select your language of choice. Both the map and the menu selections will appear in the selected language. 
@@ -68,12 +64,11 @@ Via the Magnifier icon, you can search for a territory by typing the territory n
 MENU TAB
 
 On the right hand side of the website, the white tab is a menu that provides two options, an “i” (information) icon and a cog/wheel (settings) icon. Under Information you can read about the project. Select Sources to access our database, find more information on the John Hopkins data feed, or provide feedback to us via a link. The menu also contains a list of credits and a summary of our data and privacy policies. Our settings (cog) include a toggle between a light and dark display, as well as an option to Allow Geolocation or Install App.
-View Our Data and Source Documents: Users have full access to our project data.To access our database spreadsheet, go to the white menu tab. On the menu, click Sources, then Project Lockdown’s Database. On the Global spreadsheet tab, click the Go to this Tab link for the territory you’re interested in viewing. Click on the pop-up thumb tab to jump to that territory. Once on the territory tab, you’ll see the data that has been entered and coded for that territory in multiple datasets that appear as graphically-distinct sets/blocks for different sources. On the left side of the territory tab is the region, territory name, territory code, names of editors who worked on the data, the metadata (labels) for the source document information, and the list of COVID-19 measures we track.  Within each dataset, you’ll find details about the source documents for our data as well as the color-coding for the various COVID-19 restrictions. You can access a source document by clicking on the link in the Source URL area of a dataset. Source documents are displayed in the language in which they were written. 
-Reports: In the future, our website will provide reports on project data. Reporting functionality is not currently active.
-Source/Map Downloads (APIs): In the future, users will be able to download data and source documents for their own purposes and will also be able to embed our map into their websites or applications via the use of APIs.
-Provide Feedback or Information: (See Menu Tab above). Users can click on a link under Information, Sources (i.e., create an issue here). This link takes you to a form on a Development platform called GitHub. You can enter an idea, report a bug, or submit information related to a COVID-19 source document or NPI.
-		
-		
+
+FEEDBACK
+
+If you see an NPI that is grey for a territory in which you are living, for which you are researching, or on which you are reporting, and you know, for a fact, that NPI is still in place, you can submit an update to us by going to the webpage menu (white tab). Click Sources, and then click on create an issue here link.
+
 	Time Slider
 		Using the Time Slider
 		Selecting Date Range
