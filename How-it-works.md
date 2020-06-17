@@ -110,8 +110,16 @@ The project accepts public submissions of potential data sources via the website
 # Data codification methodology
 
 Non-pharmaceutical Interventions (NPIs)
+
 We aim to identify and interpret non-pharmaceutical interventions (NPIs) that have been executed in territories around the world based on the information derived from source documents. We use an internal classification system to identify NPIs relevant to the project and currently track 35 NPIs. We are actively considering additional NPIs to track in the near future as the global situation evolves.
 
+Editors' Interface
+
+Research editors search on official government channels to find valid government declarations regarding the status of territories, storing this information in a project database (the Key Dates database). They also study each curated source to determine its validity for inclusion in our database based on relevance, accuracy, and verifiability, and that it was issued from an official government channel of communication. If a source cannot be verified, the research editor conducts additional research to identify the correct or superior source.
+
+Once source data has been verified, it is ready for codification. Junior editors analyze the sources and codify it by entering relevant NPI data into the database, including start and end dates if applicable, via our Data Entry Interface (DEI), setting up the NPIs to appear on the interactive map.
+
+Review editors are a key measure for quality assurance, auditing the data in the DEI against the data in the Key Dates database and the actual source document. At this point, if everything is accurate, the data is verified by the review editor and will be reflected on the map in approximately 5 minutes.
 
 # Deliberations
 
