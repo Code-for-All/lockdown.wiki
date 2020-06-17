@@ -97,6 +97,9 @@ Each data point is measuring infringements of Universal Rights, International Ri
 # Collection of Sources
 Territory Policy
 Sources Policy
+Transparency and accountability is vital to how Project Lockdown sources data. We currently exclusively identify and collect information from official government pronouncements or executive orders, which are any official publication, statement, press release or similar document that is issued by an officially recognized and identifiable branch of government for a specific global territory. 
+The project accepts public submissions of potential data sources via the website. Project Lockdown is also considering accepting data from a number of sources, including trusted partner organizations, consulates and embassies, and vetted media outlets, particularly in cases where we are unable to locate an official executive order. If approved, these sources will be documented and accessible for assessment of reliability.
+Please also see our [Sources] policies for more information on how we consider our sources for approval.
 
 ## Where do we get our sources?
 - Editors
