@@ -14,7 +14,7 @@
 ***
 
 # History
-Project Lockdown was born as an organic response to the COVID-19 pandemic crisis. Not being able to find the information it was searching, a member of The IO Foundation posted a technical question on Code for All about mapping data and soon later a first prototype was developed.
+Project Lockdown was born as an organic response to the COVID-19 pandemic crisis. Not being able to find the information they were searching for, a member of The IO Foundation posted a technical question on Code for All about mapping data and soon after a first prototype was developed.
 What started as an idea has transformed into a very active initiative bringing together dozens of engaged individuals and organizations, forming a team of over 50 citizens passionate about the future of Human and Digital Rights worldwide.
 
 <a href="#top">Back to top</a>
@@ -22,19 +22,19 @@ What started as an idea has transformed into a very active initiative bringing t
 
 # Engaged Individuals
 
-Project Lockdown is made possible by the collaboration of a number of organizations and individuals
+Project Lockdown is made possible by the collaboration of a number of organizations and individuals.
 
-Using a number of volunteering and recruiting platforms, over a 100 individuals have participated in some degree to make the initiative possible, out of which over 50 of them are currently active.
+Using a number of volunteer recruitment platforms, over 100 individuals have participated in the initiative, of which more than 50 are currently active.
 A Credits page is under development.
 
-Please note that some of our Editors prefer to remain anonymous. There are many reasons why they may wish to do so and we respect their decision. Consider that in some instances some people may see their personal safety, and those around them, in jeopardy. 
+Please note that some of our Editors prefer to remain anonymous. There are many reasons why they may wish to do so and we respect their decision. Consider that in some instances some people may consider their personal safety, and those around them, in jeopardy. 
 
 <a href="#top">Back to top</a>
 
 
 # Partner Network
 
-Project Lockdown as created a network of partner organizations that actively collaborate in a diverse range of areas.
+Project Lockdown has created a network of partner organizations that actively collaborate in a diverse range of areas.
 
 ## <img src="https://user-images.githubusercontent.com/9198668/84808812-d0bfa100-b03b-11ea-92c8-ec8f4b8e2113.png" alt="The IO Foundation" title="The IO Foundation" width="50px" height="50px" align="center" /> The IO Foundation
 
@@ -48,7 +48,7 @@ Following its vision of a world where Human Rights and Digital Rights are one an
 
 [Code for All](https://CodeForAll.org/) is an international network of civic tech organizations that drive change through digital technology, citizen participation, collaborative decision-making and good governance to deliver solutions for social challenges while improving the relationship between governments and citizens.
 
-The network enables individual organizations to scale by leveraging international resources, sharing expertise and promoting shared funding to tackle social issues collectively. Our diversity allows for more and different approaches and solutions, while motivating alternative and modern methods for government.
+The network enables individual organizations to scale by leveraging international resources, sharing expertise and promoting shared funding to tackle social issues collectively. Our diversity allows for varied approaches and solutions, while motivating alternative and modern methods for government.
 
 
 
@@ -66,7 +66,7 @@ Supported by [DotAsia Organisation](https://dot.asia/), [NetMission.Asia](https:
 
 ## <img src="https://user-images.githubusercontent.com/9198668/84809555-c356e680-b03c-11ea-95f0-504fff91999b.png" alt="Open Development Mekong" title="Open Development Mekong" width="50px" height="50px" align="center" /> Open Development Mekong
 
-[Open Development Initiative (ODI)](https://OpenDevelopmentMekong.net/en/), a project of [East-West Management Institute (EWMI)](http://ewmi.org/), stimulates public demand, builds coalitions, and offers a constantly evolving platform to support the transparent sharing and analysis of data to improve and inform constructive dialogue and decision making for sustainable and equitable development. 
+[Open Development Initiative (ODI)](https://OpenDevelopmentMekong.net/en/), a project of [East-West Management Institute (EWMI)](http://ewmi.org/), stimulates public demand, builds coalitions, and offers a constantly evolving platform to support the transparent sharing and analysis of data to improve and inform constructive dialogue and decision-making for sustainable and equitable development. 
 
 
 
@@ -88,9 +88,9 @@ COVID-19 Data: API.CoronaTracker.com
 
 
 # Awards
-Project Lockdown participated in the [EU vs Virus Hackathon](https://eunitedvsvirus.devpost.com/) organized by the [European Commission](https://ec.europa.eu/info/index_en/) on April 24-26 2020 where raised as a [Challenge Winner](https://eunitedvsvirus.devpost.com/submissions/search?utf8=%E2%9C%93&terms=%22project+lockdown%22&sort=recent).
+Project Lockdown participated in the [EU vs Virus Hackathon](https://eunitedvsvirus.devpost.com/) organized by the [European Commission](https://ec.europa.eu/info/index_en/) on April 24-26 2020 where it emerged as a [Challenge Winner](https://eunitedvsvirus.devpost.com/submissions/search?utf8=%E2%9C%93&terms=%22project+lockdown%22&sort=recent).
 
-After successfully participating in the [EU vs Virus Matchathon](https://www.euvsvirus.org/), where it fared on the Top 10 projects per successful pledges, the imitative is now a member of the [COVID-19 Challenge Platform](https://covid-eic.easme-web.eu/) created by the European Innovation Council to further support the winner projects.
+After successfully participating in the [EU vs Virus Matchathon](https://www.euvsvirus.org/), where it fared as one of the the Top 10 projects per successful pledges, the initiative is now a member of the [COVID-19 Challenge Platform](https://covid-eic.easme-web.eu/) created by the European Innovation Council to further support the winning projects.
 
 <a href="#top">Back to top</a>
 
