@@ -102,11 +102,16 @@ Sources Policy
 ## Where do we get our sources?
 - Editors
 - Anonymous submissions
+
 Transparency and accountability is vital to how Project Lockdown sources data. We currently identify and collect information exclusively from official government pronouncements or executive orders, which are any official publication, statement, press release, or similar document, that is issued by an officially recognized and identifiable branch of government for a specific global territory. 
 
 The project accepts public submissions of potential data sources via the website. Project Lockdown is also considering accepting data from a number of sources, including trusted partner organizations, consulates and embassies, and vetted media outlets, particularly in cases where we are unable to locate an official executive order. If approved, these sources will be documented and accessible for assessment of reliability.
 
 # Data codification methodology
+
+Non-pharmaceutical Interventions (NPIs)
+We aim to identify and interpret non-pharmaceutical interventions (NPIs) that have been executed in territories around the world based on the information derived from source documents. We use an internal classification system to identify NPIs relevant to the project and currently track 35 NPIs. We are actively considering additional NPIs to track in the near future as the global situation evolves.
+
 
 # Deliberations
 
