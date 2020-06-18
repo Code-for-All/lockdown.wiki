@@ -113,11 +113,12 @@ The IO Foundation would like to thank the following organizations for their supp
 
 The following resources have been used across Project Lockdown.
 
-<div>Icons made by <a href="https://www.flaticon.com/authors/eucalyp" title="Eucalyp">Eucalyp</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>.</div>
+- <div>Icons made by <a href="https://www.flaticon.com/authors/eucalyp" title="Eucalyp">Eucalyp</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>.</div>
+- <div>Icons made by <a href="https://www.flaticon.com/authors/pixel-perfect" title="Pixel perfect">Pixel perfect</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>.</div>
+- <div>Images by <a href="https://unsplash.com/" title="Unsplash">Unsplash</a>.</div>
+- <div><a href="https://material.io/resources/icons/?style=baseline">Material Icons</a> by Google.</div>
 
-<div>Icons made by <a href="https://www.flaticon.com/authors/pixel-perfect" title="Pixel perfect">Pixel perfect</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>.</div>
 
-<div>Images by <a href="https://unsplash.com/" title="Unsplash">Unsplash</a>.</div>
 
 
 
