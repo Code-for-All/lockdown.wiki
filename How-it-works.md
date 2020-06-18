@@ -115,7 +115,7 @@ We aim to identify and interpret non-pharmaceutical interventions (NPIs) that ha
 
 Editors' Interface
 
-Research editors search on official government channels to find valid government declarations regarding the status of territories, storing this information in a project database (the Key Dates database). They also study each curated source to determine its validity for inclusion in our database based on relevance, accuracy, and verifiability, and that it was issued from an official government channel of communication. If a source cannot be verified, the research editor conducts additional research to identify the correct or superior source.
+Research editors search official government channels to find valid government declarations regarding the status of territories, storing this information in a project database (the Key Dates database). They also study each curated source to determine its validity for inclusion in our database based on relevance, accuracy, and verifiability, and that it was issued from an official government channel. If a source cannot be verified, the research editor conducts additional research to identify a correct or superior source.
 
 Once source data has been verified, it is ready for codification. Junior editors analyze the sources and codify it by entering relevant NPI data into the database, including start and end dates if applicable, via our Data Entry Interface (DEI), setting up the NPIs to appear on the interactive map.
 
@@ -127,10 +127,10 @@ Review editors are a key measure for quality assurance, auditing the data in the
 Data in Project Lockdown revolves around Data Entry sets. 
 Each Data Entry set is composed of a number of Data Points (which in turn are composed by attributes).
 
-Every Data Entry is publicly available for transparency. When a user wishes to raise a concern, it can do so by filing a Deliberation request via GitHub.
+Every Data Entry is publicly available to provide transparency. If a user wishes to raise a concern, they can do so by filing a Deliberation request via GitHub.
 LINK
 
-For Editors, they can create Deliberations directly from the Data Source document.
+Editors may create Deliberations directly through the Data Source document.
 Each Data Entry set has an IssueID and a Deliberation link field.
 
 IssueID field: stores the Issue ID of the Deliberation (if existing)
