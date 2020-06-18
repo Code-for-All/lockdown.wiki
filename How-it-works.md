@@ -5,9 +5,11 @@
 
 # Table of Contents
 1. [Methodology](#Methodology)
-2. [Background perspective](#Background-perspective)
-3. [Intended audience](#Intended-audience)
-4. [What next?](#What-next)
+2. [Known Limitations](#Known-Limitations)
+3. [Background perspective](#Background-perspective)
+4. [Collection of Sources](#Collection-of-Sources)
+5. [Data codification methodology](#Data-codification-methodology)
+6. [Deliberations](#Deliberations)
 
 ***
 
@@ -24,7 +26,6 @@
 
 
 Background perspective
-
 
 NPIs
 	Which NPIs are collected?
@@ -49,7 +50,7 @@ Methodology
 	
 	Data Point codification
 
-Transpareny & Accountability
+Transparency & Accountability
 Everyone has access to the Data Points
 
 
@@ -113,7 +114,7 @@ Non-pharmaceutical Interventions (NPIs)
 
 We aim to identify and interpret non-pharmaceutical interventions (NPIs) that have been executed in territories around the world based on the information derived from source documents. We use an internal classification system to identify NPIs relevant to the project and currently track 35 NPIs. We are actively considering additional NPIs to track in the near future as the global situation evolves.
 
-Editors' Interface
+## Editors' Interface
 
 Research editors search official government channels to find valid government declarations regarding the status of territories, storing this information in a project database (the Key Dates database). They also study each curated source to determine its validity for inclusion in our database based on relevance, accuracy, and verifiability, and that it was issued from an official government channel. If a source cannot be verified, the research editor conducts additional research to identify a correct or superior source.
 
