@@ -4,7 +4,7 @@
 
 
 # Table of Contents
-1. [Introduction](#Introduction)
+1. [Methodology](#Methodology)
 2. [Background perspective](#Background-perspective)
 3. [Intended audience](#Intended-audience)
 4. [What next?](#What-next)
