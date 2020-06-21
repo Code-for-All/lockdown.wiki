@@ -1,5 +1,5 @@
 <a id="top"></a>
-![logo](https://user-images.githubusercontent.com/9198668/78933114-51fa3500-7adb-11ea-9c2f-d55f12e090f4.png)
+![logo](https://user-images.githubusercontent.com/9198668/85232285-68543380-b430-11ea-8353-1aafb79baf78.png)
 ***
 
 
@@ -13,6 +13,29 @@
 
 ***
 
+Operational Framework
+
+
+<img width="1135" alt="Group 191(1)" src="https://user-images.githubusercontent.com/9198668/84612682-f2157580-aef3-11ea-83b3-b02686f95c5c.png">
+
+
+The Deliverables
+Mapping platform
+(Use Script)
+
+
+API
+
+Research publications
+This area of the project is under development.
+It will encompass research done on the database with elements such a
+s
+
+
+
+
+
+
 [DOCUMENT IN PROGRESS - THANK YOU FOR YOUR PATIENCE]
 
 
@@ -20,7 +43,7 @@
 
 
 
-<img width="1135" alt="Group 191(1)" src="https://user-images.githubusercontent.com/9198668/84612682-f2157580-aef3-11ea-83b3-b02686f95c5c.png">
+
 
 
 
