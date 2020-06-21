@@ -1,5 +1,5 @@
 <a id="top"></a>
-![logo](https://user-images.githubusercontent.com/9198668/78933114-51fa3500-7adb-11ea-9c2f-d55f12e090f4.png)
+![logo](https://user-images.githubusercontent.com/9198668/85230058-202d1500-b420-11ea-9842-7377db555b6c.png)
 ***
 
 
