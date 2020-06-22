@@ -3,7 +3,7 @@
 ***
 
 ## Abstract
-This guide is aimed at Editors to help them in their task of analyzing sources and entering the necessary information for Project Lockdown.
+This guide is aimed at Project Lockdown's Editors to help them in their task of analyzing sources and encoding the necessary data points for the _COVID-19 NPIs Dataset Layer_.
 
 ## Definitions
 ### Source
