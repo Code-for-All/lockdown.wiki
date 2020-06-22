@@ -26,7 +26,7 @@ A Data Entry set is an organized collection of Data Points that is used to analy
 ## The Editor's data entry interface
 
 The current platform to enter data for Project Lockdown is a Google Sheet.
-You can find the latest revision of it always here: [https://TIOF.Click/LockdownData](https://TIOF.Click/LockdownData)
+You can find the latest revision of it always here: [Data Entry Interface: https://TIOF.Click/PLDDEI](https://TIOF.Click/PLDDEI)
 
 ### How to use it the data entry interface
 
