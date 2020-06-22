@@ -1,10 +1,7 @@
 # Main
 * [Home][home]
 * [How it works][HowItWorks]
-* [How to use][HowToUse]
 * [How to participate][HowParticipate]
-* [Project Roadmap][Roadmap]
-* [FAQ][FAQ]
 * [About][About]
 
 # Policies
