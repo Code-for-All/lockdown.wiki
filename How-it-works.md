@@ -118,6 +118,8 @@ Avaliable TLDs (per Region)
 <img src="https://user-images.githubusercontent.com/9198668/85293216-9fc5ed00-b4cf-11ea-8a6e-6257b690fc81.png" alt="TLD areas on mobile" title="TLD areas on mobile" xwidth="100" xheight="100" />
 
 
+
+
 The mapping interface has also been designed so that it can be embedded in other websites and allowing a full customization of the user interface to integrate seamlessly with its host environment.
 Examples can be seen in our [sample page of TLDs and embedding options](https://TIOF.Click/PLDSamples).
 
