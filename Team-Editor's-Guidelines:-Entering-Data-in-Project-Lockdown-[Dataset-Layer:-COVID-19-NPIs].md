@@ -36,24 +36,26 @@ You'll see that on the left of each Territory name there is a hyperlink. Click o
 
 **Rule of thumb:** To introduce data about a Territory, find it on the Global sheet and click on the "Go to this tab!" link on the left.
 
-#### ISO3 sheet (Territory sheet)
-Each Territory has a sheet that is named after its ISO 3 Alpha code. We call these _ISO3 sheets_.
+#### PLDCode sheet (Territory sheet)
+Each Territory has a sheet that is named after its ISO 3 Alpha code. We call these _PLDCode sheets_.
 In these sheets Editors introduce the data extracted from Sources.
 
-Each ISO3 sheet is composed by 2 areas:
-- Left: Actions (Top) + Questions (Bottom)
+Each PLDCode sheet is composed by 2 areas:
+- Left: Info & Actions (Top) + Questions (Bottom)
 - Right: Data Entry sets
 
-##### Actions
+##### Info & Actions
+A general set of fields provides information on the territory being referred.
+
 You have 2 buttons there that allow you to:
 - Go back to the Global sheet
-- Create a new Data Entry set
+- Create a new Data Entry Set (DES)
 
 ##### Questions
 Questions are organized in 3 sections
 - Data Entry Source
-- Measures
-- In & Out
+- Daily Activities
+- Mobility
 Each and one of them evaluate a number of Data Points.
 
 ### Managing Data Entry sets
