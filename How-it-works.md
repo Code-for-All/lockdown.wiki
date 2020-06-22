@@ -8,8 +8,7 @@
 3. [Community](#Community)
 4. [Data](#Data)
 5. [Deliverables](#Deliverables)
-6. [Localization](#Localization)
-7. [Embedding](#Embedding)
+6. [Localization & Embedding](#Localization--Embedding)
 ***
 
 # Abstract
@@ -113,10 +112,9 @@ Avaliable TLDs (per Region)
 - [South America](https://ProjectLockdown.LAT)
 
 
-<img src="https://user-images.githubusercontent.com/9198668/85293210-9d639300-b4cf-11ea-9874-ad7361de822d.png" alt="TLD areas on desktop" title="TLD areas on desktop" xwidth="100" xheight="100" />
+<img src="https://user-images.githubusercontent.com/9198668/85293216-9fc5ed00-b4cf-11ea-8a6e-6257b690fc81.png" alt="TLD areas on desktop" title="TLD areas on desktop" xwidth="100" xheight="100" />
 
-<img src="https://user-images.githubusercontent.com/9198668/85293216-9fc5ed00-b4cf-11ea-8a6e-6257b690fc81.png" alt="TLD areas on mobile" title="TLD areas on mobile" xwidth="100" xheight="100" />
-
+<img src="https://user-images.githubusercontent.com/9198668/85293210-9d639300-b4cf-11ea-9874-ad7361de822d.png" alt="TLD areas on mobile" title="TLD areas on mobile" xwidth="100" xheight="100" />
 
 
 
