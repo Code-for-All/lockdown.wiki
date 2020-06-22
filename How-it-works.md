@@ -83,57 +83,19 @@ An initial date can be selected by clicking on the leftmost date. A date range o
 Note: Future upgrades will allow for wider data ranges.
 
 
-## The search box
+## The Search Box (SB)
+The Search Box allows to quickly find a certain territory.
 
 ## The localization menu
+The interface can be configured in
+- Arabic
+- English (default)
+- Spanish
+- Italian
+- Portuguese
+- Russian
+- Chinese (simplified)
+- Chinese (traditional)
 
-- The Legend
-Show meaning of legend
-
-
-- The Time Slider
-
-
-- Territory details
-#Selecting a territory allows to see details on relevant data points
-Daily life
-Mobility 
-Reports
-
-- The search box
-#Use the Search box to locate a territory on the map
-Search for Brazil
-Slide TS to show data points change
-
-The localization menu
-#Use the localization menu to configure the interface
-Change values (AR, RU, ZH-CN)
-Use Italy
-
-
-
-Localization
-URL: https://sites.google.com/theiofoundation.org/projectlockdown-customizations/home
-
-#Project Lockdown empowers local communities by providing different regional TLDs.
-#WORLD - AFRICA - ASIA - EU - LAT - ME - US
-
-
-#The interface can be customized to be embedded in other online platforms.
-
-
-
-### Localization
-
-
-<a href="#top">Back to top</a>
-
-### Open Data API
-
-<a href="#top">Back to top</a>
-
-### Research publications
-This area of the project is under development.
-It will encompass research done on the database with elements such as
 
 <a href="#top">Back to top</a>
