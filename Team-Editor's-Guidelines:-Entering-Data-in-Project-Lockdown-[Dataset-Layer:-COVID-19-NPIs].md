@@ -8,11 +8,11 @@ This guide is aimed at Project Lockdown's Editors to help them in their task of 
 ## Definitions
 ### Source
 A document from which the information needed by Project Lockdown can be obtained.
-For more information on how Project Lockdown selects Sources, please check our [[Sources Policy|https://github.com/Code-for-All/lockdown/wiki/Policies#sources-policy]].
+For more information on how Project Lockdown selects Sources, please check our [[Sources Policy|https://github.com/Code-for-All/lockdown/wiki/Policies#sources]].
 
 ### Territory
 A Territory is a piece of land on Earth that Project Lockdown is monitoring.
-For more information on how Project Lockdown selects Territories, please check our [[Territories Policy|https://github.com/Code-for-All/lockdown/wiki/Policies#territories-policy]].
+For more information on how Project Lockdown selects Territories, please check our [[Territories Policy|https://github.com/Code-for-All/lockdown/wiki/Policies#territories]].
 
 ### Data Point
 A Data Point is a piece of information extracted from a Source that is being measured by Project Lockdown.
