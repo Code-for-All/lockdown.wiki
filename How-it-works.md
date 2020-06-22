@@ -8,8 +8,8 @@
 3. [Community](#Community)
 4. [Data](#Data)
 5. [Deliverables](#Deliverables)
-
-
+6. [Localization](#Localization)
+7. [Embedding](#Embedding)
 ***
 
 # Abstract
@@ -39,7 +39,9 @@ Project Lockdown is growing its network of partner organizations to collaborate 
 # Data 
 NPI sources are analyzed and encoded following a very strict methodology. Editors read the vetted NPI sources and use the corresponding <a target="_blank" href="https://github.com/Code-for-All/lockdown/wiki/Team-Editor's-Guidelines:-Entering-Data-in-Project-Lockdown-%5BDataset-Layer:-COVID-19-NPIs%5D">Dataset Layer Editors' Guideline</a> to encode the data points.
 
-Note: A more comprehensive document is underway and will be soon published.
+The full dataset can be found in the <a target="_blank" href="https://TIOF.Click/PLDDEI">Data Entry Interface</a> for the _COVID-19 Dataset Layer_.
+
+Note: A more comprehensive document describing the full data methodology is underway and will be soon published.
 
 <a href="#top">Back to top</a>
 
@@ -96,6 +98,31 @@ The interface can be configured in
 - Russian
 - Chinese (simplified)
 - Chinese (traditional)
+
+<a href="#top">Back to top</a>
+
+# Localization & Embedding
+Project Lockdown aims to empower local communities and has designed the whole platform with localization as a core objective and it does so by providing access to the mapping platform through different regional TLDs and a range of languages to experience the interface.
+
+Avaliable TLDs (per Region)
+- [Africa](https://ProjectLockdown.AFRICA)
+- [Asia](https://ProjectLockdown.ASIA)
+- [Europe](https://ProjectLockdown.EU)
+- [Middle East](https://ProjectLockdown.ME)
+- [North America](https://ProjectLockdown.US)
+- [South America](https://ProjectLockdown.LAT)
+
+
+<img src="https://user-images.githubusercontent.com/9198668/85293210-9d639300-b4cf-11ea-9874-ad7361de822d.png" alt="TLD areas on desktop" title="TLD areas on desktop" xwidth="100" xheight="100" />
+
+<img src="https://user-images.githubusercontent.com/9198668/85293216-9fc5ed00-b4cf-11ea-8a6e-6257b690fc81.png" alt="TLD areas on mobile" title="TLD areas on mobile" xwidth="100" xheight="100" />
+
+
+The mapping interface has also been designed so that it can be embedded in other websites and allowing a full customization of the user interface to integrate seamlessly with its host environment.
+Examples can be seen in our [sample page of TLDs and embedding options](https://TIOF.Click/PLDSamples).
+
+Note: The full list and description of parameters will be published soon.
+
 
 
 <a href="#top">Back to top</a>
