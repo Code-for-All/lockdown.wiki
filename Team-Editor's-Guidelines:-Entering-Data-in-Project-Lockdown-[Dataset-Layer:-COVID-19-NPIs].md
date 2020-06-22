@@ -2,6 +2,18 @@
 ![logo](https://user-images.githubusercontent.com/9198668/85232285-68543380-b430-11ea-8353-1aafb79baf78.png)
 ***
 
+# Table of Contents
+1. [Abstract](#Abstract)
+2. [Engaged Individuals](#Engaged-Individuals)
+3. [Partner Network](#Partner-Network)
+4. [Awards](#Awards)
+5. [External Data Sources](#External-Data-Sources)
+6. [Acknowledgments](#Acknowledgments)
+7. [Attributions](#Attributions)
+
+***
+
+
 ## Abstract
 This guide is aimed at Project Lockdown's Editors to help them in their task of analyzing sources and encoding the necessary data points for the _COVID-19 NPIs Dataset Layer_.
 
@@ -158,7 +170,7 @@ _Example:_ Australia mandates that people may not gather in groups larger than 1
 - End Date: 1 April
 - Details: Exception: For larger families under same roof this limitation does not apply.
 
-#### (20.2) Are citizens allowed to leave their homes?
+#### (20.2) Can regular individuals leave their homes?
 **Ask yourself:** Can regular people go out of their homes? Is their Freedom of Movement (UDHR, Article 13) being respected? (This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, essential personnel, law enforcement, etc.)  
 **How to Answer:**  
 - Answer: Select one of these options:
@@ -177,7 +189,7 @@ _Example:_ Spain indicates that from 1 March to 15 March it is not allowed to le
 - End Date: 15 March
 - Details: Exception: Walking dogs is allowed.
 
-#### (20.3) Is going on the street allowed?  
+#### (20.3) Can regular individuals undertake outdoor activities?
 **Ask yourself:** Can regular people do outdoor activities? Is their Freedom of Movement (UDHR, Article 13) being respected? (This does not include those who are mandated/allowed to go out to help with the pandemic such as medical frontliners, essential personnel, law enforcement, etc.)  
 **How to Answer:**  
 - Answer: Select one of these options:  
@@ -197,7 +209,7 @@ _Example:_ Spain indicates that from 1 March to 15 March it is not allowed to le
 - End Date: 15 March
 - Details: Exception: Walking dogs is allowed.
 
-#### (20.4) Is attending religious sites allowed?
+#### (20.4) Can regular individuals attend religious sites?
 **Ask yourself:** Can people go to religious sites? Is their Freedom of Belief being observed (UDHR, Article 18)?  
 **How to Answer:**  
 - Answer: Select one of these options:  
@@ -216,7 +228,7 @@ _Example:_ Malaysia mandates that from 13 March to 15 April religious sites of a
 - Details: None.
 
 
-#### (20.5) Is going to work allowed?  
+#### (20.5) Can regular individuals go to work?
 **Ask yourself:** Can people go to their working place? Is their Right to Work being observed (UDHR, Article 23)?  
 **How to Answer:**  
 - Answer: Select one of these options:  
@@ -234,7 +246,7 @@ _Example:_ Singapore mandates that from 1 April March to 15 April all offices ar
 - End Date: 15 April
 - Details: None
 
-#### (20.6) Is the military NOT deployed?
+#### (20.6) No military reinforcements?
 **Ask yourself:** Has there been NO INCREASE in response from the army during this pandemic? Do you observe the SAME forces being deployed as before the crisis?  
 **How to Answer:**  
 - Answer: Select one of these options:  
@@ -252,7 +264,7 @@ _Example:_ Malaysia has requested the military to join forces with Law Enforceme
 - End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
 - Details: None.
 
-#### (20.7) Is going to academia allowed?
+#### (20.7) Can regular individuals attend classes?
 **Ask yourself:** Can students, of any category, go to their learning centre?  
 **How to Answer:**  
 - Answer: Select one of these options:  
@@ -270,7 +282,7 @@ _Example:_ Peru establishes that Primary and Secondary schools are to remain ope
 - End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
 - Details: None.
 
-#### (20.8) Is going to shops allowed?
+#### (20.8) Can regular individuals go shopping?
 **Ask yourself:** Can people go to shop without restrictions?  
 **How to Answer:**  
 - Answer: Select one of these options:  
@@ -288,7 +300,7 @@ _Example:_ The US indicates that from 25 March to 30 April all shopping must be 
 - End Date: 30 April
 - Details: None.
 
-#### (20.9) Is Electricity functioning nominally?
+#### (20.9) Is Electricity ensured?
 **Ask yourself:** Has the Government established reassurances on supplying electricity to their citizens?  
 **How to Answer:**  
 - Answer: Select one of these options:  
@@ -306,7 +318,7 @@ _Example:_ Spain indicates that the supply of Electricity, gaz and other energy 
 - End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
 - Details: None.
 
-#### (20.10) Is Water functioning nominally?
+#### (20.10) Is Water supply ensured?
 **Ask yourself:** Has the Government established reassurances on water supply to their citizens?  
 **How to Answer:**  
 - Answer: Select one of these options:  
@@ -324,7 +336,7 @@ _Example:_ France does not mention any specifics on the subject when declaring t
 - End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
 - Details: None.
 
-#### (20.11) Is Internet functioning nominally?
+#### (20.11) Is Internet (telecommunications) ensured?
 **Ask yourself:** Has the Government established reassurances to provide communication services to their citizens?  
 **How to Answer:**  
 - Answer: Select one of these options:  
@@ -345,9 +357,10 @@ _Example:_ Rwanda announces that they will focus their manpower to ensure electr
 
 
 
-
+<!--
 
 For Foreigners: THEY REFER TO ANY OF THEM NOT HAVING A LEGAL RESIDENCE IN THE TERRITORY
 
 These distinctions do not apply for special cases such as DIPLOMATS.
 
+-->
