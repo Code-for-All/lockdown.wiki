@@ -21,7 +21,7 @@
 
 
 <img width="1135" alt="Group 191(1)" src="https://user-images.githubusercontent.com/9198668/84612682-f2157580-aef3-11ea-83b3-b02686f95c5c.png">
-(<a valign="bottom" target="_blank" href="https://user-images.githubusercontent.com/9198668/84612682-f2157580-aef3-11ea-83b3-b02686f95c5c.png">Click to enlarge on separate tab</a>)
+(<a target="_blank" href="https://user-images.githubusercontent.com/9198668/84612682-f2157580-aef3-11ea-83b3-b02686f95c5c.png">Click to enlarge</a>)
 
 
 <a href="#top">Back to top</a>
@@ -30,6 +30,9 @@
 
 ## Mapping platform
 (Use Script)
+
+### Localization
+
 
 <a href="#top">Back to top</a>
 
