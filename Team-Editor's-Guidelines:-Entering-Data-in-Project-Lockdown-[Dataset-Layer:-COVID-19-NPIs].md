@@ -12,6 +12,8 @@
 # Abstract
 This guide is aimed at Project Lockdown's Editors to help them in their task of analyzing sources and encoding the necessary data points for the _COVID-19 NPIs Dataset Layer_.
 
+<a href="#top">Back to top</a>
+
 # Definitions
 ## Source
 A document from which the information needed by Project Lockdown can be obtained.
@@ -29,6 +31,8 @@ A Data Entry set is an organized collection of Data Points that is used to analy
 **A Data Entry set can ONLY codify ONE Source. **  
 **Why?** It is important that to keep track of the granular occurrence of pronouncements. This will allow to evaluate how mandates from a Territory evolved and how this may have affected their recovery.  
 **Rule of thumb:** One Source, One Data Entry set.
+
+<a href="#top">Back to top</a>
 
 # The Editor's data entry interface
 
@@ -349,6 +353,8 @@ _Example:_ Rwanda announces that they will focus their manpower to ensure electr
 - End Date: (NOTE, there is NO end date in the mandate so this field is left empty)
 - Details: Voice calls are available, only Data is not.
 
+
+<a href="#top">Back to top</a>
 
 
 
