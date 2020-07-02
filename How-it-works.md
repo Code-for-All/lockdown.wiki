@@ -56,38 +56,38 @@ Its main URL is <a target="_blank" href="https://projectlockdown.world/">https:/
 
 The interface is composed by a number of elements that the user can interact with:
 
-## The map
+### The map
 The interactive map allows users to move across the globe geography and have a general overview of the state of the world based on the data point selected.
 
 Note: For the current _COVID-19 Dataset Later_, the default data point is the status of lockdowns worldwide.
 
 
-## The StatsBox
+### The StatsBox
 The StatsBox showcase the main relevant statistics related to the Dataset Layer.
 
 Note: For the current _COVID-19 Dataset Later_, the StatsBox shows the number of territories in lockdown as well as the resulting affected population.
 
-## The Legend
+### The Legend
 The legend provides information on the color coding for the selected Dataset Layer.
 
-## The Territories Detail Overlay (TDO)
+### The Territories Detail Overlay (TDO)
 Clicking on a territory will present a window containing all the information from the Dataset Layer that applies to it.
 The data points are structured by categories when necessary.
 
 Note: For the current _COVID-19 Dataset Later_, the TDO showcases Daily Activities and Mobility categories.
 
 
-## The Time Slider (TS)
+### The Time Slider (TS)
 The time slider allows to see past, present and future state of the selected data point in the active Dataset Layer by moving the knob.
 An initial date can be selected by clicking on the leftmost date. A date range of 70 days will be extracted from the database and rendered on screen.
 
 Note: Future upgrades will allow for wider data ranges.
 
 
-## The Search Box (SB)
+### The Search Box (SB)
 The Search Box allows to quickly find a certain territory.
 
-## The localization menu
+### The localization menu
 The interface can be configured in
 - Arabic
 - English (default)
@@ -97,6 +97,18 @@ The interface can be configured in
 - Russian
 - Chinese (simplified)
 - Chinese (traditional)
+
+
+## Open Data API
+All the information collected by Project Lockdown can be accessed via an [Open Data API](https://TIOF.Click/PLDAPIDocs).
+
+Note: The final structure of the data will be published shortly.
+
+
+## Research publications
+Project Lockdown will generate reports based on the information This area of the project is under development.
+It will encompass research done on the database with elements such as
+
 
 <a href="#top">Back to top</a>
 
