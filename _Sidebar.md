@@ -2,6 +2,7 @@
 * [Home][home]
 * [How it works][HowItWorks]
 * [How to participate][HowParticipate]
+* [Voices from the Agora][HowParticipate]
 * [About][About]
 
 # Policies
@@ -14,6 +15,7 @@
 [HowItWorks]: https://github.com/Code-for-All/lockdown/wiki/How-it-works
 [HowToUse]: https://github.com/Code-for-All/lockdown/wiki/How-to-use
 [HowParticipate]: https://github.com/Code-for-All/lockdown/wiki/How-to-participate
+[VoicesFromTheAgora]: https://github.com/Code-for-All/lockdown/wiki/Voices-from-the-Agora
 [Roadmap]: https://github.com/Code-for-All/lockdown/wiki/Project-Roadmap
 [FAQ]: https://github.com/Code-for-All/lockdown/wiki/FAQ
 [About]: https://github.com/Code-for-All/lockdown/wiki/About
