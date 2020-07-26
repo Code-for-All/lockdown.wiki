@@ -5,16 +5,17 @@
 
 # Table of Contents
 1. [Introduction](#Introduction)
-2. [Team Member's Articles](#Background-perspective)
+2. [Members' Articles](#Members-Articles)
 
 ***
 
 # Introduction
 Project Lockdown is a collaborative initiative that envisions the understanding and observance of Human and Digital Rights as an integral part of being a team member. As such, we encourage our members to express their ideas and opinions about the project and its advocacy.
 
-# Team Member's Articles
+# Members' Articles
 
 - [Project Lockdown: Human & Digital Rights](https://docs.google.com/document/d/1CD2j-KZa5KPOxxANua4afMGjNo6CgWoNz4WWIZPbI4w/edit#)
 by Pavithra Gopalakrishnan
 
+<a href="#top">Back to top</a>
 
