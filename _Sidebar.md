@@ -2,7 +2,7 @@
 * [Home][home]
 * [How it works][HowItWorks]
 * [How to participate][HowParticipate]
-* [Voices from the Agora][HowParticipate]
+* [Voices from the Agora][VoicesFromTheAgora]
 * [About][About]
 
 # Policies
