@@ -104,9 +104,9 @@ The IO Foundation would like to thank the following organizations for their supp
 |:----------------------------------------------------------------:|:----------------------------------------------------------------:|:----------------------------------------------------------------:|:----------------------------------------------------------------:|
 | [Mapbox](https://www.mapbox.com/)| [Netlify](https://www.netlify.com/) | [Internews](https://Internews.org/) | [Figma](https://www.figma.com/)|
 
-| <img src="https://user-images.githubusercontent.com/9198668/84778201-377d9400-b015-11ea-8e36-e8ae70569969.jpg" alt="Kualo" title="Kualo" width="100" height="100" /> | <img src="https://user-images.githubusercontent.com/9198668/84778205-38aec100-b015-11ea-9afd-fab967f735f7.png" alt="Start.me" title="Start.me" width="100" height="100" />| <img src="https://user-images.githubusercontent.com/9198668/84779171-a4455e00-b016-11ea-8bcc-404d1aac4bfa.png" alt="Zapier" title="Zapier" width="100" height="100" />|
-|:----------------------------------------------------------------:|:----------------------------------------------------------------:|:----------------------------------------------------------------:|
-|[Kualo](https://www.kualo.com/) | [Start.me](https://Start.me) | [Zapier](https://zapier.com/)|
+| <img src="https://user-images.githubusercontent.com/9198668/84778201-377d9400-b015-11ea-8e36-e8ae70569969.jpg" alt="Kualo" title="Kualo" width="100" height="100" /> | <img src="https://user-images.githubusercontent.com/9198668/84778205-38aec100-b015-11ea-9afd-fab967f735f7.png" alt="Start.me" title="Start.me" width="100" height="100" />| <img src="https://user-images.githubusercontent.com/9198668/84779171-a4455e00-b016-11ea-8bcc-404d1aac4bfa.png" alt="Zapier" title="Zapier" width="100" height="100" />|<img src="https://user-images.githubusercontent.com/9198668/89404597-db014000-d74c-11ea-8eaf-30bd8214f080.png" alt="Dataedo" title="Dataedo" width="100" height="100" />|
+|:----------------------------------------------------------------:|:----------------------------------------------------------------:|:----------------------------------------------------------------:|:----------------------------------------------------------------:|
+|[Kualo](https://www.kualo.com/) | [Start.me](https://Start.me) | [Zapier](https://zapier.com/)| [Dataedo](https://dataedo.com/)|
 
 
 <a href="#top">Back to top</a>
