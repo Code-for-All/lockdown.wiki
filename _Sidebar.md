@@ -20,7 +20,7 @@
 [FAQ]: https://github.com/Code-for-All/lockdown/wiki/FAQ
 [About]: https://github.com/Code-for-All/lockdown/wiki/About
 
-[Transparency]: https://github.com/Code-for-All/lockdown/wiki/Policies#transparency-policy
-[Territories]: https://github.com/Code-for-All/lockdown/wiki/Policies#territories-policy
-[Sources]: https://github.com/Code-for-All/lockdown/wiki/Policies#sources-policy
-[Data & Privacy]: https://github.com/Code-for-All/lockdown/wiki/Policies#data--privacy-policy
+[Transparency]: https://github.com/Code-for-All/lockdown/wiki/Policies#transparency
+[Territories]: https://github.com/Code-for-All/lockdown/wiki/Policies#territories
+[Sources]: https://github.com/Code-for-All/lockdown/wiki/Policies#sources
+[Data & Privacy]: https://github.com/Code-for-All/lockdown/wiki/Policies#data--privacy
