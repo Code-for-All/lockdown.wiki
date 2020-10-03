@@ -6,8 +6,9 @@
 # Table of Contents
 1. [Transparency & Accountability](#Transparency--Accountability)
 2. [Territories](#Territories)
-3. [Sources](#Sources)
-4. [Data & Privacy](#Data--Privacy)
+3. [Regions](#Regions)
+4. [Sources](#Sources)
+5. [Data & Privacy](#Data--Privacy)
 
 ***
 
@@ -38,6 +39,20 @@ In the interest of information, the list of territories contemplated is solely b
 - Whether information used in a specific Dataset Layer is been extracted from a 3rd party API (such as Reported COVID-19 cases) that filters territories by their [ISO Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) code or equivalent
 
 In short, if a piece of Earth has an [ISO Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) code or an [UN LOCODE](https://en.wikipedia.org/wiki/UN/LOCODE) identifier, it will be included in Project Lockdown.
+
+
+<a href="#top">Back to top</a>
+
+# Regions
+Regions are the geographical demarcations into which Project Lockdown divides planet Earth. They represent areas of interest that group territories to facilitate the access to the information and are defined by the triplet _Latitude _+ _Longitude_ + _Zoom _as described below.
+While Project Lockdown generally follows ISOs's Continent Code ([CC](https://en.wikipedia.org/wiki/List_of_sovereign_states_and_dependent_territories_by_continent_(data_file))), it also incorporates some extra areas to improve the representation of areas that otherwise would be too crowded.
+
+Project Lockdown Regions
+as of 3rd October 2020.
+@@@PENDING
+
+
+
 
 <a href="#top">Back to top</a>
 
