@@ -7,12 +7,6 @@
 * [Voices from the Agora][VoicesFromTheAgora]
 * [About][About]
 
-# Policies
-* [Transparency][Transparency]
-* [Territories][Territories]
-* [Sources][Sources]
-* [Data & Privacy][Data & Privacy]
-
 [home]: https://github.com/Code-for-All/lockdown/wiki
 [HowItWorks]: https://github.com/Code-for-All/lockdown/wiki/How-it-works
 [HowToUse]: https://github.com/Code-for-All/lockdown/wiki/How-to-use
@@ -21,8 +15,3 @@
 [Roadmap]: https://github.com/Code-for-All/lockdown/wiki/Project-Roadmap
 [FAQ]: https://github.com/Code-for-All/lockdown/wiki/FAQ
 [About]: https://github.com/Code-for-All/lockdown/wiki/About
-
-[Transparency]: https://github.com/Code-for-All/lockdown/wiki/Policies#transparency
-[Territories]: https://github.com/Code-for-All/lockdown/wiki/Policies#territories
-[Sources]: https://github.com/Code-for-All/lockdown/wiki/Policies#sources
-[Data & Privacy]: https://github.com/Code-for-All/lockdown/wiki/Policies#data--privacy
